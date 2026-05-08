@@ -1,5 +1,7 @@
-﻿using Unity.Collections;
-using Unity.Netcode;
+﻿/*
+using FishNet.Object;
+using FishNet.Object.Synchronizing;
+using FishNet.Managing;
 using UnityEngine;
 using System.Collections;
 using System.Linq;
@@ -7,56 +9,33 @@ using System.Linq;
 [RequireComponent(typeof(NetworkObject))]
 public class PlayerNetwork : NetworkBehaviour
 {
-    public NetworkVariable<FixedString32Bytes> Nickname = new(default, NetworkVariableReadPermission.Everyone, NetworkVariableWritePermission.Server);
+    [SyncVar(OnChange = nameof(OnNicknameChanged))]
+    public string Nickname = "Player";
 
-    public NetworkVariable<int> HP = new(100, NetworkVariableReadPermission.Everyone, NetworkVariableWritePermission.Server);
+    [SyncVar(OnChange = nameof(OnHpChanged))]
+    public int HP = 100;
 
-    public NetworkVariable<bool> IsAlive = new(true, NetworkVariableReadPermission.Everyone, NetworkVariableWritePermission.Server);
+    [SyncVar(OnChange = nameof(OnIsAliveChanged))]
+    public bool IsAlive = true;
 
     [SerializeField] private GameObject _playerModel;
 
     private Transform[] _spawnPoints;
     private Coroutine _respawnCoroutine;
 
-    private void Update()
+    public override void OnStartNetwork()
     {
-        if (IsOwner && Input.GetKeyDown(KeyCode.K))
-        {
-            DebugGUI.Log("[Input] K pressed -> Kill");
-            if (IsServer) HP.Value = 0;
-            else TestKillServerRpc();
-        }
-    }
-
-    public override void OnNetworkSpawn()
-    {
-        DebugGUI.Log($"[Spawn] Owner: {OwnerClientId} | Server: {IsServer} | Client: {IsClient}");
+        Debug.Log($"[Spawn] Owner: {base.OwnerId} | Server: {base.IsServerInitialized} | Client: {base.IsClientInitialized}");
         FindSpawnPoints();
 
-        HP.OnValueChanged += OnHpChanged;
-        IsAlive.OnValueChanged += OnIsAliveChanged;
-
-        if (IsOwner)
+        if (base.IsOwner)
             SubmitNicknameServerRpc(ConnectionUI.PlayerNickname);
 
-        // При Owner Authority сервер НЕ может телепортировать напрямую.
-        // Отправляем RPC клиенту, чтобы он установил позицию сам.
-        if (IsServer && _spawnPoints != null && _spawnPoints.Length > 0)
+        // Сервер устанавливает начальную позицию
+        if (base.IsServerInitialized && _spawnPoints != null && _spawnPoints.Length > 0)
         {
-            ApplyPositionClientRpc(_spawnPoints[0].position);
-            DebugGUI.Log($"[Server] Initial pos RPC sent: {_spawnPoints[0].position}");
-        }
-    }
-
-    public override void OnNetworkDespawn()
-    {
-        HP.OnValueChanged -= OnHpChanged;
-        IsAlive.OnValueChanged -= OnIsAliveChanged;
-
-        if (_respawnCoroutine != null)
-        {
-            StopCoroutine(_respawnCoroutine);
-            _respawnCoroutine = null;
+            ApplyPositionObserversRpc(_spawnPoints[0].position);
+            Debug.Log($"[Server] Initial pos RPC sent: {_spawnPoints[0].position}");
         }
     }
 
@@ -67,37 +46,204 @@ public class PlayerNetwork : NetworkBehaviour
 
         if (_spawnPoints.Length == 0)
         {
-            DebugGUI.LogWarning("No 'SpawnPoint' tags found! Using fallback.");
+            Debug.LogWarning("No 'SpawnPoint' tags found! Using fallback.");
             _spawnPoints = new Transform[] { transform };
         }
         else
         {
-            DebugGUI.Log($"Found {_spawnPoints.Length} spawn points.");
+            Debug.Log($"Found {_spawnPoints.Length} spawn points.");
         }
+    }
+
+    public override void OnStopNetwork()
+    {
+        if (_respawnCoroutine != null)
+        {
+            StopCoroutine(_respawnCoroutine);
+            _respawnCoroutine = null;
+        }
+    }
+
+    [ServerRpc]
+    private void SubmitNicknameServerRpc(string nickname)
+    {
+        string safe = string.IsNullOrWhiteSpace(nickname) ? $"Player_{base.OwnerId}" : nickname.Trim();
+        Nickname = safe;
+    }
+
+    private void OnHpChanged(int prev, int next, bool asServer)
+    {
+        Debug.Log($"[SyncVar] HP: {prev} -> {next} | IsServer: {base.IsServerInitialized}");
+
+        if (next <= 0 && IsAlive)
+        {
+            if (base.IsServerInitialized)
+            {
+                Debug.Log("[Server] Player died - starting respawn");
+                Die();
+            }
+        }
+    }
+
+    private void OnNicknameChanged(string oldVal, string newVal, bool asServer)
+    {
+        Debug.Log($"[SyncVar] Nickname: {oldVal} -> {newVal}");
+    }
+
+    private void OnIsAliveChanged(bool oldVal, bool newVal, bool asServer)
+    {
+        Debug.Log($"[SyncVar] IsAlive: {oldVal} -> {newVal}");
+        if (_playerModel) _playerModel.SetActive(newVal);
+
+        var cc = GetComponent<CharacterController>();
+        if (cc) cc.enabled = newVal;
+
+        var movement = GetComponent<PlayerMovement>();
+        if (movement) movement.enabled = newVal;
+
+        var shooting = GetComponent<PlayerShooting>();
+        if (shooting) shooting.enabled = newVal;
+    }
+
+    private void Die()
+    {
+        IsAlive = false;
+        if (_respawnCoroutine != null) StopCoroutine(_respawnCoroutine);
+        _respawnCoroutine = StartCoroutine(RespawnRoutine());
+    }
+
+    private IEnumerator RespawnRoutine()
+    {
+        Debug.Log("[Routine] Waiting 3s for respawn...");
+        yield return new WaitForSeconds(3f);
+
+        Vector3 spawnPos = Vector3.zero;
+        if (_spawnPoints != null && _spawnPoints.Length > 0)
+            spawnPos = _spawnPoints[Random.Range(0, _spawnPoints.Length)].position;
+
+        ApplyPositionObserversRpc(spawnPos);
+        HP = 100;
+        IsAlive = true;
+
+        Debug.Log($"[Server] Direct respawn at {spawnPos}");
+        _respawnCoroutine = null;
+    }
+
+    [ObserversRpc]
+    private void ApplyPositionObserversRpc(Vector3 pos)
+    {
+        if (!base.IsOwner) return;
+
+        transform.position = pos;
+        transform.rotation = Quaternion.identity;
+        Debug.Log($"[Client] APPLIED RESPAWN POSITION: {pos}");
+
+        var shooting = GetComponent<PlayerShooting>();
+        if (shooting != null) shooting.ResetAmmo();
+    }
+
+    private void Update()
+    {
+        if (base.IsOwner && Input.GetKeyDown(KeyCode.K))
+        {
+            Debug.Log("[Input] K pressed -> Kill");
+            if (base.IsServerInitialized) HP = 0;
+            else TestKillServerRpc();
+        }
+    }
+
+    [ServerRpc]
+    private void TestKillServerRpc() => HP = 0;
+}
+*/
+
+using FishNet.Object;
+using FishNet.Object.Synchronizing;
+using FishNet.Connection;
+using UnityEngine;
+using System.Collections;
+using System.Linq;
+
+[RequireComponent(typeof(NetworkObject))]
+public class PlayerNetwork : NetworkBehaviour
+{
+    // В FishNet используем SyncVar<string> вместо NetworkVariable<FixedString32Bytes>
+    public readonly SyncVar<string> Nickname = new SyncVar<string>();
+    public readonly SyncVar<int> HP = new SyncVar<int>(100);
+    public readonly SyncVar<bool> IsAlive = new SyncVar<bool>(true);
+
+    [SerializeField] private GameObject _playerModel;
+
+    private Transform[] _spawnPoints;
+    private Coroutine _respawnCoroutine;
+
+    // Вместо OnNetworkSpawn используем OnStartServer и OnStartClient
+    public override void OnStartServer()
+    {
+        // Код, который должен выполняться на сервере при инициализации
+        FindSpawnPoints();
+        // Подписка на изменения значений
+        HP.OnChange += OnHpChanged;
+        IsAlive.OnChange += OnIsAliveChanged;
+    }
+
+    public override void OnStartClient()
+    {
+        // Код, который должен выполняться на клиенте при инициализации
+        FindSpawnPoints();
+        // Подписка на изменения значений
+        HP.OnChange += OnHpChanged;
+        IsAlive.OnChange += OnIsAliveChanged;
+
+        if (IsOwner)
+        {
+            SubmitNicknameServerRpc(ConnectionUI.PlayerNickname);
+            // Если сервер, немедленно устанавливаем позицию
+            if (IsServerInitialized && _spawnPoints != null && _spawnPoints.Length > 0)
+            {
+                transform.position = _spawnPoints[0].position;
+            }
+        }
+    }
+
+    private void FindSpawnPoints()
+    {
+        GameObject[] spawns = GameObject.FindGameObjectsWithTag("SpawnPoint");
+        _spawnPoints = spawns.Select(go => go.transform).ToArray();
+
+        if (_spawnPoints.Length == 0)
+        {
+            Debug.LogWarning("No 'SpawnPoint' tags found! Using fallback.");
+            _spawnPoints = new Transform[] { transform };
+        }
+        else
+        {
+            Debug.Log($"Found {_spawnPoints.Length} spawn points.");
+        }
+    }
+
+    public override void OnStopNetwork()
+    {
+        HP.OnChange -= OnHpChanged;
+        IsAlive.OnChange -= OnIsAliveChanged;
     }
 
     [ServerRpc(RequireOwnership = false)]
     private void SubmitNicknameServerRpc(string nickname)
     {
-        string safe = string.IsNullOrWhiteSpace(nickname) ? $"Player_{OwnerClientId}" : nickname.Trim();
+        string safe = string.IsNullOrWhiteSpace(nickname) ? $"Player_{Owner.ClientId}" : nickname.Trim();
         Nickname.Value = safe;
     }
 
-    private void OnHpChanged(int prev, int next)
+    private void OnHpChanged(int prev, int next, bool asServer)
     {
-        DebugGUI.Log($"[NetVar] HP: {prev} -> {next} | IsServer: {IsServer} | IsAlive: {IsAlive.Value}");
+        Debug.Log($"[NetVar] HP: {prev} -> {next} | IsServer: {asServer} | IsAlive: {IsAlive.Value}");
 
-        if (next <= 0 && IsAlive.Value)
+        // Только сервер обрабатывает смерть
+        if (next <= 0 && IsAlive.Value && asServer)
         {
-            if (IsServer)
-            {
-                DebugGUI.Log("[Server] Player died - starting respawn");
-                Die();
-            }
-            else
-            {
-                DebugGUI.Log("[Client] Player died - waiting for server");
-            }
+            Debug.Log("[Server] Player died - starting respawn");
+            Die();
         }
     }
 
@@ -110,42 +256,42 @@ public class PlayerNetwork : NetworkBehaviour
 
     private IEnumerator RespawnRoutine()
     {
-        DebugGUI.Log("[Routine] Waiting 3s for respawn...");
+        Debug.Log("[Routine] Waiting 3s for respawn...");
         yield return new WaitForSeconds(3f);
 
-        DebugGUI.Log("[Routine] Time's up - respawning directly");
+        Debug.Log("[Routine] Time's up - respawning directly");
 
         Vector3 spawnPos = Vector3.zero;
         if (_spawnPoints != null && _spawnPoints.Length > 0)
             spawnPos = _spawnPoints[Random.Range(0, _spawnPoints.Length)].position;
 
-        ApplyPositionClientRpc(spawnPos);
+        // Применяем позицию через ObserversRpc
+        ApplyPositionObserversRpc(spawnPos);
 
+        // Обновляем статы
         HP.Value = 100;
         IsAlive.Value = true;
 
-        DebugGUI.Log($"[Server] Direct respawn at {spawnPos}");
+        Debug.Log($"[Server] Direct respawn at {spawnPos}");
         _respawnCoroutine = null;
     }
 
-    [ClientRpc]
-    private void ApplyPositionClientRpc(Vector3 pos)
+    [ObserversRpc]
+    private void ApplyPositionObserversRpc(Vector3 pos)
     {
         if (!IsOwner) return;
 
         transform.position = pos;
         transform.rotation = Quaternion.identity;
-        DebugGUI.Log($"[Client] APPLIED RESPAWN POSITION: {pos}");
+        Debug.Log($"[Client] APPLIED RESPAWN POSITION: {pos}");
 
-        var movement = GetComponent<PlayerMovement>();
-
-        var shooting = GetComponent<Shooting>();
+        var shooting = GetComponent<PlayerShooting>();
         if (shooting != null) shooting.ResetAmmo();
     }
 
-    private void OnIsAliveChanged(bool prev, bool next)
+    private void OnIsAliveChanged(bool prev, bool next, bool asServer)
     {
-        DebugGUI.Log($"[Client] IsAlive: {prev} -> {next}");
+        Debug.Log($"[Client] IsAlive: {prev} -> {next}");
         if (_playerModel) _playerModel.SetActive(next);
 
         var cc = GetComponent<CharacterController>();
@@ -154,8 +300,18 @@ public class PlayerNetwork : NetworkBehaviour
         var movement = GetComponent<PlayerMovement>();
         if (movement) movement.enabled = next;
 
-        var shooting = GetComponent<Shooting>();
+        var shooting = GetComponent<PlayerShooting>();
         if (shooting) shooting.enabled = next;
+    }
+
+    private void Update()
+    {
+        if (IsOwner && Input.GetKeyDown(KeyCode.K))
+        {
+            Debug.Log("[Input] K pressed -> Kill");
+            if (IsServerInitialized) HP.Value = 0;
+            else TestKillServerRpc();
+        }
     }
 
     [ServerRpc]
