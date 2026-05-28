@@ -10,7 +10,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{C85B1059-EBC8-B8E3-D63A-9900380AC7CA}</ProjectGuid>
+    <ProjectGuid>{2889470E-F0AE-CE21-7BCE-B0FDDD342597}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>Unity.Burst</AssemblyName>

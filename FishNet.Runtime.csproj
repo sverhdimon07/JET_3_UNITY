@@ -43,7 +43,7 @@
     <UnityVersion>6000.0.60f1</UnityVersion>
   </PropertyGroup>
   <ItemGroup>
-    <Analyzer Include="S:\GOOD GAMES\Microsoft Visual Studio\Visual Studio\Common7\IDE\Extensions\Microsoft\Visual Studio Tools for Unity\Analyzers\Microsoft.Unity.Analyzers.dll" />
+    <Analyzer Include="S:\GOOD GAMES\Microsoft Visual Studio\Microsoft Visual Studio Program\Common7\IDE\Extensions\Microsoft\Visual Studio Tools for Unity\Analyzers\Microsoft.Unity.Analyzers.dll" />
     <Analyzer Include="S:\UNITY\Unity Editor\6000.0.60f1\Editor\Data\Tools\Unity.SourceGenerators\Unity.SourceGenerators.dll" />
     <Analyzer Include="S:\UNITY\Unity Editor\6000.0.60f1\Editor\Data\Tools\Unity.SourceGenerators\Unity.Properties.SourceGenerator.dll" />
     <Analyzer Include="S:\UNITY\Unity Editor\6000.0.60f1\Editor\Data\Tools\Unity.SourceGenerators\Unity.UIToolkit.SourceGenerator.dll" />
@@ -191,8 +191,8 @@
     <Compile Include="Assets\FishNet\Runtime\Plugins\Yak\Core\LocalPacket.cs" />
     <Compile Include="Assets\FishNet\Runtime\Managing\Logging\LoggingConfiguration.cs" />
     <Compile Include="Assets\FishNet\Runtime\Observing\ObserverStateChange.cs" />
-    <Compile Include="Assets\FishNet\Runtime\Managing\Scened\LoadUnloadDatas\LoadQueueData.cs" />
     <Compile Include="Assets\FishNet\Runtime\Managing\Object\DualPrefab.cs" />
+    <Compile Include="Assets\FishNet\Runtime\Managing\Scened\LoadUnloadDatas\LoadQueueData.cs" />
     <Compile Include="Assets\FishNet\Runtime\Object\NetworkBehaviour\NetworkBehaviour.QOL.cs" />
     <Compile Include="Assets\FishNet\Runtime\Editor\Configuring\BetaModeMenu.cs" />
     <Compile Include="Assets\FishNet\Runtime\Object\NetworkBehaviour\NetworkBehaviour.cs" />
@@ -209,8 +209,8 @@
     <Compile Include="Assets\FishNet\Runtime\Generated\Component\TickSmoothing\UniversalTickSmoother.cs" />
     <Compile Include="Assets\FishNet\Runtime\Transporting\Transports\Tugboat\LiteNetLib\Trimming.cs" />
     <Compile Include="Assets\FishNet\Runtime\Serializing\SubStream\Writer.SubStream.cs" />
-    <Compile Include="Assets\FishNet\Runtime\Object\TransformProperties.cs" />
     <Compile Include="Assets\FishNet\Runtime\Object\Helping\RpcLink.cs" />
+    <Compile Include="Assets\FishNet\Runtime\Object\TransformProperties.cs" />
     <Compile Include="Assets\FishNet\Runtime\Editor\NetworkProfiler\NetworkProfilerWindow.cs" />
     <Compile Include="Assets\FishNet\Runtime\Editor\Configuring\ReviewReminderEditor.cs" />
     <Compile Include="Assets\FishNet\Runtime\Managing\Debugging\PacketIdHistory.cs" />
@@ -395,9 +395,9 @@
     <Compile Include="Assets\FishNet\Runtime\Generated\Component\Utility\PingDisplay.cs" />
     <Compile Include="Assets\FishNet\Runtime\Managing\Debugging\DebugManager.cs" />
     <Compile Include="Assets\FishNet\Runtime\Editor\ScriptingDefines.cs" />
-    <Compile Include="Assets\FishNet\Runtime\Serializing\DeltaTypes.cs" />
     <Compile Include="Assets\FishNet\Runtime\Serializing\WriterPool.cs" />
     <Compile Include="Assets\FishNet\Runtime\Managing\Transporting\TransportManager.cs" />
+    <Compile Include="Assets\FishNet\Runtime\Serializing\DeltaTypes.cs" />
     <Compile Include="Assets\FishNet\Runtime\Serializing\Helping\Quaternion64Compression.cs" />
     <Compile Include="Assets\FishNet\Runtime\Generated\Component\Prediction\NetworkTrigger2D.cs" />
     <Compile Include="Assets\FishNet\Runtime\Managing\Logging\Editor\LevelLoggingConfigurationEditor.cs" />
@@ -911,6 +911,10 @@
       <HintPath>S:\UNITY\Unity Editor\6000.0.60f1\Editor\Data\PlaybackEngines\MetroSupport\UnityEditor.UWP.Extensions.dll</HintPath>
       <Private>False</Private>
     </Reference>
+    <Reference Include="websocket-sharp">
+      <HintPath>Library\PackageCache\com.unity.services.wire@2d36cce58c62\Plugins\websocket-sharp.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
     <Reference Include="Unity.VisualScripting.YamlDotNet">
       <HintPath>Library\PackageCache\com.unity.visualscripting@191c0d7e3b69\Editor\VisualScripting.Core\Dependencies\YamlDotNet\Unity.VisualScripting.YamlDotNet.dll</HintPath>
       <Private>False</Private>
@@ -969,6 +973,18 @@
     </Reference>
     <Reference Include="System.Runtime.CompilerServices.Unsafe">
       <HintPath>Library\PackageCache\com.unity.collections@aea9d3bd5e19\Unity.Collections.Tests\System.Runtime.CompilerServices.Unsafe\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ionic.Zip.Unity">
+      <HintPath>Assets\Sketchfab For Unity\Dependencies\Libraries\Ionic.Zip.Unity.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="SketchfabPlugin">
+      <HintPath>Assets\Sketchfab For Unity\Dependencies\Libraries\SketchfabPlugin.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="GLTFSerialization">
+      <HintPath>Assets\Sketchfab For Unity\Dependencies\Libraries\GLTFSerialization.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="netstandard">

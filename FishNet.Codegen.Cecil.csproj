@@ -43,7 +43,7 @@
     <UnityVersion>6000.0.60f1</UnityVersion>
   </PropertyGroup>
   <ItemGroup>
-    <Analyzer Include="S:\GOOD GAMES\Microsoft Visual Studio\Visual Studio\Common7\IDE\Extensions\Microsoft\Visual Studio Tools for Unity\Analyzers\Microsoft.Unity.Analyzers.dll" />
+    <Analyzer Include="S:\GOOD GAMES\Microsoft Visual Studio\Microsoft Visual Studio Program\Common7\IDE\Extensions\Microsoft\Visual Studio Tools for Unity\Analyzers\Microsoft.Unity.Analyzers.dll" />
     <Analyzer Include="S:\UNITY\Unity Editor\6000.0.60f1\Editor\Data\Tools\Unity.SourceGenerators\Unity.SourceGenerators.dll" />
     <Analyzer Include="S:\UNITY\Unity Editor\6000.0.60f1\Editor\Data\Tools\Unity.SourceGenerators\Unity.Properties.SourceGenerator.dll" />
     <Analyzer Include="S:\UNITY\Unity Editor\6000.0.60f1\Editor\Data\Tools\Unity.SourceGenerators\Unity.UIToolkit.SourceGenerator.dll" />
@@ -151,8 +151,8 @@
     <Compile Include="Assets\FishNet\CodeGenerating\cecil-0.11.4\Mono.Cecil\EventReference.cs" />
     <Compile Include="Assets\FishNet\CodeGenerating\cecil-0.11.4\rocks\Mono.Cecil.Rocks\ModuleDefinitionRocks.cs" />
     <Compile Include="Assets\FishNet\CodeGenerating\cecil-0.11.4\rocks\Mono.Cecil.Rocks\MethodBodyRocks.cs" />
-    <Compile Include="Assets\FishNet\CodeGenerating\cecil-0.11.4\Mono.Cecil\TypeComparisonMode.cs" />
     <Compile Include="Assets\FishNet\CodeGenerating\cecil-0.11.4\Mono.Cecil\IGenericInstance.cs" />
+    <Compile Include="Assets\FishNet\CodeGenerating\cecil-0.11.4\Mono.Cecil\TypeComparisonMode.cs" />
     <Compile Include="Assets\FishNet\CodeGenerating\cecil-0.11.4\rocks\Mono.Cecil.Rocks\ParameterReferenceRocks.cs" />
     <Compile Include="Assets\FishNet\CodeGenerating\cecil-0.11.4\Mono.Cecil.Metadata\BlobHeap.cs" />
     <Compile Include="Assets\FishNet\CodeGenerating\cecil-0.11.4\Mono.Cecil.Metadata\TokenType.cs" />

@@ -1,0 +1,1957 @@
+Using pre-set license
+Built from '6000.0/respin/6000.0.60f1-f02d6f9f9009' branch; Version is '6000.0.60f1 (61dfb374e36f) revision 6414259'; Using compiler version '193933523'; Build Type 'Release'
+OS: 'Windows 10  (10.0.19045) 64bit CoreSingleLanguage' Language: 'ru' Physical Memory: 16318 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+Date: 2026-05-28T04:55:51Z
+
+COMMAND LINE ARGUMENTS:
+S:\UNITY\Unity Editor\6000.0.60f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker3
+-projectPath
+S:/UNITY/UNITY BACKUP/JET/JET_3_UNITY
+-logFile
+Logs/AssetImportWorker3.log
+-srvPort
+64681
+-job-worker-count
+7
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name
+AssetImport
+Successfully changed project path to: S:/UNITY/UNITY BACKUP/JET/JET_3_UNITY
+S:/UNITY/UNITY BACKUP/JET/JET_3_UNITY
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [10304]  Target information:
+
+Player connection [10304]  * "[IP] 192.168.1.39 [Port] 0 [Flags] 2 [Guid] 694086024 [EditorId] 694086024 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-KK1P2OH) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [10304] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [10304] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 7
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 5.00 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.0.60f1 (61dfb374e36f)
+[Subsystems] Discovering subsystems at path S:/UNITY/Unity Editor/6000.0.60f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path S:/UNITY/UNITY BACKUP/JET/JET_3_UNITY/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce GTX 1060 6GB (ID=0x1c03)
+    Vendor:   NVIDIA
+    VRAM:     6029 MB
+    Driver:   32.0.15.8228
+Initialize mono
+Mono path[0] = 'S:/UNITY/Unity Editor/6000.0.60f1/Editor/Data/Managed'
+Mono path[1] = 'S:/UNITY/Unity Editor/6000.0.60f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'S:/UNITY/Unity Editor/6000.0.60f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56672
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: S:/UNITY/Unity Editor/6000.0.60f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Register platform support module: S:/UNITY/Unity Editor/6000.0.60f1/Editor/Data/PlaybackEngines/MetroSupport/UnityEditor.UWP.Extensions.dll
+Registered in 0.006105 seconds.
+- Loaded All Assemblies, in  0.721 seconds
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.605 seconds
+Domain Reload Profiling: 1325ms
+	BeginReloadAssembly (268ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (2ms)
+	RebuildCommonClasses (69ms)
+	RebuildNativeTypeToScriptingClass (25ms)
+	initialDomainReloadingComplete (78ms)
+	LoadAllAssembliesAndSetupDomain (278ms)
+		LoadAssemblies (266ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (272ms)
+			TypeCache.Refresh (270ms)
+				TypeCache.ScanAssembly (247ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (606ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (513ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (44ms)
+			SetLoadedEditorAssemblies (10ms)
+			BeforeProcessingInitializeOnLoad (110ms)
+			ProcessInitializeOnLoadAttributes (260ms)
+			ProcessInitializeOnLoadMethodAttributes (89ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+- Loaded All Assemblies, in  1.900 seconds
+Refreshing native plugins compatible for Editor in 3.62 ms, found 3 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 5.22 ms, found 3 plugins.
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object
+  at Unity.Multiplayer.Playmode.Workflow.Editor.ProjectDataStore..ctor (System.String directory) [0x00076] in .\Library\PackageCache\com.unity.multiplayer.playmode@3acaa705f0f9\Workflow\Editor\Configuration\ProjectDataStore.cs:55 
+  at Unity.Multiplayer.Playmode.Workflow.Editor.ProjectDataStore.GetMain () [0x00001] in .\Library\PackageCache\com.unity.multiplayer.playmode@3acaa705f0f9\Workflow\Editor\Configuration\ProjectDataStore.cs:36 
+  at Unity.Multiplayer.Playmode.Workflow.Editor.WorkflowMainEditorContext..ctor (Unity.Multiplayer.Playmode.VirtualProjects.Editor.MainEditorContext mainEditorContext) [0x00030] in .\Library\PackageCache\com.unity.multiplayer.playmode@3acaa705f0f9\Workflow\Editor\Contexts\WorkflowMainEditorContext.cs:15 
+  at Unity.Multiplayer.Playmode.Workflow.Editor.VirtualProjectWorkflow.InitializeMPPMContexts () [0x0001e] in .\Library\PackageCache\com.unity.multiplayer.playmode@3acaa705f0f9\Workflow\Editor\Workflow\VirtualProjectWorkflow.cs:204 
+  at Unity.Multiplayer.Playmode.Workflow.Editor.VirtualProjectWorkflow+<>c.<.cctor>b__22_0 () [0x0003e] in .\Library\PackageCache\com.unity.multiplayer.playmode@3acaa705f0f9\Workflow\Editor\Workflow\VirtualProjectWorkflow.cs:85 
+  at Unity.Multiplayer.Playmode.VirtualProjects.Editor.EditorContexts.SendReadyEvent () [0x00050] in .\Library\PackageCache\com.unity.multiplayer.playmode@3acaa705f0f9\VirtualProjects\Editor\Contexts\EditorContexts.cs:56 
+  at (wrapper managed-to-native) System.Reflection.RuntimeMethodInfo.InternalInvoke(System.Reflection.RuntimeMethodInfo,object,object[],System.Exception&)
+  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x0006a] in <73ac12a12f9a4ebca156b41ddce95fbe>:0 
+   --- End of inner exception stack trace ---
+  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x00083] in <73ac12a12f9a4ebca156b41ddce95fbe>:0 
+  at System.Reflection.MethodBase.Invoke (System.Object obj, System.Object[] parameters) [0x00000] in <73ac12a12f9a4ebca156b41ddce95fbe>:0 
+  at UnityEditor.EditorAssemblies.ProcessInitializeOnLoadMethodAttributes () [0x00056] in <3852b49eca73473da3e3282226b08bd7>:0 
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadMethodAttributes ()
+
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  2.359 seconds
+Domain Reload Profiling: 4253ms
+	BeginReloadAssembly (358ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (11ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (50ms)
+	RebuildCommonClasses (74ms)
+	RebuildNativeTypeToScriptingClass (21ms)
+	initialDomainReloadingComplete (114ms)
+	LoadAllAssembliesAndSetupDomain (1327ms)
+		LoadAssemblies (901ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (647ms)
+			TypeCache.Refresh (445ms)
+				TypeCache.ScanAssembly (411ms)
+			BuildScriptInfoCaches (173ms)
+			ResolveRequiredComponents (21ms)
+	FinalizeReload (2359ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1983ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			SetLoadedEditorAssemblies (14ms)
+			BeforeProcessingInitializeOnLoad (548ms)
+			ProcessInitializeOnLoadAttributes (832ms)
+			ProcessInitializeOnLoadMethodAttributes (581ms)
+			AfterProcessingInitializeOnLoad (4ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (11ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Refreshing native plugins compatible for Editor in 4.08 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 10251 unused Assets / (5.2 MB). Loaded Objects now: 10943.
+Memory consumption went from 155.7 MB to 150.5 MB.
+Total: 15.292900 ms (FindLiveObjects: 1.524700 ms CreateObjectMapping: 1.585200 ms MarkObjects: 7.806100 ms  DeleteObjects: 4.374900 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 4304.127364 seconds.
+  path: Assets/UserChoices.choices
+  artifactKey: Guid(da7640eecad52bc43a4920098505a83c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/UserChoices.choices using Guid(da7640eecad52bc43a4920098505a83c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'fdc6870c15520ee4af421b353083ddbd') in 0.3032052 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/FishNet/CodeGenerating/Helpers/CreatedSyncVarGenerator.cs
+  artifactKey: Guid(935ec97b96b35b94f8c6880c6908304c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/CodeGenerating/Helpers/CreatedSyncVarGenerator.cs using Guid(935ec97b96b35b94f8c6880c6908304c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e2e8a86652a1ae447be38c77448e7eef') in 0.0514287 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.302482 seconds.
+  path: Assets/FishNet/CodeGenerating/cecil-0.11.4/Mono.Cecil/TypeSpecification.cs
+  artifactKey: Guid(4c1d979e44d835a4dbcdefa35a45a07a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/CodeGenerating/cecil-0.11.4/Mono.Cecil/TypeSpecification.cs using Guid(4c1d979e44d835a4dbcdefa35a45a07a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a48af00e4644500e94eca0bed62bdcc7') in 0.0112911 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/FishNet/CodeGenerating/cecil-0.11.4/Mono.Cecil.Cil/Instruction.cs
+  artifactKey: Guid(2d1536adbd2ca174abbd624473e722c3) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/CodeGenerating/cecil-0.11.4/Mono.Cecil.Cil/Instruction.cs using Guid(2d1536adbd2ca174abbd624473e722c3) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'bed6c50495be243a354d5c485e941bd5') in 0.0102397 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/FishNet/CodeGenerating/cecil-0.11.4/Mono.Cecil.Cil/ILProcessor.cs
+  artifactKey: Guid(26902ea42064c624d82727d9ef9a8f5e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/CodeGenerating/cecil-0.11.4/Mono.Cecil.Cil/ILProcessor.cs using Guid(26902ea42064c624d82727d9ef9a8f5e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4226d795db384c198231fab1f4401d9d') in 0.0116445 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/FishNet/CodeGenerating/cecil-0.11.4/Mono.Cecil.Cil/CodeReader.cs
+  artifactKey: Guid(451f6a2407c53554f9a16eeb62d806ce) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/CodeGenerating/cecil-0.11.4/Mono.Cecil.Cil/CodeReader.cs using Guid(451f6a2407c53554f9a16eeb62d806ce) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9a8747a964ef09c9d767e6da13e463ae') in 0.0130475 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.819360 seconds.
+  path: Assets/FishNet/CodeGenerating/Processing/SyncTypeProcessor.cs
+  artifactKey: Guid(ec95af37f78b9e340b5eaa199c1af94a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/CodeGenerating/Processing/SyncTypeProcessor.cs using Guid(ec95af37f78b9e340b5eaa199c1af94a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '28c54cada09dd87c527db19dcc74708d') in 0.0107612 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/FishNet/CodeGenerating/cecil-0.11.4/Mono.Cecil.Cil/VariableReference.cs
+  artifactKey: Guid(b5dca1eaac23bfd4ba8e881302a72e33) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/CodeGenerating/cecil-0.11.4/Mono.Cecil.Cil/VariableReference.cs using Guid(b5dca1eaac23bfd4ba8e881302a72e33) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3632194a384c6d95665cbf4fac17d32e') in 0.011354 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/FishNet/CodeGenerating/cecil-0.11.4/Mono.Cecil.Metadata/Row.cs
+  artifactKey: Guid(89fd184bcc2b97840a2c0dfeec671be2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/CodeGenerating/cecil-0.11.4/Mono.Cecil.Metadata/Row.cs using Guid(89fd184bcc2b97840a2c0dfeec671be2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ae73aed113ad54d4376daeaa1063a5e7') in 0.0099256 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/FishNet/CodeGenerating/cecil-0.11.4/Mono.Cecil.Metadata/StringHeap.cs
+  artifactKey: Guid(e0fc64863ca825b4e994640b0be9a938) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/CodeGenerating/cecil-0.11.4/Mono.Cecil.Metadata/StringHeap.cs using Guid(e0fc64863ca825b4e994640b0be9a938) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2050fe7ea63e441a9f013fe492cd45df') in 0.0110216 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/FishNet/Runtime/Connection/NetworkConnection.Buffer.cs
+  artifactKey: Guid(5bc17ee5bac499347a6fbad9dd24b7b0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Connection/NetworkConnection.Buffer.cs using Guid(5bc17ee5bac499347a6fbad9dd24b7b0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '31b1f0e9731e9858e149dadd431afe62') in 0.0103006 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/FishNet/CodeGenerating/cecil-0.11.4/Mono.Cecil.Metadata/BlobHeap.cs
+  artifactKey: Guid(33eef67f4a74e1c40a6bdb3da9d22d00) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/CodeGenerating/cecil-0.11.4/Mono.Cecil.Metadata/BlobHeap.cs using Guid(33eef67f4a74e1c40a6bdb3da9d22d00) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6eb34f662879c70e3be9ea80d3188bd1') in 0.0107343 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/FishNet/Demos/Prefabs/NetworkHudCanvas.prefab
+  artifactKey: Guid(0570b6f7f713dc44a90463654bbcd8d0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Demos/Prefabs/NetworkHudCanvas.prefab using Guid(0570b6f7f713dc44a90463654bbcd8d0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '832165b177dc1203b994aaf1b2f11cdc') in 0.1183322 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 34
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.098355 seconds.
+  path: Assets/FishNet/CodeGenerating/cecil-0.11.4/Mono.Cecil.Metadata/Utilities.cs
+  artifactKey: Guid(4785957c0c546de4680e1196a57f66d2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/CodeGenerating/cecil-0.11.4/Mono.Cecil.Metadata/Utilities.cs using Guid(4785957c0c546de4680e1196a57f66d2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a8c2311d2823a5aa24f838029f25679d') in 0.0119585 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/FishNet/CodeGenerating/cecil-0.11.4/Mono.Cecil.PE/ByteBuffer.cs
+  artifactKey: Guid(3752816249ea16e4aba70adb03f01673) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/CodeGenerating/cecil-0.11.4/Mono.Cecil.PE/ByteBuffer.cs using Guid(3752816249ea16e4aba70adb03f01673) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ed0f764f2cb67d0e322fac86541a8ad0') in 0.0104727 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/FishNet/CodeGenerating/Helpers/Extension/ParameterDefinitionExtensions.cs
+  artifactKey: Guid(31071055a2e388141b8f11e1ba4e147e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/CodeGenerating/Helpers/Extension/ParameterDefinitionExtensions.cs using Guid(31071055a2e388141b8f11e1ba4e147e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '151774ee2f07617fd389841a3c406a24') in 0.0128568 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/FishNet/CodeGenerating/Helpers/Extension/Diagnostics.cs
+  artifactKey: Guid(fb7b65b572b01444cbe3c9d830cd3587) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/CodeGenerating/Helpers/Extension/Diagnostics.cs using Guid(fb7b65b572b01444cbe3c9d830cd3587) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6746496c18f4a67f3063797c9a9497e8') in 0.0108851 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/FishNet/CodeGenerating/Helpers/Extension/MethodReferenceExtensions.cs
+  artifactKey: Guid(ee1c15a06ab386e439ec5aa41e3496f7) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/CodeGenerating/Helpers/Extension/MethodReferenceExtensions.cs using Guid(ee1c15a06ab386e439ec5aa41e3496f7) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9b04ec6f9c27e7cb811896a1701b3e16') in 0.0109617 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/FishNet/CodeGenerating/cecil-0.11.4/Mono.Collections.Generic/Collection.cs
+  artifactKey: Guid(d1f0d8a176addda42a579d710c12a7ec) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/CodeGenerating/cecil-0.11.4/Mono.Collections.Generic/Collection.cs using Guid(d1f0d8a176addda42a579d710c12a7ec) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f87268a63587902e903a22fe73e275f0') in 0.0091357 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/FishNet/CodeGenerating/cecil-0.11.4/Mono.Cecil.PE/BinaryStreamWriter.cs
+  artifactKey: Guid(26d384e0dd0e44549a9faf09adbd0a41) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/CodeGenerating/cecil-0.11.4/Mono.Cecil.PE/BinaryStreamWriter.cs using Guid(26d384e0dd0e44549a9faf09adbd0a41) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8b8f9d3f1d6394068a66c15eba9da56a') in 0.0113911 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.172439 seconds.
+  path: Assets/FishNet/Runtime/Editor/PlayModeTracker.cs
+  artifactKey: Guid(d4a1d20c6a03a524ab21c7aebed106d0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Editor/PlayModeTracker.cs using Guid(d4a1d20c6a03a524ab21c7aebed106d0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b616838317df14e5fd9d6997f8bd0d8c') in 0.010729 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/FishNet/Demos/ColliderRollback/Textures/Crosshair.png
+  artifactKey: Guid(dd2a76027478bf540b7194d78248edf8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Demos/ColliderRollback/Textures/Crosshair.png using Guid(dd2a76027478bf540b7194d78248edf8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '04d9687618fd8e7060e0b6d42a69e747') in 0.1149027 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/FishNet/Demos/ColliderRollback/Audio/Glock.wav
+  artifactKey: Guid(0330762d2b3c8d641bfe11ad89b7e196) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Demos/ColliderRollback/Audio/Glock.wav using Guid(0330762d2b3c8d641bfe11ad89b7e196) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b927e69df606f7c061a63c0b7c1381fb') in 0.0743729 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/FishNet/Demos/ColliderRollback/Materials/Wall.mat
+  artifactKey: Guid(14d23cd2d8240244baa6026ca98df0bf) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Demos/ColliderRollback/Materials/Wall.mat using Guid(14d23cd2d8240244baa6026ca98df0bf) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ee79d8b07bef8d38a93ddec77a15f8e7') in 0.0867666 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/FishNet/Demos/ColliderRollback/Prefabs/Player.prefab
+  artifactKey: Guid(8cf33e8e99a9b0c4c8f29ff725650de6) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Demos/ColliderRollback/Prefabs/Player.prefab using Guid(8cf33e8e99a9b0c4c8f29ff725650de6) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9e97158c68acd0ae54689f9aa9a8c3c2') in 0.0915266 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/FishNet/Demos/Authenticator/Scripts/PasswordAuthenticator.cs
+  artifactKey: Guid(226e4eaf2fa685f48bdc3dfaa87c1453) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Demos/Authenticator/Scripts/PasswordAuthenticator.cs using Guid(226e4eaf2fa685f48bdc3dfaa87c1453) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '72559fdade577b5fd5b7acd66788c043') in 0.0107453 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/FishNet/Demos/HashGrid/Prefabs/HashGrid_Static.prefab
+  artifactKey: Guid(0d6d0f48b03b17f49a6340103cd9b9d0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Demos/HashGrid/Prefabs/HashGrid_Static.prefab using Guid(0d6d0f48b03b17f49a6340103cd9b9d0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '73463f2c56bad5b3a64f84dca635caba') in 0.0303733 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/FishNet/Demos/CustomSyncType/Component State Sync/ComponentStateSync.cs
+  artifactKey: Guid(ce7cdae4a8f3d914fa9141b4bd760faa) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Demos/CustomSyncType/Component State Sync/ComponentStateSync.cs using Guid(ce7cdae4a8f3d914fa9141b4bd760faa) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '699caf1e04d997756f17018323128e89') in 0.0106771 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/FishNet/Demos/CustomSyncType/Custom Struct Sync/StructySync.cs
+  artifactKey: Guid(4c0a84e32efc60f4aa471e3a42cf2e0b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Demos/CustomSyncType/Custom Struct Sync/StructySync.cs using Guid(4c0a84e32efc60f4aa471e3a42cf2e0b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ab4257914f869f23fe3237abe49bd15a') in 0.0106901 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/FishNet/Demos/Prediction/Rigidbody/Rigidbody Prediction Demo.unity
+  artifactKey: Guid(0b7f6237292ee8a4eabe7f955f4a4de5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Demos/Prediction/Rigidbody/Rigidbody Prediction Demo.unity using Guid(0b7f6237292ee8a4eabe7f955f4a4de5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1f3488a3af3c6c719cffd161dc97de21') in 0.0181478 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/FishNet/Demos/HashGrid/Scripts/MoveRandomly.cs
+  artifactKey: Guid(10f399a5388d3b3459b7a8476ae13e6a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Demos/HashGrid/Scripts/MoveRandomly.cs using Guid(10f399a5388d3b3459b7a8476ae13e6a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b9c3c5b8689e6b7e08bdbdcc9f1e3246') in 0.0108594 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/FishNet/Demos/SceneManager (Old Examples)/Materials/Blue.mat
+  artifactKey: Guid(d0a99caade0a68842b2274726d1bc7c3) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Demos/SceneManager (Old Examples)/Materials/Blue.mat using Guid(d0a99caade0a68842b2274726d1bc7c3) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2a2b12f2d3b8ca26aa1b76deb425f235') in 0.053739 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/FishNet/Demos/IntermediateLayer/Scenes/IntermediateLayer.unity
+  artifactKey: Guid(fa009a2a1952c0647ae5cf75a5fd4c05) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Demos/IntermediateLayer/Scenes/IntermediateLayer.unity using Guid(fa009a2a1952c0647ae5cf75a5fd4c05) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b46a6e2556972f97c919cd1c8bee0d37') in 0.0119927 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/FishNet/Runtime/Editor/Configuring/Configuring.cs
+  artifactKey: Guid(8d05bf07ec9af2c46a1fe6c24871cccb) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Editor/Configuring/Configuring.cs using Guid(8d05bf07ec9af2c46a1fe6c24871cccb) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9e3918bd8741b9bc757569a453b3bc17') in 0.0108159 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/FishNet/Runtime/Managing/Client/ClientManager.cs
+  artifactKey: Guid(aca43cf6f20e77c4f8fcc078fd85081f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Managing/Client/ClientManager.cs using Guid(aca43cf6f20e77c4f8fcc078fd85081f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9ae711bd0aa7207803ff5299b99a65dc') in 0.0129615 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/FishNet/Runtime/Managing/Object/ManagedObjects.cs
+  artifactKey: Guid(e1363007244792145846afddc31ac12c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Managing/Object/ManagedObjects.cs using Guid(e1363007244792145846afddc31ac12c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7aad1bd33aa7c006ae1677b036292847') in 0.0105431 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/FishNet/Runtime/Managing/Editor/NetworkManagerEditor.cs
+  artifactKey: Guid(4e8e16b3e97106a4980b954c56d7bbc5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Managing/Editor/NetworkManagerEditor.cs using Guid(4e8e16b3e97106a4980b954c56d7bbc5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b82b3f16700950db375883e1f5530339') in 0.0125868 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/FishNet/Runtime/Transporting/TransportConsts.cs
+  artifactKey: Guid(490a5b566793e5a4e8a97a583eab55e8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Transporting/TransportConsts.cs using Guid(490a5b566793e5a4e8a97a583eab55e8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a7619de060fad60ba00231539dbfbecd') in 0.0109158 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/FishNet/Runtime/Transporting/NetworkReaderLoop.cs
+  artifactKey: Guid(0d359d6ef33641f41a2ae67d1abdfdd3) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Transporting/NetworkReaderLoop.cs using Guid(0d359d6ef33641f41a2ae67d1abdfdd3) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8b6491862b5955054031b82bc5a025ec') in 0.0111138 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/FishNet/Runtime/Managing/Debugging/DebugManager.cs
+  artifactKey: Guid(6d0962ead4b02a34aae248fccce671ce) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Managing/Debugging/DebugManager.cs using Guid(6d0962ead4b02a34aae248fccce671ce) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '61d9a381cb7d65c787dc7e965dbdb13f') in 0.0124105 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/FishNet/Runtime/Managing/Object/DualPrefab.cs
+  artifactKey: Guid(76840b2b810d8fc45aeccef03122763c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Managing/Object/DualPrefab.cs using Guid(76840b2b810d8fc45aeccef03122763c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd75cd28aa92bee740f33ad8fcead8844') in 0.0108861 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/FishNet/Runtime/Editor/Upgrading/UpgradeFromV3ToV4Menu.cs
+  artifactKey: Guid(c502df40457bd364cbaa553a2ce7f04e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Editor/Upgrading/UpgradeFromV3ToV4Menu.cs using Guid(c502df40457bd364cbaa553a2ce7f04e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4da02acff5e5ab3e63d7e678228aa564') in 0.0107651 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/FishNet/Runtime/Managing/Transporting/SplitReader.cs
+  artifactKey: Guid(a1c06be1540b77842be35823aa54b19b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Managing/Transporting/SplitReader.cs using Guid(a1c06be1540b77842be35823aa54b19b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '69a40d0a90bbd2e5ef604f469d56c622') in 0.0119239 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/FishNet/Runtime/Managing/Timing/MovingAverage.cs
+  artifactKey: Guid(03d05f88778c5c744810e48f251f2d3b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Managing/Timing/MovingAverage.cs using Guid(03d05f88778c5c744810e48f251f2d3b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b5363579abe507842412ca10cc32a8d4') in 0.0102418 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/FishNet/Runtime/Managing/Scened/DefaultSceneProcessor.cs
+  artifactKey: Guid(0c6eacaa60569d947b383df03fff1ea3) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Managing/Scened/DefaultSceneProcessor.cs using Guid(0c6eacaa60569d947b383df03fff1ea3) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5a34f78466d3350454f3bab1e80490ba') in 0.0099133 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/FishNet/Runtime/Managing/Timing/PreciseTick.cs
+  artifactKey: Guid(a96dd6b21066a424199583b80746464f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Managing/Timing/PreciseTick.cs using Guid(a96dd6b21066a424199583b80746464f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a57ad4d97f49aa6d9228dab87dc906d9') in 0.010207 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/FishNet/Runtime/Managing/Statistic/NetworkTrafficArgs.cs
+  artifactKey: Guid(1fb953771006e0541ba76e564a90c21d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Managing/Statistic/NetworkTrafficArgs.cs using Guid(1fb953771006e0541ba76e564a90c21d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'fa85a08f57fedf67767d17454f4f892f') in 0.0091682 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/FishNet/Runtime/Managing/Transporting/TransportManager.cs
+  artifactKey: Guid(34e4a322dca349547989b14021da4e23) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Managing/Transporting/TransportManager.cs using Guid(34e4a322dca349547989b14021da4e23) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ebf1b6a0f18d728e064ba3b9a8374b87') in 0.0113357 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/FishNet/Runtime/Managing/Statistic/StatisticsManager.cs
+  artifactKey: Guid(756c28cd3141c4140ae776188ee26729) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Managing/Statistic/StatisticsManager.cs using Guid(756c28cd3141c4140ae776188ee26729) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0198cdac45dfd225f7c644409765f52d') in 0.0114138 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/FishNet/Runtime/Object/NetworkBehaviour/NetworkBehaviour.SyncTypes.cs
+  artifactKey: Guid(e56d5389eb07aa040b8a9ec8b0d7c597) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Object/NetworkBehaviour/NetworkBehaviour.SyncTypes.cs using Guid(e56d5389eb07aa040b8a9ec8b0d7c597) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6267c656cde10a4735d4ed5a2fe78a1e') in 0.0103878 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/FishNet/Runtime/Object/Helping/RpcType.cs
+  artifactKey: Guid(09f9e7236f988c64fad54645f4cc7f8b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Object/Helping/RpcType.cs using Guid(09f9e7236f988c64fad54645f4cc7f8b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0ef7243ee44c88ebb5a920185082f180') in 0.0087022 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/FishNet/Runtime/Object/Prediction/Interfaces.cs
+  artifactKey: Guid(515754257f85574438408c7f5b268590) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Object/Prediction/Interfaces.cs using Guid(515754257f85574438408c7f5b268590) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2d07df64acb6aaea6b35dfa006c8b628') in 0.010473 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/FishNet/Runtime/Object/NetworkObject/NetworkObject.RpcLinks.cs
+  artifactKey: Guid(8b2f6927cf3ef254d91b89e5f99a92b9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Object/NetworkObject/NetworkObject.RpcLinks.cs using Guid(8b2f6927cf3ef254d91b89e5f99a92b9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8c31660d6a6d295d0d4804a37d26e5a7') in 0.012307 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/FishNet/Runtime/Object/NetworkBehaviour/NetworkBehaviour.Callbacks.cs
+  artifactKey: Guid(a9ddaf08801752b49bcfe720217df74a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Object/NetworkBehaviour/NetworkBehaviour.Callbacks.cs using Guid(a9ddaf08801752b49bcfe720217df74a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6a9506798cfe6d5b1d67bffbcff8dedf') in 0.0094361 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/FishNet/Runtime/Object/NetworkObject/NetworkObject.Observers.cs
+  artifactKey: Guid(816dbea70a70ab949a44f485155f0087) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Object/NetworkObject/NetworkObject.Observers.cs using Guid(816dbea70a70ab949a44f485155f0087) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c428264292bc1ed198db54547c65e10a') in 0.0110699 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/FishNet/Runtime/Managing/Logging/LoggingConfiguration.cs
+  artifactKey: Guid(438d7e99b7655114891d4fa6e9f68c7d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Managing/Logging/LoggingConfiguration.cs using Guid(438d7e99b7655114891d4fa6e9f68c7d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '36339a16463a89f553780220d99da99d') in 0.0109778 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/FishNet/Runtime/Editor/NetworkProfiler/NetworkTraffic.cs
+  artifactKey: Guid(e4cbde918bea7114f9f2a588ad4ee7f5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Editor/NetworkProfiler/NetworkTraffic.cs using Guid(e4cbde918bea7114f9f2a588ad4ee7f5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2c2ef67ba13cf3a74fe1d90f67bf39fd') in 0.0103225 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/FishNet/Runtime/Object/Prediction/PredictionRigidbody.cs
+  artifactKey: Guid(7c964c0b90f389c4899a8120cc19d8b0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Object/Prediction/PredictionRigidbody.cs using Guid(7c964c0b90f389c4899a8120cc19d8b0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd5f3e6bd8f445a4b73f3aa8c2459af8b') in 0.0104849 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/FishNet/Runtime/Object/Prediction/MoveRates.cs
+  artifactKey: Guid(1bddf57861232884ca21f7e97a6d662d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Object/Prediction/MoveRates.cs using Guid(1bddf57861232884ca21f7e97a6d662d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e96dcb9b8b307f0d13f50f44ae67e99c') in 0.0102411 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/FishNet/Runtime/Object/Synchronizing/SyncHashset.cs
+  artifactKey: Guid(b8627bf3171f6274790bc7e60e471260) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Object/Synchronizing/SyncHashset.cs using Guid(b8627bf3171f6274790bc7e60e471260) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '057326b606f0e0f9eed9e8ad3efc3655') in 0.0102801 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/FishNet/Runtime/Object/Synchronizing/SyncVar.cs
+  artifactKey: Guid(d8d8d88365cea6445bd5268ac9ed2a86) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Object/Synchronizing/SyncVar.cs using Guid(d8d8d88365cea6445bd5268ac9ed2a86) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '17744ce7096715925039f8be94d8cf35') in 0.0120794 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/FishNet/Runtime/Object/Synchronizing/InterpolatedSyncVars.cs
+  artifactKey: Guid(727355d27ffb19747a43beb6299f7b98) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Object/Synchronizing/InterpolatedSyncVars.cs using Guid(727355d27ffb19747a43beb6299f7b98) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '27421f884e1b735d5fcf278742975649') in 0.0099264 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/FishNet/Runtime/Object/Prediction/LocalTransformTickSmoother.cs
+  artifactKey: Guid(facff21f41a83964fb8c0dc195d94646) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Object/Prediction/LocalTransformTickSmoother.cs using Guid(facff21f41a83964fb8c0dc195d94646) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2e2f31db2b8c5c1709a8344e9736292e') in 0.0112962 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/FishNet/Runtime/Object/NetworkBehaviour/NetworkBehaviour.Logging.cs
+  artifactKey: Guid(ad4dd2795a9a00e4d814892ac1a67157) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Object/NetworkBehaviour/NetworkBehaviour.Logging.cs using Guid(ad4dd2795a9a00e4d814892ac1a67157) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a6f20344288ba82688d3ee5c397a409a') in 0.0093944 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/FishNet/Runtime/Serializing/SubStream/Reader.SubStream.cs
+  artifactKey: Guid(286543df642a48448ae2ef943576e242) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Serializing/SubStream/Reader.SubStream.cs using Guid(286543df642a48448ae2ef943576e242) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e356f1503635a195f9d8a1a4ef5e7842') in 0.0112823 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/FishNet/Runtime/Serializing/UnityMathmatics/Serializers.UnityMathmaticsBoolean.cs
+  artifactKey: Guid(254b9133ed0260b4685ea1d28bd15df1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Serializing/UnityMathmatics/Serializers.UnityMathmaticsBoolean.cs using Guid(254b9133ed0260b4685ea1d28bd15df1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5a94178877a6216b2cd46a2d55aba87e') in 0.0111944 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/FishNet/Runtime/Plugins/CodeAnalysis/FishNet.CodeAnalysis.dll
+  artifactKey: Guid(620557a5e202e644cb322b8fcc9422ea) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Plugins/CodeAnalysis/FishNet.CodeAnalysis.dll using Guid(620557a5e202e644cb322b8fcc9422ea) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2e2f5a62446ae8806f2a6185ac96e65a') in 0.0158937 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/FishNet/Runtime/Serializing/Helping/QuaternionDeltaPrecisionCompression.cs
+  artifactKey: Guid(37e43ec9c17f2dc43ac255695bd1a71f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Serializing/Helping/QuaternionDeltaPrecisionCompression.cs using Guid(37e43ec9c17f2dc43ac255695bd1a71f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '312b6d64bebfacf06d504a6ad3af5c10') in 0.0107476 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/FishNet/Runtime/Plugins/CodeAnalysis/README.txt
+  artifactKey: Guid(835336ee0aec7ef41a1cfda40886f443) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Plugins/CodeAnalysis/README.txt using Guid(835336ee0aec7ef41a1cfda40886f443) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3201559f526c24730075e0c6e5c1f4e8') in 0.0088273 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/FishNet/Runtime/Serializing/UnityMathmatics/Serializers.UnityMathmaticsUInt.cs
+  artifactKey: Guid(5640c6f5fc37ed3419f18024866c816c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Serializing/UnityMathmatics/Serializers.UnityMathmaticsUInt.cs using Guid(5640c6f5fc37ed3419f18024866c816c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '71b3f31d1386df23c6a033051192d6a5') in 0.0121367 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/FishNet/Runtime/Utility/Performance/ByteArrayPool.cs
+  artifactKey: Guid(c7620a5e6fedc18408f8f04821b35bbd) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Utility/Performance/ByteArrayPool.cs using Guid(c7620a5e6fedc18408f8f04821b35bbd) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '058844852da17c40c545d3d799341217') in 0.0099936 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/FishNet/CodeGenerating/cecil-0.11.4/rocks/Mono.Cecil.Rocks/Functional.cs
+  artifactKey: Guid(b481a942e0bdf8649b6b5b20db207190) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/CodeGenerating/cecil-0.11.4/rocks/Mono.Cecil.Rocks/Functional.cs using Guid(b481a942e0bdf8649b6b5b20db207190) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd9a32c6a66dfb55f7e459890813c4988') in 0.0109559 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/FishNet/CodeGenerating/cecil-0.11.4/rocks/Mono.Cecil.Rocks/ParameterReferenceRocks.cs
+  artifactKey: Guid(d276fe9256961b847b51a9bfc735384b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/CodeGenerating/cecil-0.11.4/rocks/Mono.Cecil.Rocks/ParameterReferenceRocks.cs using Guid(d276fe9256961b847b51a9bfc735384b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '32f95fb9936ee3875aaee7b3ca25b427') in 0.0106684 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/FishNet/Demos/Benchmarks/NetworkTransform/Prefabs/NetworkTransform Benchmark 3D Rigidbodies.prefab
+  artifactKey: Guid(dafef736ca1ae384e9a19eb672843563) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Demos/Benchmarks/NetworkTransform/Prefabs/NetworkTransform Benchmark 3D Rigidbodies.prefab using Guid(dafef736ca1ae384e9a19eb672843563) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5fc6cf64a5e44c600fa31e683c15cc5f') in 0.0621574 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 25
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/_GameFiles/Prefabs
+  artifactKey: Guid(ad89a38e053dfbb4abb018b678936e3d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_GameFiles/Prefabs using Guid(ad89a38e053dfbb4abb018b678936e3d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '144b7199c87b250e77b67f59df558421') in 0.0007608 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/FishNet/CodeGenerating/cecil-0.11.4/rocks/Mono.Cecil.Rocks/ModuleDefinitionRocks.cs
+  artifactKey: Guid(d90334a1cd085c047b9b8eddaa65cf09) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/CodeGenerating/cecil-0.11.4/rocks/Mono.Cecil.Rocks/ModuleDefinitionRocks.cs using Guid(d90334a1cd085c047b9b8eddaa65cf09) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'be2ee3f75127ede0ba4448a81fe108c7') in 0.011374 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/FishNet/Demos/Benchmarks/NetworkTransform/Prefabs/NetworkTransform Benchmark Cubes.prefab
+  artifactKey: Guid(f32d4c19de900e64cb73cedcb8ba6f70) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Demos/Benchmarks/NetworkTransform/Prefabs/NetworkTransform Benchmark Cubes.prefab using Guid(f32d4c19de900e64cb73cedcb8ba6f70) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2a1594079548392669b15af98a8965c3') in 0.0469102 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/FishNet/Demos/ColliderRollback/Prefabs/Rollback Visualization/TextCanvas.prefab
+  artifactKey: Guid(a7bbd13c7452746409efbaeae6a0d8e3) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Demos/ColliderRollback/Prefabs/Rollback Visualization/TextCanvas.prefab using Guid(a7bbd13c7452746409efbaeae6a0d8e3) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '90c2ebff18e829551220d59b9ebefb3e') in 0.0409563 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 17
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/FishNet/Demos/ColliderRollback/Materials/Rollback Visualization/ServerPosition.mat
+  artifactKey: Guid(14cdcc3d5d8692d469297ede7ced7ab8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Demos/ColliderRollback/Materials/Rollback Visualization/ServerPosition.mat using Guid(14cdcc3d5d8692d469297ede7ced7ab8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '23a73aed0161d8baf2a4855aefca03ab') in 0.0136183 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/FishNet/Demos/Benchmarks/NetworkTransform/Scripts/MoveRandomlyNonPhysics.cs
+  artifactKey: Guid(9880e85651efd71469092ce519317f7b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Demos/Benchmarks/NetworkTransform/Scripts/MoveRandomlyNonPhysics.cs using Guid(9880e85651efd71469092ce519317f7b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7a06189abd0e9f9439ceee18e8460b6a') in 0.0100893 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/FishNet/Demos/Prediction/CharacterController/Prefabs/CharacterControllerPrediction.prefab
+  artifactKey: Guid(5b712878ecece354ba4ffb026c0a221c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Demos/Prediction/CharacterController/Prefabs/CharacterControllerPrediction.prefab using Guid(5b712878ecece354ba4ffb026c0a221c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'bf516d781ff38651db8b2e615f46be1c') in 0.0368908 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 17
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/FishNet/CodeGenerating/cecil-0.11.4/rocks/Mono.Cecil.Rocks/TypeDefinitionRocks.cs
+  artifactKey: Guid(b4d5393ac3307a84ca5babfbdcad9eea) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/CodeGenerating/cecil-0.11.4/rocks/Mono.Cecil.Rocks/TypeDefinitionRocks.cs using Guid(b4d5393ac3307a84ca5babfbdcad9eea) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a8d7bbc567693518cfe24f9aa0a618c5') in 0.0124923 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/FishNet/Demos/Prediction/Rigidbody/Materials/OrangeMat.mat
+  artifactKey: Guid(927568f7fc1cfa14ca78ab4e2ecd8d76) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Demos/Prediction/Rigidbody/Materials/OrangeMat.mat using Guid(927568f7fc1cfa14ca78ab4e2ecd8d76) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4c624b65323da283ac15a8522fe27a83') in 0.0135014 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/FishNet/Demos/Prediction/Rigidbody/Materials/BlueMat.mat
+  artifactKey: Guid(67717b2583b1d8644a7ed4857736c9cd) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Demos/Prediction/Rigidbody/Materials/BlueMat.mat using Guid(67717b2583b1d8644a7ed4857736c9cd) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5bbba48d9bf349780e6b23d30c940ad9') in 0.0114075 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/FishNet/Demos/SceneManager/Additive Scenes/Models/Tree.fbx
+  artifactKey: Guid(d912959aabd6a3e439552066ae82eb71) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Demos/SceneManager/Additive Scenes/Models/Tree.fbx using Guid(d912959aabd6a3e439552066ae82eb71) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '08dedb9fff25ae85b18c9a1fbc201db2') in 0.1013026 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/FishNet/Demos/ColliderRollback/Models/Weapons/Glock.obj
+  artifactKey: Guid(c1232b0a1b78ddf44bd877453fb7a84c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Demos/ColliderRollback/Models/Weapons/Glock.obj using Guid(c1232b0a1b78ddf44bd877453fb7a84c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '37171a9a1d03e83d2739086e2c3a885d') in 0.0330278 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 14
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/FishNet/Demos/Prediction/CharacterController/Textures/FlatInterpolation_Img.png
+  artifactKey: Guid(e93a25d03197614429e1a8b5600d5a97) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Demos/Prediction/CharacterController/Textures/FlatInterpolation_Img.png using Guid(e93a25d03197614429e1a8b5600d5a97) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c9d78d75fc00018bbfd6a2bb2bf679a5') in 0.0367964 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/FishNet/Demos/SceneManager/Additive Scenes/Prefabs/Player.prefab
+  artifactKey: Guid(6331b3542e64a564c81bc39cedf70c8d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Demos/SceneManager/Additive Scenes/Prefabs/Player.prefab using Guid(6331b3542e64a564c81bc39cedf70c8d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3e814bfa5bcdd452ecccd1a1946967df') in 0.047645 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 26
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/FishNet/Runtime/Editor/Configuring/EditorCloning/EditorCloneType.cs
+  artifactKey: Guid(9ef534ed79b320b4c8961e3666159de1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Editor/Configuring/EditorCloning/EditorCloneType.cs using Guid(9ef534ed79b320b4c8961e3666159de1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd784ed3d44d41101824fe8201bd797cf') in 0.0096744 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/FishNet/Demos/SceneManager/Additive Scenes/Scripts/Player.cs
+  artifactKey: Guid(c8541d1cca4da7043b84a0d563939dea) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Demos/SceneManager/Additive Scenes/Scripts/Player.cs using Guid(c8541d1cca4da7043b84a0d563939dea) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e11c8570f3ca3eae9e712353871b2b49') in 0.0102628 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/FishNet/Runtime/Editor/Textures/Icon/fishnet_light.png
+  artifactKey: Guid(bf9191e2e07d29749bca3a1ae44e4bc8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Editor/Textures/Icon/fishnet_light.png using Guid(bf9191e2e07d29749bca3a1ae44e4bc8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c499283879adaf652d5a7040beff89be') in 0.029167 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/FishNet/Demos/SceneManager/Additive Scenes/Materials/Ground.mat
+  artifactKey: Guid(83bc8ce733133754198df883775fe67b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Demos/SceneManager/Additive Scenes/Materials/Ground.mat using Guid(83bc8ce733133754198df883775fe67b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '757c051710e1c661fd6d27c8276e103e') in 0.0123904 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/FishNet/Runtime/Editor/Textures/UI/FishNet_Text.png
+  artifactKey: Guid(9f392fdb366cd42408f283227989684c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Editor/Textures/UI/FishNet_Text.png using Guid(9f392fdb366cd42408f283227989684c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e08c5fb483eeae6e0831a47e2afd6440') in 0.0353062 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/FishNet/Runtime/Generated/Component/Prediction/NetworkTrigger.cs
+  artifactKey: Guid(3dc97a8b9e628044e83004c93095c14d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Generated/Component/Prediction/NetworkTrigger.cs using Guid(3dc97a8b9e628044e83004c93095c14d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ee124b630d35493768a41bb2399306dd') in 0.0112566 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/FishNet/Runtime/Generated/Component/Prediction/RigidbodyPauser.cs
+  artifactKey: Guid(9536377524ca5db43aae431f983ab21f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Generated/Component/Prediction/RigidbodyPauser.cs using Guid(9536377524ca5db43aae431f983ab21f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5849def4b8a641a5284d7f71b4dc68e4') in 0.0098962 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/FishNet/Runtime/Generated/Component/Prediction/RigidbodyType.cs
+  artifactKey: Guid(7cf2d3fc2ff7a9042b4b7618db15b482) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Generated/Component/Prediction/RigidbodyType.cs using Guid(7cf2d3fc2ff7a9042b4b7618db15b482) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '903751f0a0b1f108c1c6e275320d4ed4') in 0.0120562 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/FishNet/Runtime/Generated/Component/Prediction/NetworkCollision.cs
+  artifactKey: Guid(40bcde17fa5e03f44b87f9963ac281b3) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Generated/Component/Prediction/NetworkCollision.cs using Guid(40bcde17fa5e03f44b87f9963ac281b3) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '94d451520c4248de9463fac5820422c7') in 0.0113051 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/FishNet/CodeGenerating/cecil-0.11.4/rocks/Mono.Cecil.Rocks/ILParser.cs
+  artifactKey: Guid(2916628c81c279046adb746612d6067b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/CodeGenerating/cecil-0.11.4/rocks/Mono.Cecil.Rocks/ILParser.cs using Guid(2916628c81c279046adb746612d6067b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0e8837b9f03605d06bba1320fe97bf5b') in 0.0121619 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/FishNet/Runtime/Managing/Debugging/Editor/DebugManagerEditor.cs
+  artifactKey: Guid(e6de332294b6706489cb1de30b878ac7) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Managing/Debugging/Editor/DebugManagerEditor.cs using Guid(e6de332294b6706489cb1de30b878ac7) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ec48968dcc330a7361f107f45bb69fa6') in 0.0116379 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/FishNet/Runtime/Generated/Component/Utility/DetachableNetworkTickSmoother.cs
+  artifactKey: Guid(c631fa10037fa844292bacd140d7c7f9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Generated/Component/Utility/DetachableNetworkTickSmoother.cs using Guid(c631fa10037fa844292bacd140d7c7f9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1a313999a1b55ee7871fde9842fae444') in 0.0110585 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP LIT.shadergraph
+  artifactKey: Guid(ca2ed216f98028c4dae6c5224a952b3c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP LIT.shadergraph using Guid(ca2ed216f98028c4dae6c5224a952b3c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a093c0c72c1fe632a4de7083b59e35c4') in 0.0292954 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/TextMesh Pro/Shaders/TMP_Sprite.shader
+  artifactKey: Guid(cf81c85f95fe47e1a27f6ae460cf182c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TextMesh Pro/Shaders/TMP_Sprite.shader using Guid(cf81c85f95fe47e1a27f6ae460cf182c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '617e34ee7c51ebd79c7f3018e1dd821f') in 0.0109576 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/FishNet/Runtime/Generated/Component/TickSmoothing/TickSmootherController.Threaded.cs
+  artifactKey: Guid(08a69e2de19910a4c848f7c34af11e41) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Generated/Component/TickSmoothing/TickSmootherController.Threaded.cs using Guid(08a69e2de19910a4c848f7c34af11e41) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '253dfc647ed6c894b5ff1c6620d5208b') in 0.0093138 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/FishNet/Runtime/Managing/Logging/Editor/LevelLoggingConfigurationEditor.cs
+  artifactKey: Guid(b815d3a75a4bcc54b907a07e83c7b7cb) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Managing/Logging/Editor/LevelLoggingConfigurationEditor.cs using Guid(b815d3a75a4bcc54b907a07e83c7b7cb) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '81cc420bf54e599646eb8fc52344b739') in 0.0101974 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/FishNet/Runtime/Managing/Object/PrefabObjects/DefaultPrefabObjects.cs
+  artifactKey: Guid(3ad70174b079c2f4ebc7931d3dd1af6f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Managing/Object/PrefabObjects/DefaultPrefabObjects.cs using Guid(3ad70174b079c2f4ebc7931d3dd1af6f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '926761ac7cb496b782205609430bf9e5') in 0.0102352 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/FishNet/Runtime/Managing/Client/Object/ClientObjects.RpcLinks.cs
+  artifactKey: Guid(2a20cc3f399aa614c931c9b45205937b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Managing/Client/Object/ClientObjects.RpcLinks.cs using Guid(2a20cc3f399aa614c931c9b45205937b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '54eeca3448f96564006f9862ac64bdb2') in 0.010382 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/FishNet/CodeGenerating/cecil-0.11.4/Mono.Cecil/TypeDefinitionCollection.cs
+  artifactKey: Guid(4440ec34ba0da7b4aac0fc4c009035aa) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/CodeGenerating/cecil-0.11.4/Mono.Cecil/TypeDefinitionCollection.cs using Guid(4440ec34ba0da7b4aac0fc4c009035aa) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ceec59baf7c2276fdc00098908ab2948') in 0.010233 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/FishNet/CodeGenerating/cecil-0.11.4/Mono.Cecil/ReferenceType.cs
+  artifactKey: Guid(32a78d7552e92774cbf44ddd46fb7aa4) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/CodeGenerating/cecil-0.11.4/Mono.Cecil/ReferenceType.cs using Guid(32a78d7552e92774cbf44ddd46fb7aa4) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '898444c8885c4d0ecc3e109961f0e57b') in 0.0098352 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/FishNet/Runtime/Generated/Component/TickSmoothing/TickSmootherController.cs
+  artifactKey: Guid(c189fd5371510434a9a879e928422705) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Generated/Component/TickSmoothing/TickSmootherController.cs using Guid(c189fd5371510434a9a879e928422705) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'af87f72780de18ffc0ea0444799390e3') in 0.0092407 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Settings/PlayMode/NewPlayModeScenario(1).asset
+  artifactKey: Guid(d3faa240ae1b81c4e84df4f2596f1278) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Settings/PlayMode/NewPlayModeScenario(1).asset using Guid(d3faa240ae1b81c4e84df4f2596f1278) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '90a6488989ccde60187d89dc6767d1b5') in 0.0818179 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/FishNet/Runtime/Managing/Scened/Events/LoadSceneEventArgs.cs
+  artifactKey: Guid(86278568f8087de49b0908f148501993) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Managing/Scened/Events/LoadSceneEventArgs.cs using Guid(86278568f8087de49b0908f148501993) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3a1bfc8cecfafaf50230d90a3efce96b') in 0.0106427 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/FishNet/Runtime/Managing/Scened/Events/UnloadSceneEventArgs.cs
+  artifactKey: Guid(2c24765fea85b564aa331b529f324f92) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Managing/Scened/Events/UnloadSceneEventArgs.cs using Guid(2c24765fea85b564aa331b529f324f92) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8e42e35002963e744f0b1451a342a793') in 0.0139677 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/FishNet/Runtime/Observing/Conditions/ScriptableObjects/OwnerOnlyCondition.asset
+  artifactKey: Guid(bcf92670d91dbb74dad77c56b9b8712e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Observing/Conditions/ScriptableObjects/OwnerOnlyCondition.asset using Guid(bcf92670d91dbb74dad77c56b9b8712e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '349b774aa7e875c996e8d2c66113f1cd') in 0.0136942 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/FishNet/Runtime/Plugins/ColliderRollback/Scripts/ColliderRollback.Threaded.cs
+  artifactKey: Guid(e8e604e0a2709484193cda1a6d03b5b5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Plugins/ColliderRollback/Scripts/ColliderRollback.Threaded.cs using Guid(e8e604e0a2709484193cda1a6d03b5b5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0319d67356f2e7e95ce39162e43d1fba') in 0.009694 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/FishNet/Runtime/Plugins/ColliderRollback/Scripts/RollbackManager.Threaded.cs
+  artifactKey: Guid(d26b760e7ad25ab409143779624d67c9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Plugins/ColliderRollback/Scripts/RollbackManager.Threaded.cs using Guid(d26b760e7ad25ab409143779624d67c9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7a68c5ccda4d272af444c1889be424af') in 0.0096529 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/FishNet/Runtime/Managing/Server/Editor/ServerManagerEditor.cs
+  artifactKey: Guid(da6ea97e6b868974e8ac139fe545e986) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Managing/Server/Editor/ServerManagerEditor.cs using Guid(da6ea97e6b868974e8ac139fe545e986) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '03ce1373bbf95968db9418325acc7684') in 0.0115151 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/FishNet/Demos/SceneManager/Additive Scenes/Scenes/AdditiveScenes_0/ReflectionProbe-0.exr
+  artifactKey: Guid(8f9333d1d50759749b86feeaf8c086f3) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Demos/SceneManager/Additive Scenes/Scenes/AdditiveScenes_0/ReflectionProbe-0.exr using Guid(8f9333d1d50759749b86feeaf8c086f3) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '067a7cb57249070225dcd76da88faa72') in 0.0363419 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/FishNet/Demos/Prediction/Rigidbody/Scripts/Prefabs/RigidbodyPrediction.prefab
+  artifactKey: Guid(26a567abbe21227428f5c3d309d1d73c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Demos/Prediction/Rigidbody/Scripts/Prefabs/RigidbodyPrediction.prefab using Guid(26a567abbe21227428f5c3d309d1d73c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8af1ef21b7097db44cbe50a9dc03ccdc') in 0.0403547 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 27
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/FishNet/Runtime/Generated/Component/TickSmoothing/Editor/NetworkTickSmootherEditor.cs
+  artifactKey: Guid(f51697e093480ab429a4a2f47f545f92) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Generated/Component/TickSmoothing/Editor/NetworkTickSmootherEditor.cs using Guid(f51697e093480ab429a4a2f47f545f92) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ab4fcbf622c59b25dc079b83508a2eca') in 0.011693 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/FishNet/Runtime/Plugins/ColliderRollback/Scripts/ColliderRollback.Types.cs
+  artifactKey: Guid(83b62057280ff8e4faf4a7344b9f3bda) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Plugins/ColliderRollback/Scripts/ColliderRollback.Types.cs using Guid(83b62057280ff8e4faf4a7344b9f3bda) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e745dc736b34938fc4ee0cec625d19fb') in 0.0122801 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/FishNet/Demos/ColliderRollback/Models/Weapons/Materials/Mesh1_Group2_Group1_ModelMat.mat
+  artifactKey: Guid(15a077ea89f165e44938d08352278a6d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Demos/ColliderRollback/Models/Weapons/Materials/Mesh1_Group2_Group1_ModelMat.mat using Guid(15a077ea89f165e44938d08352278a6d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9c24ee72f6ac839d4a7497bb276a8507') in 0.0158717 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/FishNet/Runtime/Managing/Scened/Broadcast/SceneBroadcasts.cs
+  artifactKey: Guid(698a94b4f8664ac4ab108deae0ba3b7c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Managing/Scened/Broadcast/SceneBroadcasts.cs using Guid(698a94b4f8664ac4ab108deae0ba3b7c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '113a8edd2749e302502206c4bd770296') in 0.0139377 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/FishNet/Runtime/Plugins/GameKit/Dependencies/Utilities/NewInput.cs
+  artifactKey: Guid(ea6d91237dc169249b4a375e7e9eef00) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Plugins/GameKit/Dependencies/Utilities/NewInput.cs using Guid(ea6d91237dc169249b4a375e7e9eef00) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4a6f9d2d4e08aeef6ec4015a28845d72') in 0.0097068 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/FishNet/Runtime/Plugins/GameKit/Dependencies/Utilities/Strings.cs
+  artifactKey: Guid(b396f2be4de550a4e92b552650311600) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Plugins/GameKit/Dependencies/Utilities/Strings.cs using Guid(b396f2be4de550a4e92b552650311600) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd04b2956ff248a2931433186cc00dff1') in 0.013687 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/FishNet/Runtime/Plugins/GameKit/Dependencies/Utilities/HashSets.cs
+  artifactKey: Guid(552af765f3c527b4bb6d72c672044024) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Plugins/GameKit/Dependencies/Utilities/HashSets.cs using Guid(552af765f3c527b4bb6d72c672044024) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5ec8d007c214efb5556e99cff8edfb78') in 0.0110304 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/FishNet/Runtime/Plugins/GameKit/Dependencies/Utilities/Dictionaries.cs
+  artifactKey: Guid(9d31d19bc39eb6041bad18d8eb68ed68) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Plugins/GameKit/Dependencies/Utilities/Dictionaries.cs using Guid(9d31d19bc39eb6041bad18d8eb68ed68) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4e81f4f2d63677ae475d3e91d7c3d7b7') in 0.0116976 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/FishNet/Runtime/Plugins/GameKit/Dependencies/Utilities/Bytes.cs
+  artifactKey: Guid(26489022ceafbfe4d85bfd5cccf37303) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Plugins/GameKit/Dependencies/Utilities/Bytes.cs using Guid(26489022ceafbfe4d85bfd5cccf37303) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'bc52872dc589eb109e28c2aea3a95b01') in 0.0110948 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/FishNet/Runtime/Transporting/Transports/Tugboat/LiteNetLib/BaseChannel.cs
+  artifactKey: Guid(70b7c357a9f57f5479c5d94550d26280) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Transporting/Transports/Tugboat/LiteNetLib/BaseChannel.cs using Guid(70b7c357a9f57f5479c5d94550d26280) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2265b3abc69016d961d5d95ad68419f4') in 0.011009 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/FishNet/Runtime/Transporting/Transports/Tugboat/LiteNetLib/INetEventListener.cs
+  artifactKey: Guid(79436ed5864cf48418ac341ea3c70a6b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Transporting/Transports/Tugboat/LiteNetLib/INetEventListener.cs using Guid(79436ed5864cf48418ac341ea3c70a6b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5b82f15b78d4f79e602453d656eb5b33') in 0.0120898 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/FishNet/Runtime/Transporting/Transports/Synapse/Core/ServerSocket.cs
+  artifactKey: Guid(d9e3840ecbee44b4dac14c1022eeb441) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Transporting/Transports/Synapse/Core/ServerSocket.cs using Guid(d9e3840ecbee44b4dac14c1022eeb441) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9e5a4c22566fdf85e06e58d27d30aacc') in 0.0105832 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/FishNet/Runtime/Transporting/Transports/Tugboat/LiteNetLib/LiteNetLib.csproj
+  artifactKey: Guid(1ec83424c5410b04aab06dddca60e7f6) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Transporting/Transports/Tugboat/LiteNetLib/LiteNetLib.csproj using Guid(1ec83424c5410b04aab06dddca60e7f6) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a9debc1f1c22fc8eb08b1a891cd334a1') in 0.0089305 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/FishNet/Runtime/Plugins/GameKit/Dependencies/Utilities/Editing.cs
+  artifactKey: Guid(dd42f76391fc1254f82767dbf1a4bc8b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Plugins/GameKit/Dependencies/Utilities/Editing.cs using Guid(dd42f76391fc1254f82767dbf1a4bc8b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6964eb925a57bd3e606a2cfde3733b70') in 0.0108048 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/FishNet/Runtime/Transporting/Transports/Tugboat/LiteNetLib/InternalPackets.cs
+  artifactKey: Guid(b8582459906515843a2f2adb010c3fd7) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Transporting/Transports/Tugboat/LiteNetLib/InternalPackets.cs using Guid(b8582459906515843a2f2adb010c3fd7) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '369f41a796efae0bbc21bbb8884e1954') in 0.0109037 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/FishNet/Runtime/Transporting/Transports/Synapse/Synapse.asmdef
+  artifactKey: Guid(aca4fca328231064c9c1fa8cccd971cf) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Transporting/Transports/Synapse/Synapse.asmdef using Guid(aca4fca328231064c9c1fa8cccd971cf) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8e537d4cc9a8c65ae7bbf602508a6943') in 0.0099623 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/FishNet/Runtime/Transporting/Transports/Tugboat/LiteNetLib/ReliableChannel.cs
+  artifactKey: Guid(f7e20c169333af54fa233b0d70b19a61) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Transporting/Transports/Tugboat/LiteNetLib/ReliableChannel.cs using Guid(f7e20c169333af54fa233b0d70b19a61) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1a27a4981b24c0cf629d64e364d54683') in 0.0112514 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/FishNet/Runtime/Transporting/Transports/Tugboat/LiteNetLib/NetManager.cs
+  artifactKey: Guid(37d95580df7122c44b9333cd3ab77732) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Transporting/Transports/Tugboat/LiteNetLib/NetManager.cs using Guid(37d95580df7122c44b9333cd3ab77732) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '192771c5743f57a2752b0ee00cd80ea2') in 0.0101471 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/FishNet/Runtime/Transporting/Transports/Tugboat/LiteNetLib/PausedSocketFix.cs
+  artifactKey: Guid(85ea50adb87db074c9a1c587f35aebb2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Transporting/Transports/Tugboat/LiteNetLib/PausedSocketFix.cs using Guid(85ea50adb87db074c9a1c587f35aebb2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'bc72b26a647bd7aa680456d72860b770') in 0.010411 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/FishNet/Runtime/Plugins/GameKit/Dependencies/Utilities/Types/DDOL.cs
+  artifactKey: Guid(4e0b25628cfd4f241a22a7c0ee2b932f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Plugins/GameKit/Dependencies/Utilities/Types/DDOL.cs using Guid(4e0b25628cfd4f241a22a7c0ee2b932f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4aafb42af5ee418a6ef234196e651f6a') in 0.010537 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/FishNet/Runtime/Plugins/GameKit/Dependencies/Utilities/Types/IOrderable.cs
+  artifactKey: Guid(310411b63c217834297f4b81bda8b175) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Plugins/GameKit/Dependencies/Utilities/Types/IOrderable.cs using Guid(310411b63c217834297f4b81bda8b175) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '75bc0317e502fdfc1e50b35dec81c47f') in 0.0125878 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/SynapseSocket.csproj
+  artifactKey: Guid(2bffe6d322e7aa54f9050b06b7d6a472) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/SynapseSocket.csproj using Guid(2bffe6d322e7aa54f9050b06b7d6a472) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '775e3eda9d4cc43651897f441202f0e1') in 0.0091445 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/Connections/ConnectionState.cs
+  artifactKey: Guid(b6bedf0273f3f5b4bb7d758546c51c64) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/Connections/ConnectionState.cs using Guid(b6bedf0273f3f5b4bb7d758546c51c64) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'cbbd421ddd3c0f1bbe3567e390d6fb52') in 0.009255 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/Packets/PacketSegmenter.cs
+  artifactKey: Guid(c236d0e4682446847a87ba66a4c249ca) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/Packets/PacketSegmenter.cs using Guid(c236d0e4682446847a87ba66a4c249ca) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a8f72e46bbf068aaaa41acbaaf6205ac') in 0.0107722 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/Core/SynapseManager.Maintenance.cs
+  artifactKey: Guid(c9e19fd9e15a7754fa2b4468070285d5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/Core/SynapseManager.Maintenance.cs using Guid(c9e19fd9e15a7754fa2b4468070285d5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b356ec8f5b1c180a2a13c92e1fe9ccdb') in 0.0107213 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/Diagnostics/Telemetry.cs
+  artifactKey: Guid(e2e5a6759315d3345b9c56f288024fa3) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/Diagnostics/Telemetry.cs using Guid(e2e5a6759315d3345b9c56f288024fa3) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'fa71886a541d3f7ad1a2bc94bb8b5104') in 0.0104269 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/FishNet/Runtime/Plugins/GameKit/Dependencies/Utilities/Types/ScrollbarValueSetter.cs
+  artifactKey: Guid(3cb592f43ed49de44bf7d5407b88391f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Plugins/GameKit/Dependencies/Utilities/Types/ScrollbarValueSetter.cs using Guid(3cb592f43ed49de44bf7d5407b88391f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3e1fe633bcf0aa959db7bf13c9879657') in 0.0106073 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/FishNet/Runtime/Plugins/ColliderRollback/Scripts/RollbackManager.Threaded.Types.cs
+  artifactKey: Guid(3b7001cad72b98c4a85dbde737dcaf43) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Plugins/ColliderRollback/Scripts/RollbackManager.Threaded.Types.cs using Guid(3b7001cad72b98c4a85dbde737dcaf43) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'af0230fcba08b2afc96f66c58b4bfc23') in 0.0098002 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/FishNet/Demos/HashGrid/Scripts/GridSpawner.cs
+  artifactKey: Guid(5f70001444cb8ef49bef71f3b6e3a925) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Demos/HashGrid/Scripts/GridSpawner.cs using Guid(5f70001444cb8ef49bef71f3b6e3a925) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f71573385f2a5abcbc25fb9d6ac9e20e') in 0.0101692 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/Security/FilterResult.cs
+  artifactKey: Guid(eeb4470690252e84dadf925c00c45706) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/Security/FilterResult.cs using Guid(eeb4470690252e84dadf925c00c45706) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3b49bf3258ae6a4b06ceb1693aed31f4') in 0.0109616 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/Security/SignatureValidatorBase.cs
+  artifactKey: Guid(9541c8ee10c7c184a8ac1a7b28ae773e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/Security/SignatureValidatorBase.cs using Guid(9541c8ee10c7c184a8ac1a7b28ae773e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '129d3b4b104650aabd3a3a2f4393b1e3') in 0.0149145 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/Transport/TransmissionEngine.cs
+  artifactKey: Guid(4cf2b0d2f8c7f0c48a8e3c57a8f3a741) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/Transport/TransmissionEngine.cs using Guid(4cf2b0d2f8c7f0c48a8e3c57a8f3a741) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1c52ed6a4ac9322b56a3e42ce6dcd136') in 0.0128236 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/FishNet/Runtime/Transporting/Transports/Tugboat/LiteNetLib/Utils/NetDataReader.cs
+  artifactKey: Guid(2876e12b475627f448ca5a6850748bc3) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Transporting/Transports/Tugboat/LiteNetLib/Utils/NetDataReader.cs using Guid(2876e12b475627f448ca5a6850748bc3) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '61521e6327a72eb4e3892b2d7fcc9310') in 0.0107031 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/FishNet/Runtime/Transporting/Transports/Tugboat/LiteNetLib/Utils/NetSerializer.cs
+  artifactKey: Guid(503136cdfd845ea439d6eb1e7fcfa924) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Transporting/Transports/Tugboat/LiteNetLib/Utils/NetSerializer.cs using Guid(503136cdfd845ea439d6eb1e7fcfa924) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'bb225751ce4a109438a941a1b6eaa025') in 0.0132617 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/Security/ISignatureValidator.cs
+  artifactKey: Guid(20702e0efc7066b4e9cc60a77d23c594) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/Security/ISignatureValidator.cs using Guid(20702e0efc7066b4e9cc60a77d23c594) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7ac0899942ccac44b1c71125bb9c9730') in 0.0119171 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/CodeBoost/Logging/LoggerLevel.cs
+  artifactKey: Guid(e732bcc2c514d8c49a67e86344b8ff7b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/CodeBoost/Logging/LoggerLevel.cs using Guid(e732bcc2c514d8c49a67e86344b8ff7b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '96c11aa08a272a795f7b1e8fbfe10095') in 0.0111893 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/CodeBoost/Environment/IApplicationState.cs
+  artifactKey: Guid(ee2a9a53a96b21a4bbff019dcd24608d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/CodeBoost/Environment/IApplicationState.cs using Guid(ee2a9a53a96b21a4bbff019dcd24608d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1ce52de546015c6f5689cddad052bfc9') in 0.0115754 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/CodeBoost/Logging/ConsoleLogger.cs
+  artifactKey: Guid(056be24ffa1f7614ba406bdae2731f2d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/CodeBoost/Logging/ConsoleLogger.cs using Guid(056be24ffa1f7614ba406bdae2731f2d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '205de8f527e6a3177f2e1b21b9fc6ae3') in 0.011019 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/FishNet/Runtime/Plugins/GameKit/Dependencies/Utilities/Types/ObjectPooling/README.txt
+  artifactKey: Guid(bc20ec02dbc4fea4aa15d8b2c132de4c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Plugins/GameKit/Dependencies/Utilities/Types/ObjectPooling/README.txt using Guid(bc20ec02dbc4fea4aa15d8b2c132de4c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'bc6e67d35234db817d8ebfdfd2e8016a') in 0.0105008 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/CodeBoost/Logging/ILogger.cs
+  artifactKey: Guid(07c83916caa16644b952fabf0e906fad) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/CodeBoost/Logging/ILogger.cs using Guid(07c83916caa16644b952fabf0e906fad) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0bbdef107b0b2e93a0dc1a52414b1ae8') in 0.0113255 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/FishNet/Runtime/Plugins/GameKit/Dependencies/Utilities/Types/Editor/SceneDrawer.cs
+  artifactKey: Guid(c144891e57ef5054d9b7e03b82c00cf2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Plugins/GameKit/Dependencies/Utilities/Types/Editor/SceneDrawer.cs using Guid(c144891e57ef5054d9b7e03b82c00cf2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3e2cb9db1edd428b19e19b67d12d1e10') in 0.0109674 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/FishNet/Runtime/Managing/Observing/ObserverManager.LevelOfDetail.cs
+  artifactKey: Guid(72fa5d7278196bd4f82ad85cd7d20038) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Managing/Observing/ObserverManager.LevelOfDetail.cs using Guid(72fa5d7278196bd4f82ad85cd7d20038) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3b3b04753f84c767c6ccc7f01839b586') in 0.011983 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/CodeBoost/Performance/ResettableT0T1DictionaryPool.cs
+  artifactKey: Guid(00a60f41618a90a4ba2063a06f3e09a5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/CodeBoost/Performance/ResettableT0T1DictionaryPool.cs using Guid(00a60f41618a90a4ba2063a06f3e09a5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f3bbdd707611ae33a4025d38fa1bc271') in 0.0104406 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/CodeBoost/Performance/ThreadLocalStackWrapper.cs
+  artifactKey: Guid(526a0f611fa749f4d95cc2a541ae5fbe) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/CodeBoost/Performance/ThreadLocalStackWrapper.cs using Guid(526a0f611fa749f4d95cc2a541ae5fbe) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0da80a862d6d937c7a2bc31e4a186f20') in 0.0103505 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/CodeBoost/Performance/DictionaryPool.cs
+  artifactKey: Guid(75f32e842c87e42488052042a2ae7de1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/CodeBoost/Performance/DictionaryPool.cs using Guid(75f32e842c87e42488052042a2ae7de1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'aa7adb4d9985d217bb64c5ca2efbf0cc') in 0.0101623 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/CodeBoost/Performance/ResettableT1SortedListPool.cs
+  artifactKey: Guid(6447b67661fcae447a8b8f811ba7ef20) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/CodeBoost/Performance/ResettableT1SortedListPool.cs using Guid(6447b67661fcae447a8b8f811ba7ef20) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2d35d2e47cef7cff3925c526492b962c') in 0.0118121 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/CodeBoost/Performance/QueuePool.cs
+  artifactKey: Guid(2aa8e5eca0632fc4faf351b3327a9b01) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/CodeBoost/Performance/QueuePool.cs using Guid(2aa8e5eca0632fc4faf351b3327a9b01) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c7a55ddec01344184d994a76de31d581') in 0.0107298 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/CodeBoost/Performance/UTF8EncodingPool.cs
+  artifactKey: Guid(968c7bd7e2d5ff945864c30d96ab9d0f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/CodeBoost/Performance/UTF8EncodingPool.cs using Guid(968c7bd7e2d5ff945864c30d96ab9d0f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9c62e8af2c6a6b376999b5ae7e2414a1') in 0.0107328 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/Core/Configuration/NatTraversalConfig.cs
+  artifactKey: Guid(53502acd29fb21e408cbec4a8d140b5b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/Core/Configuration/NatTraversalConfig.cs using Guid(53502acd29fb21e408cbec4a8d140b5b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0376e5ed88ea052ca79b70f3d348071a') in 0.0106751 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/Core/Configuration/UnreliableSegmentMode.cs
+  artifactKey: Guid(97deb0d4f4212a04eaa5cd7ce0c5a3d6) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/Core/Configuration/UnreliableSegmentMode.cs using Guid(97deb0d4f4212a04eaa5cd7ce0c5a3d6) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0ff49d4640db5caeb9a42d1ae7d43030') in 0.010441 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/CodeBoost/Types/RingBuffer.cs
+  artifactKey: Guid(f2bd52d360e4406468da1fec5510d40c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/CodeBoost/Types/RingBuffer.cs using Guid(f2bd52d360e4406468da1fec5510d40c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b768708075f9b5a7e5f5e0f0a8ab5b01') in 0.0094156 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/CodeBoost/Types/ResettableRingBuffer.cs
+  artifactKey: Guid(6a79b454beca1c54c807befa1270c7ef) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/CodeBoost/Types/ResettableRingBuffer.cs using Guid(6a79b454beca1c54c807befa1270c7ef) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd50541621bb860ac45e63b06b634f060') in 0.0107124 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.070007 seconds.
+  path: Assets/FishNet/Runtime/Plugins/GameKit/Dependencies/Utilities/Types/ObjectPooling/Scripts/ListStack.cs
+  artifactKey: Guid(5d88e910cb7436e44bf78505a26d77ed) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Plugins/GameKit/Dependencies/Utilities/Types/ObjectPooling/Scripts/ListStack.cs using Guid(5d88e910cb7436e44bf78505a26d77ed) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2c1326443f7eeb6d16dfa6053db20165') in 0.0097103 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/FishNet/Runtime/Plugins/GameKit/Dependencies/Utilities/Types/ObjectPooling/Demo/Prefabs/Projectile.prefab
+  artifactKey: Guid(6ed8235e90a17434597bd75f8631dfe4) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Plugins/GameKit/Dependencies/Utilities/Types/ObjectPooling/Demo/Prefabs/Projectile.prefab using Guid(6ed8235e90a17434597bd75f8631dfe4) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c808039b2133e499eabb771bd18ed193') in 0.0515982 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 83
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.803279 seconds.
+  path: Assets/FishNet/Runtime/Serializing/UnityMathmatics/Serializers.UnityMathmaticsHalf.cs
+  artifactKey: Guid(eeb83ce2d1531bc4ea314600a3978c79) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Serializing/UnityMathmatics/Serializers.UnityMathmaticsHalf.cs using Guid(eeb83ce2d1531bc4ea314600a3978c79) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ec6c845b08b5f84163acc076075664fd') in 0.0124281 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.923856 seconds.
+  path: Assets/Settings/PC_PipelineAsset_ForwardRenderer.asset
+  artifactKey: Guid(21469c64e63d20a41887fc73996721fc) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Settings/PC_PipelineAsset_ForwardRenderer.asset using Guid(21469c64e63d20a41887fc73996721fc) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '432d18d088cc596df002f8bcff15c93f') in 0.065137 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/FishNet/CodeGenerating/Extension/TypeReferenceExtensions.cs
+  artifactKey: Guid(239b1b10db80c594d93b7ba4ee2c1ec5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/CodeGenerating/Extension/TypeReferenceExtensions.cs using Guid(239b1b10db80c594d93b7ba4ee2c1ec5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '555c256c09cfab12e65fde610b3720c7') in 0.0101178 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/FishNet/CodeGenerating/Helpers/NetworkConnectionImports.cs
+  artifactKey: Guid(6d061dda8ed87ed48a08020942ad63f6) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/CodeGenerating/Helpers/NetworkConnectionImports.cs using Guid(6d061dda8ed87ed48a08020942ad63f6) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '318ab8e2513030a1eef592bf561cd4e9') in 0.010947 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/FishNet/Runtime/Generated/Component/TickSmoothing/UniversalTickSmoother.Threaded.cs
+  artifactKey: Guid(5dff0ab5f613e944b9ca9c62e6783e7f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Generated/Component/TickSmoothing/UniversalTickSmoother.Threaded.cs using Guid(5dff0ab5f613e944b9ca9c62e6783e7f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'bce1372e4d6adcb93816e4109ea2fb4f') in 0.0118515 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/TextMesh Pro/Shaders/TMPro_Surface.cginc
+  artifactKey: Guid(d930090c0cd643c7b55f19a38538c162) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TextMesh Pro/Shaders/TMPro_Surface.cginc using Guid(d930090c0cd643c7b55f19a38538c162) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '345c0ffb65c514198bdac9bbadc4c9aa') in 0.0095663 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.546533 seconds.
+  path: Assets/FishNet/Runtime/Plugins/ColliderRollback/Scripts/RollbackManager.cs
+  artifactKey: Guid(b185516acd802904383e2a5f1a666750) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Plugins/ColliderRollback/Scripts/RollbackManager.cs using Guid(b185516acd802904383e2a5f1a666750) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8e88235829fe67a5390c53a98ac35a4f') in 0.0113629 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.415981 seconds.
+  path: Assets/FishNet/Runtime/Generated/Component/NetworkTransform/Editor/NetworkTransformEditor.cs
+  artifactKey: Guid(3ed56c899b8ecf241a2bc3e40a2dabc1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Generated/Component/NetworkTransform/Editor/NetworkTransformEditor.cs using Guid(3ed56c899b8ecf241a2bc3e40a2dabc1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '842ae5c933d9a268a68dec7cc431fa27') in 0.0102578 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.423755 seconds.
+  path: Assets/FishNet/Runtime/Plugins/GameKit/Dependencies/Utilities/Lists.cs
+  artifactKey: Guid(b5ae7a9f43f78a345839f65ff75ba384) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Plugins/GameKit/Dependencies/Utilities/Lists.cs using Guid(b5ae7a9f43f78a345839f65ff75ba384) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2ad447f72672413aa0313cd1ed9483ad') in 0.0115674 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.424126 seconds.
+  path: Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/Diagnostics/LatencySimulator.cs
+  artifactKey: Guid(d0bee85b997046649ab569db61aa0cd6) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/Diagnostics/LatencySimulator.cs using Guid(d0bee85b997046649ab569db61aa0cd6) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '83c7e10cbf97f67c49556dad67ffbf11') in 0.0114947 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.419168 seconds.
+  path: Assets/FishNet/Demos/SceneManager (Old Examples)/Prefabs/Player.prefab
+  artifactKey: Guid(bf5f023b4017a5e41a9815ec5745df3d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Demos/SceneManager (Old Examples)/Prefabs/Player.prefab using Guid(bf5f023b4017a5e41a9815ec5745df3d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '539ba8e5ace8fdf27bde0517fca1006e') in 0.0506455 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 18
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/FishNet/Runtime/Transporting/Transports/Tugboat/LiteNetLib/Utils/INetSerializable.cs
+  artifactKey: Guid(c26b17a74d3fb8b498fc89d253f1742a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Transporting/Transports/Tugboat/LiteNetLib/Utils/INetSerializable.cs using Guid(c26b17a74d3fb8b498fc89d253f1742a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'eba44ae3c2a3820b66bdc062172dd1f9') in 0.0105637 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.307261 seconds.
+  path: Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/CodeBoost/Environment/IDEApplicationState.cs
+  artifactKey: Guid(b018639a2facd9d48860a56d37188ead) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/CodeBoost/Environment/IDEApplicationState.cs using Guid(b018639a2facd9d48860a56d37188ead) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ffbd66e6e0e03f42829e457bcad0580f') in 0.0110646 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.420081 seconds.
+  path: Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/CodeBoost/Performance/ResettableQueuePool.cs
+  artifactKey: Guid(07b0c23e1c636f74ea106e141b42f89c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/CodeBoost/Performance/ResettableQueuePool.cs using Guid(07b0c23e1c636f74ea106e141b42f89c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '44003d0988dc77a75872e65c6a603413') in 0.0128242 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.417333 seconds.
+  path: Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/Core/Configuration/NatTraversalMode.cs
+  artifactKey: Guid(e3f70f5a91db75b45ac6238dd674ee10) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/Core/Configuration/NatTraversalMode.cs using Guid(e3f70f5a91db75b45ac6238dd674ee10) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6c6a376efa20d669b829bdee4c89cfdb') in 0.0097746 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/Core/Events/ViolationAction.cs
+  artifactKey: Guid(f09cd30b35c047043b8501c5bfebcdb3) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/Core/Events/ViolationAction.cs using Guid(f09cd30b35c047043b8501c5bfebcdb3) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '680c5b683777c6353acdb8e876264ab8') in 0.0113021 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/Core/Events/ConnectionFailedEventArgs.cs
+  artifactKey: Guid(7c458d2ab7198d84ba2549125b21255e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/Core/Events/ConnectionFailedEventArgs.cs using Guid(7c458d2ab7198d84ba2549125b21255e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '23cab89e13c3e0d4f3a76a5a1241895d') in 0.0112435 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/Core/Events/ConnectionFailedDelegate.cs
+  artifactKey: Guid(d97b38d32e85d4444a13498717c51152) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/FishNet/Runtime/Transporting/Transports/Synapse/SynapseSocket/Core/Events/ConnectionFailedDelegate.cs using Guid(d97b38d32e85d4444a13498717c51152) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'bd9d36684f6ad533df7782fd6db2fb44') in 0.0100033 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 43.423331 seconds.
+  path: Assets/HerePrefabs/Camera.prefab
+  artifactKey: Guid(ad4ee8dd92c30c34f86dc50431755616) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/HerePrefabs/Camera.prefab using Guid(ad4ee8dd92c30c34f86dc50431755616) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e673d9e55c8d6ee053f7c828c7f52774') in 0.0586138 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 12.122447 seconds.
+  path: Assets/_GameFiles/Prefabs/HerePrefabs/Camera.prefab
+  artifactKey: Guid(ad4ee8dd92c30c34f86dc50431755616) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Prefabs/HerePrefabs/Camera.prefab using Guid(ad4ee8dd92c30c34f86dc50431755616) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '36d22309ae151a76cca0dfc9cb3956e4') in 0.0302794 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 3.69 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 10239 unused Assets / (5.3 MB). Loaded Objects now: 10952.
+Memory consumption went from 153.7 MB to 148.4 MB.
+Total: 17.393600 ms (FindLiveObjects: 1.632800 ms CreateObjectMapping: 0.923700 ms MarkObjects: 10.231500 ms  DeleteObjects: 4.604000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 9.558370 seconds.
+  path: Assets/_GameFiles/Scripts/PlayerCamera.cs
+  artifactKey: Guid(dbf18d1598883914e902005c16324c51) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Scripts/PlayerCamera.cs using Guid(dbf18d1598883914e902005c16324c51) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3e0010525978f5862539f377747f97bd') in 0.0194416 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/_GameFiles/Scripts/PlayerMovement.cs
+  artifactKey: Guid(acc18d5525b072a449cee6baddb025c2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Scripts/PlayerMovement.cs using Guid(acc18d5525b072a449cee6baddb025c2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd41e49cb8a8100163119d4c99a27abf0') in 0.0107532 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/_GameFiles/Scripts/HealthPickup.cs
+  artifactKey: Guid(8f5a046f061371f40a006eb208da8eca) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Scripts/HealthPickup.cs using Guid(8f5a046f061371f40a006eb208da8eca) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'cf5ce483d50ef24f9daf82e873e2b8a5') in 0.0094275 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+- Loaded All Assemblies, in  1.713 seconds
+Refreshing native plugins compatible for Editor in 3.46 ms, found 3 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object
+  at Unity.Multiplayer.Playmode.Workflow.Editor.ProjectDataStore..ctor (System.String directory) [0x00076] in .\Library\PackageCache\com.unity.multiplayer.playmode@3acaa705f0f9\Workflow\Editor\Configuration\ProjectDataStore.cs:55 
+  at Unity.Multiplayer.Playmode.Workflow.Editor.ProjectDataStore.GetMain () [0x00001] in .\Library\PackageCache\com.unity.multiplayer.playmode@3acaa705f0f9\Workflow\Editor\Configuration\ProjectDataStore.cs:36 
+  at Unity.Multiplayer.Playmode.Workflow.Editor.WorkflowMainEditorContext..ctor (Unity.Multiplayer.Playmode.VirtualProjects.Editor.MainEditorContext mainEditorContext) [0x00030] in .\Library\PackageCache\com.unity.multiplayer.playmode@3acaa705f0f9\Workflow\Editor\Contexts\WorkflowMainEditorContext.cs:15 
+  at Unity.Multiplayer.Playmode.Workflow.Editor.VirtualProjectWorkflow.InitializeMPPMContexts () [0x0001e] in .\Library\PackageCache\com.unity.multiplayer.playmode@3acaa705f0f9\Workflow\Editor\Workflow\VirtualProjectWorkflow.cs:204 
+  at Unity.Multiplayer.Playmode.Workflow.Editor.VirtualProjectWorkflow+<>c.<.cctor>b__22_0 () [0x0003e] in .\Library\PackageCache\com.unity.multiplayer.playmode@3acaa705f0f9\Workflow\Editor\Workflow\VirtualProjectWorkflow.cs:85 
+  at Unity.Multiplayer.Playmode.VirtualProjects.Editor.EditorContexts.SendReadyEvent () [0x00050] in .\Library\PackageCache\com.unity.multiplayer.playmode@3acaa705f0f9\VirtualProjects\Editor\Contexts\EditorContexts.cs:56 
+  at (wrapper managed-to-native) System.Reflection.RuntimeMethodInfo.InternalInvoke(System.Reflection.RuntimeMethodInfo,object,object[],System.Exception&)
+  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x0006a] in <73ac12a12f9a4ebca156b41ddce95fbe>:0 
+   --- End of inner exception stack trace ---
+  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x00083] in <73ac12a12f9a4ebca156b41ddce95fbe>:0 
+  at System.Reflection.MethodBase.Invoke (System.Object obj, System.Object[] parameters) [0x00000] in <73ac12a12f9a4ebca156b41ddce95fbe>:0 
+  at UnityEditor.EditorAssemblies.ProcessInitializeOnLoadMethodAttributes () [0x00056] in <3852b49eca73473da3e3282226b08bd7>:0 
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadMethodAttributes ()
+
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  2.097 seconds
+Domain Reload Profiling: 3813ms
+	BeginReloadAssembly (462ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (16ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (140ms)
+	RebuildCommonClasses (68ms)
+	RebuildNativeTypeToScriptingClass (25ms)
+	initialDomainReloadingComplete (91ms)
+	LoadAllAssembliesAndSetupDomain (1068ms)
+		LoadAssemblies (830ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (442ms)
+			TypeCache.Refresh (17ms)
+				TypeCache.ScanAssembly (1ms)
+			BuildScriptInfoCaches (393ms)
+			ResolveRequiredComponents (26ms)
+	FinalizeReload (2098ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1791ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			SetLoadedEditorAssemblies (14ms)
+			BeforeProcessingInitializeOnLoad (567ms)
+			ProcessInitializeOnLoadAttributes (717ms)
+			ProcessInitializeOnLoadMethodAttributes (484ms)
+			AfterProcessingInitializeOnLoad (4ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (29ms)
+Refreshing native plugins compatible for Editor in 3.51 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 10249 unused Assets / (4.8 MB). Loaded Objects now: 10969.
+Memory consumption went from 173.6 MB to 168.9 MB.
+Total: 13.582100 ms (FindLiveObjects: 1.437400 ms CreateObjectMapping: 0.922300 ms MarkObjects: 7.243600 ms  DeleteObjects: 3.976900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 3.59 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 10235 unused Assets / (4.8 MB). Loaded Objects now: 10969.
+Memory consumption went from 167.4 MB to 162.6 MB.
+Total: 14.476200 ms (FindLiveObjects: 1.468800 ms CreateObjectMapping: 0.911500 ms MarkObjects: 7.973300 ms  DeleteObjects: 4.121200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 52.426292 seconds.
+  path: Assets/_GameFiles/Scripts/HereScripts/PlayerMovement.cs
+  artifactKey: Guid(acc18d5525b072a449cee6baddb025c2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Scripts/HereScripts/PlayerMovement.cs using Guid(acc18d5525b072a449cee6baddb025c2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8690b99dad161802ebb6ba1597efb280') in 0.3644945 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+- Loaded All Assemblies, in  1.698 seconds
+Refreshing native plugins compatible for Editor in 3.68 ms, found 3 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object
+  at Unity.Multiplayer.Playmode.Workflow.Editor.ProjectDataStore..ctor (System.String directory) [0x00076] in .\Library\PackageCache\com.unity.multiplayer.playmode@3acaa705f0f9\Workflow\Editor\Configuration\ProjectDataStore.cs:55 
+  at Unity.Multiplayer.Playmode.Workflow.Editor.ProjectDataStore.GetMain () [0x00001] in .\Library\PackageCache\com.unity.multiplayer.playmode@3acaa705f0f9\Workflow\Editor\Configuration\ProjectDataStore.cs:36 
+  at Unity.Multiplayer.Playmode.Workflow.Editor.WorkflowMainEditorContext..ctor (Unity.Multiplayer.Playmode.VirtualProjects.Editor.MainEditorContext mainEditorContext) [0x00030] in .\Library\PackageCache\com.unity.multiplayer.playmode@3acaa705f0f9\Workflow\Editor\Contexts\WorkflowMainEditorContext.cs:15 
+  at Unity.Multiplayer.Playmode.Workflow.Editor.VirtualProjectWorkflow.InitializeMPPMContexts () [0x0001e] in .\Library\PackageCache\com.unity.multiplayer.playmode@3acaa705f0f9\Workflow\Editor\Workflow\VirtualProjectWorkflow.cs:204 
+  at Unity.Multiplayer.Playmode.Workflow.Editor.VirtualProjectWorkflow+<>c.<.cctor>b__22_0 () [0x0003e] in .\Library\PackageCache\com.unity.multiplayer.playmode@3acaa705f0f9\Workflow\Editor\Workflow\VirtualProjectWorkflow.cs:85 
+  at Unity.Multiplayer.Playmode.VirtualProjects.Editor.EditorContexts.SendReadyEvent () [0x00050] in .\Library\PackageCache\com.unity.multiplayer.playmode@3acaa705f0f9\VirtualProjects\Editor\Contexts\EditorContexts.cs:56 
+  at (wrapper managed-to-native) System.Reflection.RuntimeMethodInfo.InternalInvoke(System.Reflection.RuntimeMethodInfo,object,object[],System.Exception&)
+  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x0006a] in <73ac12a12f9a4ebca156b41ddce95fbe>:0 
+   --- End of inner exception stack trace ---
+  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x00083] in <73ac12a12f9a4ebca156b41ddce95fbe>:0 
+  at System.Reflection.MethodBase.Invoke (System.Object obj, System.Object[] parameters) [0x00000] in <73ac12a12f9a4ebca156b41ddce95fbe>:0 
+  at UnityEditor.EditorAssemblies.ProcessInitializeOnLoadMethodAttributes () [0x00056] in <3852b49eca73473da3e3282226b08bd7>:0 
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadMethodAttributes ()
+
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  2.034 seconds
+Domain Reload Profiling: 3735ms
+	BeginReloadAssembly (461ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (15ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (132ms)
+	RebuildCommonClasses (68ms)
+	RebuildNativeTypeToScriptingClass (23ms)
+	initialDomainReloadingComplete (79ms)
+	LoadAllAssembliesAndSetupDomain (1069ms)
+		LoadAssemblies (832ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (448ms)
+			TypeCache.Refresh (18ms)
+				TypeCache.ScanAssembly (1ms)
+			BuildScriptInfoCaches (404ms)
+			ResolveRequiredComponents (20ms)
+	FinalizeReload (2035ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1747ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			SetLoadedEditorAssemblies (13ms)
+			BeforeProcessingInitializeOnLoad (550ms)
+			ProcessInitializeOnLoadAttributes (700ms)
+			ProcessInitializeOnLoadMethodAttributes (475ms)
+			AfterProcessingInitializeOnLoad (4ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (32ms)
+Refreshing native plugins compatible for Editor in 4.30 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 10249 unused Assets / (4.8 MB). Loaded Objects now: 10973.
+Memory consumption went from 173.6 MB to 168.8 MB.
+Total: 17.221900 ms (FindLiveObjects: 1.594900 ms CreateObjectMapping: 1.647000 ms MarkObjects: 9.242200 ms  DeleteObjects: 4.736300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0

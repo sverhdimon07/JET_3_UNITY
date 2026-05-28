@@ -1,0 +1,2005 @@
+Using pre-set license
+Built from '6000.0/respin/6000.0.60f1-f02d6f9f9009' branch; Version is '6000.0.60f1 (61dfb374e36f) revision 6414259'; Using compiler version '193933523'; Build Type 'Release'
+OS: 'Windows 10  (10.0.19045) 64bit CoreSingleLanguage' Language: 'ru' Physical Memory: 16318 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+Date: 2026-05-28T05:54:34Z
+
+COMMAND LINE ARGUMENTS:
+S:\UNITY\Unity Editor\6000.0.60f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker6
+-projectPath
+S:/UNITY/UNITY BACKUP/JET/JET_3_UNITY
+-logFile
+Logs/AssetImportWorker6.log
+-srvPort
+64681
+-job-worker-count
+7
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name
+AssetImport
+Successfully changed project path to: S:/UNITY/UNITY BACKUP/JET/JET_3_UNITY
+S:/UNITY/UNITY BACKUP/JET/JET_3_UNITY
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [28584]  Target information:
+
+Player connection [28584]  * "[IP] 192.168.1.39 [Port] 0 [Flags] 2 [Guid] 3134245276 [EditorId] 3134245276 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-KK1P2OH) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [28584] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [28584] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 7
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 5.00 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.0.60f1 (61dfb374e36f)
+[Subsystems] Discovering subsystems at path S:/UNITY/Unity Editor/6000.0.60f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path S:/UNITY/UNITY BACKUP/JET/JET_3_UNITY/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce GTX 1060 6GB (ID=0x1c03)
+    Vendor:   NVIDIA
+    VRAM:     6029 MB
+    Driver:   32.0.15.8228
+Initialize mono
+Mono path[0] = 'S:/UNITY/Unity Editor/6000.0.60f1/Editor/Data/Managed'
+Mono path[1] = 'S:/UNITY/Unity Editor/6000.0.60f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'S:/UNITY/Unity Editor/6000.0.60f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56920
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: S:/UNITY/Unity Editor/6000.0.60f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Register platform support module: S:/UNITY/Unity Editor/6000.0.60f1/Editor/Data/PlaybackEngines/MetroSupport/UnityEditor.UWP.Extensions.dll
+Registered in 0.006536 seconds.
+- Loaded All Assemblies, in  0.706 seconds
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.600 seconds
+Domain Reload Profiling: 1305ms
+	BeginReloadAssembly (258ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (68ms)
+	RebuildNativeTypeToScriptingClass (22ms)
+	initialDomainReloadingComplete (81ms)
+	LoadAllAssembliesAndSetupDomain (275ms)
+		LoadAssemblies (257ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (269ms)
+			TypeCache.Refresh (267ms)
+				TypeCache.ScanAssembly (245ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (601ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (503ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (41ms)
+			SetLoadedEditorAssemblies (9ms)
+			BeforeProcessingInitializeOnLoad (109ms)
+			ProcessInitializeOnLoadAttributes (255ms)
+			ProcessInitializeOnLoadMethodAttributes (89ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+- Loaded All Assemblies, in  1.865 seconds
+Refreshing native plugins compatible for Editor in 3.55 ms, found 3 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 3.88 ms, found 3 plugins.
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.NullReferenceException: Object reference not set to an instance of an object
+  at Unity.Multiplayer.Playmode.Workflow.Editor.ProjectDataStore..ctor (System.String directory) [0x00076] in .\Library\PackageCache\com.unity.multiplayer.playmode@3acaa705f0f9\Workflow\Editor\Configuration\ProjectDataStore.cs:55 
+  at Unity.Multiplayer.Playmode.Workflow.Editor.ProjectDataStore.GetMain () [0x00001] in .\Library\PackageCache\com.unity.multiplayer.playmode@3acaa705f0f9\Workflow\Editor\Configuration\ProjectDataStore.cs:36 
+  at Unity.Multiplayer.Playmode.Workflow.Editor.WorkflowMainEditorContext..ctor (Unity.Multiplayer.Playmode.VirtualProjects.Editor.MainEditorContext mainEditorContext) [0x00030] in .\Library\PackageCache\com.unity.multiplayer.playmode@3acaa705f0f9\Workflow\Editor\Contexts\WorkflowMainEditorContext.cs:15 
+  at Unity.Multiplayer.Playmode.Workflow.Editor.VirtualProjectWorkflow.InitializeMPPMContexts () [0x0001e] in .\Library\PackageCache\com.unity.multiplayer.playmode@3acaa705f0f9\Workflow\Editor\Workflow\VirtualProjectWorkflow.cs:204 
+  at Unity.Multiplayer.Playmode.Workflow.Editor.VirtualProjectWorkflow+<>c.<.cctor>b__22_0 () [0x0003e] in .\Library\PackageCache\com.unity.multiplayer.playmode@3acaa705f0f9\Workflow\Editor\Workflow\VirtualProjectWorkflow.cs:85 
+  at Unity.Multiplayer.Playmode.VirtualProjects.Editor.EditorContexts.SendReadyEvent () [0x00050] in .\Library\PackageCache\com.unity.multiplayer.playmode@3acaa705f0f9\VirtualProjects\Editor\Contexts\EditorContexts.cs:56 
+  at (wrapper managed-to-native) System.Reflection.RuntimeMethodInfo.InternalInvoke(System.Reflection.RuntimeMethodInfo,object,object[],System.Exception&)
+  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x0006a] in <73ac12a12f9a4ebca156b41ddce95fbe>:0 
+   --- End of inner exception stack trace ---
+  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x00083] in <73ac12a12f9a4ebca156b41ddce95fbe>:0 
+  at System.Reflection.MethodBase.Invoke (System.Object obj, System.Object[] parameters) [0x00000] in <73ac12a12f9a4ebca156b41ddce95fbe>:0 
+  at UnityEditor.EditorAssemblies.ProcessInitializeOnLoadMethodAttributes () [0x00056] in <3852b49eca73473da3e3282226b08bd7>:0 
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadMethodAttributes ()
+
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  2.371 seconds
+Domain Reload Profiling: 4231ms
+	BeginReloadAssembly (341ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (11ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (42ms)
+	RebuildCommonClasses (63ms)
+	RebuildNativeTypeToScriptingClass (25ms)
+	initialDomainReloadingComplete (109ms)
+	LoadAllAssembliesAndSetupDomain (1321ms)
+		LoadAssemblies (890ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (648ms)
+			TypeCache.Refresh (447ms)
+				TypeCache.ScanAssembly (416ms)
+			BuildScriptInfoCaches (170ms)
+			ResolveRequiredComponents (26ms)
+	FinalizeReload (2372ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1980ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			SetLoadedEditorAssemblies (12ms)
+			BeforeProcessingInitializeOnLoad (505ms)
+			ProcessInitializeOnLoadAttributes (849ms)
+			ProcessInitializeOnLoadMethodAttributes (605ms)
+			AfterProcessingInitializeOnLoad (5ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (13ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Refreshing native plugins compatible for Editor in 3.93 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 10473 unused Assets / (5.4 MB). Loaded Objects now: 11163.
+Memory consumption went from 161.3 MB to 155.9 MB.
+Total: 17.288500 ms (FindLiveObjects: 1.706000 ms CreateObjectMapping: 2.700300 ms MarkObjects: 8.467300 ms  DeleteObjects: 4.412500 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 7826.567252 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Scripts/Diegetic UI/Player Health Bar.cs
+  artifactKey: Guid(7fdc60c571b87cd49ab1f17db9388e38) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Scripts/Diegetic UI/Player Health Bar.cs using Guid(7fdc60c571b87cd49ab1f17db9388e38) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '04514022635598bf83d48c0dfee81c32') in 0.335511 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.300623 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/Player/PlayerOffense/Implemented PlayerAttack/PlayerAttackCloseRange.cs
+  artifactKey: Guid(6f14dcd8d3fb6cb42a5811782496fcfd) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/Player/PlayerOffense/Implemented PlayerAttack/PlayerAttackCloseRange.cs using Guid(6f14dcd8d3fb6cb42a5811782496fcfd) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '81df258a7ec20eb11c791fbd4685084f') in 0.0129798 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/meshes/Object_66_66_0.asset
+  artifactKey: Guid(cad34289f7176ad4e97f6744bb4ef9a9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/meshes/Object_66_66_0.asset using Guid(cad34289f7176ad4e97f6744bb4ef9a9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2e1c846f61b8e8119a7f83b5e3a2d48d') in 0.0139941 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Sci-Fi_Table/meshes/Object_1_1_0.asset
+  artifactKey: Guid(c8370796942f5c84bb280da0a93cfb49) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Sci-Fi_Table/meshes/Object_1_1_0.asset using Guid(c8370796942f5c84bb280da0a93cfb49) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ffef285ab53f9873f9aa6335957ff781') in 0.010974 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Free_Sci_Fi_Helmet/textures/Visor01_metallicRoughness_12_metal.png
+  artifactKey: Guid(4ac6038ad44046648afefa72c5a51368) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Free_Sci_Fi_Helmet/textures/Visor01_metallicRoughness_12_metal.png using Guid(4ac6038ad44046648afefa72c5a51368) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7101b3621cb054cc83e7262a2f1221b1') in 0.1169052 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/materials/Material.061_1001_67.mat
+  artifactKey: Guid(a2444073eb532af40970c76321fe4e3a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/materials/Material.061_1001_67.mat using Guid(a2444073eb532af40970c76321fe4e3a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'cbcc495cb36eec0312e801442e1c728b') in 0.0642983 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/1001_43_metallicRoughness_132_metal.png
+  artifactKey: Guid(ea61066c8e2a3b349a008e095eb45fb6) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/1001_43_metallicRoughness_132_metal.png using Guid(ea61066c8e2a3b349a008e095eb45fb6) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4193dd889fb25ca9be72c399943b7d31') in 0.0326046 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Scripts/Benchmark01_UGUI.cs
+  artifactKey: Guid(8ef7be1c625941f7ba8ed7cc71718c0d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TextMesh Pro/Examples & Extras/Scripts/Benchmark01_UGUI.cs using Guid(8ef7be1c625941f7ba8ed7cc71718c0d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '98f464b50a721c5cb04a6571c4ef6788') in 0.0101599 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Models/Characters/Raiden/materials/rai_jaw_12.mat
+  artifactKey: Guid(0f48eaea086424d458ea08fa5ff5fb74) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Models/Characters/Raiden/materials/rai_jaw_12.mat using Guid(0f48eaea086424d458ea08fa5ff5fb74) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2ad5774ae995c3e748b2ee20e6f8fb5b') in 0.017464 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/meshes/Object_61_61_0.asset
+  artifactKey: Guid(db6e838910db4c447a4476cb9626ac12) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/meshes/Object_61_61_0.asset using Guid(db6e838910db4c447a4476cb9626ac12) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7591b0ebbcdf4c85cf9de241905ca16c') in 0.0102296 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Sci-fi_Single_Chair/meshes/Cube.059_sci-fi chair 3 arms_0_4_0.asset
+  artifactKey: Guid(7fbe2e80863e24e40beeaff63afc11a9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Sci-fi_Single_Chair/meshes/Cube.059_sci-fi chair 3 arms_0_4_0.asset using Guid(7fbe2e80863e24e40beeaff63afc11a9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b124d7225620fa4b2389b494a1d8de34') in 0.0119442 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Free_Sci_Fi_Helmet/textures/Material.003_metallicRoughness_4_occlusion.png
+  artifactKey: Guid(c9f8affb9039ada42bc6e7ab9d0cfe4a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Free_Sci_Fi_Helmet/textures/Material.003_metallicRoughness_4_occlusion.png using Guid(c9f8affb9039ada42bc6e7ab9d0cfe4a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'cbc1746af78c8513b95905a5e0d4f315') in 0.0333289 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Imported Models/Ultimate 10 Plus Shaders/Materials/Unique
+  artifactKey: Guid(edad08143728b31429b1a731a554b12d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Imported Models/Ultimate 10 Plus Shaders/Materials/Unique using Guid(edad08143728b31429b1a731a554b12d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b6e82c27d3a5be61c804c1f6c783cf16') in 0.0090783 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Computer_[X]_Terminal-II/textures/tripo_material_64b90b42-9cbf-4e86-a416-97b809937c5f_normal_2.png
+  artifactKey: Guid(10df81fa1ad578c4db39d448cfcfc7d2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Computer_[X]_Terminal-II/textures/tripo_material_64b90b42-9cbf-4e86-a416-97b809937c5f_normal_2.png using Guid(10df81fa1ad578c4db39d448cfcfc7d2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ed1c93f9ff2bbb84026d03615abe2614') in 0.0376803 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Sci-Fi_Personal_Space_Pod_Ship(weekly_challenge)/materials/material_1_1.mat
+  artifactKey: Guid(845129a49d352b34db41d75011fc10b6) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Sci-Fi_Personal_Space_Pod_Ship(weekly_challenge)/materials/material_1_1.mat using Guid(845129a49d352b34db41d75011fc10b6) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ffa046e0347b6a7fee605cb6c188fb25') in 0.0690726 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/Player/PlayerWeapon/PlayerWeaponLongRange.cs
+  artifactKey: Guid(07f23eea462cfb5479366de4065a6b32) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/Player/PlayerWeapon/PlayerWeaponLongRange.cs using Guid(07f23eea462cfb5479366de4065a6b32) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '16634ee09a716baece59bfc9db1c2a41') in 0.0131092 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/Material.068_1001_normal_241.png
+  artifactKey: Guid(7699b69e7c4d1584d941c6fae8f0c49f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/Material.068_1001_normal_241.png using Guid(7699b69e7c4d1584d941c6fae8f0c49f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b780fb079377794b739a16f72cd7db9b') in 0.0276692 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Space_core_-_from_portal_2_(original)/meshes/personality_sphere_model_personality_sphere_glass_0_1_0.asset
+  artifactKey: Guid(8a793b96c328b7c46a78714dd87fb231) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Space_core_-_from_portal_2_(original)/meshes/personality_sphere_model_personality_sphere_glass_0_1_0.asset using Guid(8a793b96c328b7c46a78714dd87fb231) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f39887608f75182a747613677d5fba2b') in 0.0143606 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Hovl Studio/Magic effects pack/Textures/Mask1.png
+  artifactKey: Guid(c829f3f833484ac45b5b9150cb06631c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Hovl Studio/Magic effects pack/Textures/Mask1.png using Guid(c829f3f833484ac45b5b9150cb06631c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c804d3800a0a7c5088afc735cad06ace') in 0.0310355 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/S_1001_metallicRoughness_141_metal.png
+  artifactKey: Guid(4f92589780902a74e833d683673f4cdb) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/S_1001_metallicRoughness_141_metal.png using Guid(4f92589780902a74e833d683673f4cdb) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4f1a7cd19d4588ec43aa747dc9353508') in 0.036007 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Imported Models/Scifi-Gun/Gun Model/With Baked Maps
+  artifactKey: Guid(57aab894c3e0f834d96b347bc19c87d9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Imported Models/Scifi-Gun/Gun Model/With Baked Maps using Guid(57aab894c3e0f834d96b347bc19c87d9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '787f0679cfb372fb269bc370667b8118') in 0.0087252 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/ServicesGeneral/CharacterFabric/CharacterFactory.cs
+  artifactKey: Guid(e937b484995ee994195b41b26d31186b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/ServicesGeneral/CharacterFabric/CharacterFactory.cs using Guid(e937b484995ee994195b41b26d31186b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '06e14f7cc2e28df186e8ca0624b7f6c4') in 0.01105 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Control-Device_X_II/materials
+  artifactKey: Guid(855dd577e072c3042a4464b637ebc18c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Control-Device_X_II/materials using Guid(855dd577e072c3042a4464b637ebc18c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1f02e92e41185be2742d75586d06cb80') in 0.0076955 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Models/Characters/Raiden/materials/Cool_Touch_8.mat
+  artifactKey: Guid(3225ba901916eb440a88f217dcc3851e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Models/Characters/Raiden/materials/Cool_Touch_8.mat using Guid(3225ba901916eb440a88f217dcc3851e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f0e5e757a49b15b75b233eb28219e70f') in 0.0174332 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/Character/CharacterMechanicStateMachine/CharacterMechanicStates/Implemented CharacterMechanicState
+  artifactKey: Guid(19eab1d304437794e94c143added4746) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/Character/CharacterMechanicStateMachine/CharacterMechanicStates/Implemented CharacterMechanicState using Guid(19eab1d304437794e94c143added4746) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6331de4029817cd804c60f565cc9e95b') in 0.0085821 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Imported Models/Scifi-Gun/Materials/Baked Mat/Gun_Sci-Fi_Mat.mat
+  artifactKey: Guid(d97112335b4954144929e32e4f84ed55) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Imported Models/Scifi-Gun/Materials/Baked Mat/Gun_Sci-Fi_Mat.mat using Guid(d97112335b4954144929e32e4f84ed55) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b18351870067c9fd1db9c278fae345db') in 0.0341163 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/SaveLoadSystem/NewSaveLoadSystem/JSONRepository.cs
+  artifactKey: Guid(d521ebc22856ade4b9b3ecd4497ca0b0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/SaveLoadSystem/NewSaveLoadSystem/JSONRepository.cs using Guid(d521ebc22856ade4b9b3ecd4497ca0b0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a5e38873ac088e54b3a23bef356259a1') in 0.0108344 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/T_1001_normal_154.png
+  artifactKey: Guid(f129cfa658e8ba048882f3cc398a4b2c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/T_1001_normal_154.png using Guid(f129cfa658e8ba048882f3cc398a4b2c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f423b5a5c4d3393345cf9d110c2f847e') in 0.0332252 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/Material.075_1001_metallicRoughness_27_metal.png
+  artifactKey: Guid(e3a2b29f006a58e4484eb5079b6f4bab) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/Material.075_1001_metallicRoughness_27_metal.png using Guid(e3a2b29f006a58e4484eb5079b6f4bab) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'cf6b5156ef5b6f2cbcc33af553aea4e8') in 0.031566 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Prefabs/Below Platform/belowPlatform.fbx
+  artifactKey: Guid(6e5d4b88c0b20bf4c81638a28aa35d1b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Prefabs/Below Platform/belowPlatform.fbx using Guid(6e5d4b88c0b20bf4c81638a28aa35d1b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '60c7498ea42369fe05da46551e76bc05') in 0.2615311 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 159
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Scripts/ChatController.cs
+  artifactKey: Guid(53d91f98a2664f5cb9af11de72ac54ec) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TextMesh Pro/Examples & Extras/Scripts/ChatController.cs using Guid(53d91f98a2664f5cb9af11de72ac54ec) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '53d28f8fe9dd5036094d14a7fd940d33') in 0.010929 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Scripts/Boss/Player Speed Controller.cs
+  artifactKey: Guid(05357f2bb43b3ce42a15978a3afe9e0a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Scripts/Boss/Player Speed Controller.cs using Guid(05357f2bb43b3ce42a15978a3afe9e0a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '92c9bea4114e55a9da2e594b094d6f9e') in 0.0105222 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Scripts/VertexJitter.cs
+  artifactKey: Guid(2ed57967c52645d390a89dcf8f61ba73) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TextMesh Pro/Examples & Extras/Scripts/VertexJitter.cs using Guid(2ed57967c52645d390a89dcf8f61ba73) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'aa6bbe5be8b91cae9ad9742a989fdcac') in 0.0118227 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/materials/F6_1001_27.mat
+  artifactKey: Guid(8fd6f4b20841ae6428a4713deb1c6b20) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/materials/F6_1001_27.mat using Guid(8fd6f4b20841ae6428a4713deb1c6b20) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ce4101d08145ca9a00c4f8ce34ec0da3') in 0.0283049 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Models/Characters/Raiden/materials/Utah_4.mat
+  artifactKey: Guid(15eaa0818bb95344c8262bbd081f3e56) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Models/Characters/Raiden/materials/Utah_4.mat using Guid(15eaa0818bb95344c8262bbd081f3e56) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'cefa831ab956b910d784e49fff33de43') in 0.0283948 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/F5_1001_baseColor_80.png
+  artifactKey: Guid(72eb9ca2d891ff9408e26ac3024f9ff5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/F5_1001_baseColor_80.png using Guid(72eb9ca2d891ff9408e26ac3024f9ff5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4def4db4e2ea9840b9668a3e9e8beaad') in 0.0413009 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Scripts/Environment/Disable Object Rotation.cs
+  artifactKey: Guid(181c5f69e5ccc674dac8ddd761d5e216) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Scripts/Environment/Disable Object Rotation.cs using Guid(181c5f69e5ccc674dac8ddd761d5e216) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9d63a2da36cf71dc52a9e06d02ac08ce') in 0.0153603 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Space_Music!/meshes/Plane.003_main_0_7_0.asset
+  artifactKey: Guid(85efec768ada33b47a184d54df82711c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Space_Music!/meshes/Plane.003_main_0_7_0.asset using Guid(85efec768ada33b47a184d54df82711c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'dd6b4afa9d16bdcc0aed8c69caca1104') in 0.0105423 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Imported Models/_Barking_Dog/3D Free Modular Kit/_Textures/Normal_01.png
+  artifactKey: Guid(5e704b54cc0cc4015add600ce739fb2f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Imported Models/_Barking_Dog/3D Free Modular Kit/_Textures/Normal_01.png using Guid(5e704b54cc0cc4015add600ce739fb2f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '072338b7b424ed8fe682b6a70e2e1168') in 0.0375094 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/Character/CharacterWeapon/CharacterWeaponLongRange.cs
+  artifactKey: Guid(77434d651c8af4d4492a2139bdc3dfca) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/Character/CharacterWeapon/CharacterWeaponLongRange.cs using Guid(77434d651c8af4d4492a2139bdc3dfca) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'cb4356cd1e3bdfdc81c855e4c311717a') in 0.0104137 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Prefabs/Platform/Platform.fbx
+  artifactKey: Guid(4e23a86f13095474d9e24c9da15ba729) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Prefabs/Platform/Platform.fbx using Guid(4e23a86f13095474d9e24c9da15ba729) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b03f03cf2521c371599706dab4069ac0') in 0.0503545 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 38
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Space_Bottle/meshes/Cylinder.003_Material.006_0_6_0.asset
+  artifactKey: Guid(3381ca6f294a4ae40b7c2f666ce77faa) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Space_Bottle/meshes/Cylinder.003_Material.006_0_6_0.asset using Guid(3381ca6f294a4ae40b7c2f666ce77faa) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0e724f3cc5a0c2f08fa9e23941397e1f') in 0.0110983 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/W_1001_baseColor_137.png
+  artifactKey: Guid(459599d4a95fb3a4b82310348349905f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/W_1001_baseColor_137.png using Guid(459599d4a95fb3a4b82310348349905f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '23dfe5c2a6ad8403517b8917b5d24b96') in 0.0329418 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Dark_rock_with_lava/materials/defaultMat_0.mat
+  artifactKey: Guid(12ce63ac1af65824699a982adcf457a4) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Dark_rock_with_lava/materials/defaultMat_0.mat using Guid(12ce63ac1af65824699a982adcf457a4) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b00b21ee4eb5d7fbdbdff754be125439') in 0.033976 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/meshes/Object_21_21_0.asset
+  artifactKey: Guid(5f3e76a0c4938974496bd37465b1dcd0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/meshes/Object_21_21_0.asset using Guid(5f3e76a0c4938974496bd37465b1dcd0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'fefd5dba7ca582d2d780201eb683224d') in 0.0107129 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/N_1001_metallicRoughness_213_occlusion.png
+  artifactKey: Guid(c139514f3ba46c94f92b895dfb89e53c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/N_1001_metallicRoughness_213_occlusion.png using Guid(c139514f3ba46c94f92b895dfb89e53c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'abbd96b3b2a21cea1331cf9853e0d027') in 0.0327239 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spaceship_(EZNO)/textures/Spaceship_1_emissive_2.png
+  artifactKey: Guid(e273b7773a92f7a4baa22f08710fac0f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spaceship_(EZNO)/textures/Spaceship_1_emissive_2.png using Guid(e273b7773a92f7a4baa22f08710fac0f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'aa203bf39fd0aa4064f017b7edb62e3f') in 0.0337805 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Hovl Studio/Magic effects pack/Models/Cylinder.fbx
+  artifactKey: Guid(4a8c064de5d1b4045a9e9d4ebd5d6575) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Hovl Studio/Magic effects pack/Models/Cylinder.fbx using Guid(4a8c064de5d1b4045a9e9d4ebd5d6575) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '85e1fa23f41fe60938d5ce67cfc5556f') in 0.0688666 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spaceship_(EZNO)/textures/Thruster_baseColor_4.png
+  artifactKey: Guid(356ac6607dba4a54da15701827d93c56) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spaceship_(EZNO)/textures/Thruster_baseColor_4.png using Guid(356ac6607dba4a54da15701827d93c56) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3e41f448deab4884ef709bc800a59897') in 0.0307942 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Prefabs/Space Ship 1.prefab
+  artifactKey: Guid(9a07a39aef8670c4fa836a96d5dcd750) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Prefabs/Space Ship 1.prefab using Guid(9a07a39aef8670c4fa836a96d5dcd750) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f85ec4ab96e343634aac8896dddc72ba') in 0.0935648 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 33
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/B_1001_metallicRoughness_210_metal.png
+  artifactKey: Guid(550b6815e173a37479c5034aa46d0909) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/B_1001_metallicRoughness_210_metal.png using Guid(550b6815e173a37479c5034aa46d0909) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9152ab928701c4c08f473c9e2d39cd64') in 0.0287986 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/materials/V_1001_68.mat
+  artifactKey: Guid(c0a9db255cba8ec4ea62d50e0a37f166) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/materials/V_1001_68.mat using Guid(c0a9db255cba8ec4ea62d50e0a37f166) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a6370aee76a966826203eb831efefad7') in 0.0224782 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Models/Locations/SciFi Warehouse Kit/Demo
+  artifactKey: Guid(7da8925eaf896a947862198765e72850) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Models/Locations/SciFi Warehouse Kit/Demo using Guid(7da8925eaf896a947862198765e72850) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6a746e4ac73a67f9c25276a66e959c9e') in 0.007956 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/Interfaces/GameEntityInterfaces/EntityAttitudeTowardPlayerInterfaces
+  artifactKey: Guid(f89a8c54047992b4ab2b2176f5c521dc) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/Interfaces/GameEntityInterfaces/EntityAttitudeTowardPlayerInterfaces using Guid(f89a8c54047992b4ab2b2176f5c521dc) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd3e41319256a6ce834dd1e0abf9d8e72') in 0.010724 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Models/Characters/Raiden/textures/Cool_Touch_baseColor_12.png
+  artifactKey: Guid(9e04fca343a794348a59ca52e6ffb47d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Models/Characters/Raiden/textures/Cool_Touch_baseColor_12.png using Guid(9e04fca343a794348a59ca52e6ffb47d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6e72015ee6d75ed4da5fd84acdf519e4') in 0.0286679 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/space_Terminal/space_Terminal.prefab
+  artifactKey: Guid(55a678e7d65ac1c40b7890ba0e01ca6d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/space_Terminal/space_Terminal.prefab using Guid(55a678e7d65ac1c40b7890ba0e01ca6d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0c57393ad181c371a13a84f9455b031a') in 0.0157626 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 17
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Imported Models/Scifi-Gun/Materials
+  artifactKey: Guid(ba1af2e5c6cda1d4cba23bb57d90ddd1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Imported Models/Scifi-Gun/Materials using Guid(ba1af2e5c6cda1d4cba23bb57d90ddd1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2c699085cd59725b1adf8295e44a3670') in 0.0076964 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/ServicesGeneral/EnvironmentAreaAnalyzers/EnvironmentAreaAnalyzerRenders/EnvironmentAreaOverlapAnalyzerRender.cs
+  artifactKey: Guid(7654403e1f0d3b547a9c2bd2fb1fb018) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/ServicesGeneral/EnvironmentAreaAnalyzers/EnvironmentAreaAnalyzerRenders/EnvironmentAreaOverlapAnalyzerRender.cs using Guid(7654403e1f0d3b547a9c2bd2fb1fb018) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c98e708dc1d31d1db8d92456fc2b41b9') in 0.0121778 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/test_saturn
+  artifactKey: Guid(8fddd87cd70afe94eb5de1c2108ccf75) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/test_saturn using Guid(8fddd87cd70afe94eb5de1c2108ccf75) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b84622176aefc13c0f0a4c77e7adc51d') in 0.0082736 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/meshes/Object_75_75_0.asset
+  artifactKey: Guid(067df95e66c6618429d9bbd2fd04cece) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/meshes/Object_75_75_0.asset using Guid(067df95e66c6618429d9bbd2fd04cece) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e4b4ae6c68e70f453647305771171d67') in 0.0097959 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/Character/CharacterControllerNew.cs
+  artifactKey: Guid(d670b59d4e4d9aa49a122429f548ada6) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/Character/CharacterControllerNew.cs using Guid(d670b59d4e4d9aa49a122429f548ada6) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6e15893d79fa2320199f79a8ab7dfddc') in 0.0097145 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Computer_[X]_Terminal-II/textures/tripo_material_64b90b42-9cbf-4e86-a416-97b809937c5f_baseColor_0.png
+  artifactKey: Guid(d7d84a21df7abea47aff54a0174fa9a5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Computer_[X]_Terminal-II/textures/tripo_material_64b90b42-9cbf-4e86-a416-97b809937c5f_baseColor_0.png using Guid(d7d84a21df7abea47aff54a0174fa9a5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b66aa1a8c18f31b2387279dd2aecf5cc') in 0.0347575 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Alien_Planet
+  artifactKey: Guid(a459f3f721578f34d9de8ba3830fcf70) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Alien_Planet using Guid(a459f3f721578f34d9de8ba3830fcf70) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c9e27df636bbe3ea89b7e17f2f27c998') in 0.0087407 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/materials/M_1001_82.mat
+  artifactKey: Guid(7c84f9efda411ab46b6d21a89c0c3a67) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/materials/M_1001_82.mat using Guid(7c84f9efda411ab46b6d21a89c0c3a67) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6e0d6e2b73fda76574a43c584aae807a') in 0.0227722 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Hovl Studio/Magic effects pack/Textures
+  artifactKey: Guid(fe5ce727f7bae204eb03e853e4abeb11) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Hovl Studio/Magic effects pack/Textures using Guid(fe5ce727f7bae204eb03e853e4abeb11) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9ac293b283b2a57c1257cd130d848e4f') in 0.0080453 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/_GameFiles/Prefabs/Teleport.prefab
+  artifactKey: Guid(b07f0fed963e8b441a24aada04281a77) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_GameFiles/Prefabs/Teleport.prefab using Guid(b07f0fed963e8b441a24aada04281a77) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ce35046f53383de7ee654e627be7d77a') in 0.7898822 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 21
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000051 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/F7_1001_normal_88.png
+  artifactKey: Guid(646df591598db3244b27d13f7ebc9c7d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/F7_1001_normal_88.png using Guid(646df591598db3244b27d13f7ebc9c7d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4d85fb59a013a5555f67b2931a82b734') in 0.0302326 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Free_Sci_Fi_Helmet/meshes/Object_3_3_0.asset
+  artifactKey: Guid(d32af03156b492e438aa9e51a2f5bbde) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Free_Sci_Fi_Helmet/meshes/Object_3_3_0.asset using Guid(d32af03156b492e438aa9e51a2f5bbde) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'dc2b01ff9f2a92029116ac73a99db048') in 0.0129353 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/Material.061_1001_baseColor_203.png
+  artifactKey: Guid(9910d487dfd4d0a43b4e0da098e4dd92) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/Material.061_1001_baseColor_203.png using Guid(9910d487dfd4d0a43b4e0da098e4dd92) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2c2d09f88836b935dd9f9e9fb7847c99') in 0.0291196 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Free_Sci_Fi_Helmet/textures/Visor01_normal_13.png
+  artifactKey: Guid(56575268601508946a3758ab84935c3b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Free_Sci_Fi_Helmet/textures/Visor01_normal_13.png using Guid(56575268601508946a3758ab84935c3b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '36d482783405285b5a5ebb373b46f093') in 0.0318051 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/Space_1001_baseColor_197.png
+  artifactKey: Guid(fa49eaba9046fb74297f5d4889fad142) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/Space_1001_baseColor_197.png using Guid(fa49eaba9046fb74297f5d4889fad142) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '23022a503c1fcdf6dceb9bd4af6e58f1') in 0.0339099 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/Interfaces/GameEntityInterfaces/EntityAttitudeTowardPlayerInterfaces/IEnemy.cs
+  artifactKey: Guid(7ac736a7f9f6cd8418b30fb528a9c632) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/Interfaces/GameEntityInterfaces/EntityAttitudeTowardPlayerInterfaces/IEnemy.cs using Guid(7ac736a7f9f6cd8418b30fb528a9c632) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '08f4e014340caeea05beb2abff0a35cd') in 0.010502 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Imported Models/_Barking_Dog/Common Scripts/Turn_Move.cs
+  artifactKey: Guid(5009e9d1b4124d742b8cdf74e3c3f8a6) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Imported Models/_Barking_Dog/Common Scripts/Turn_Move.cs using Guid(5009e9d1b4124d742b8cdf74e3c3f8a6) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '22df2ef98d0c4da08d851e62f674b70b') in 0.0099554 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/Material.067_1001_baseColor_242.png
+  artifactKey: Guid(fa83283a336b7ce429dfc730c6501e7a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/Material.067_1001_baseColor_242.png using Guid(fa83283a336b7ce429dfc730c6501e7a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3222b5269da73986f376419185ee1a9b') in 0.0364661 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Prefabs/DODONPA/Sci-Fi_Space_Station__Rotor_Nexus/meshes/SurfaceBraces_Long1_1_SpaceStation_Parts_0_21_0.asset
+  artifactKey: Guid(1feb0adbf1774bf4d8f257db0ff3dfa0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Prefabs/DODONPA/Sci-Fi_Space_Station__Rotor_Nexus/meshes/SurfaceBraces_Long1_1_SpaceStation_Parts_0_21_0.asset using Guid(1feb0adbf1774bf4d8f257db0ff3dfa0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '96abd94af8331414c34919e5dc2a7266') in 0.0158549 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Free_Sci_Fi_Helmet/meshes/Object_5_5_0.asset
+  artifactKey: Guid(e96632fe101d01245b44664471fdf450) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Free_Sci_Fi_Helmet/meshes/Object_5_5_0.asset using Guid(e96632fe101d01245b44664471fdf450) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '557572c26b6a65c7537fa3dffec7efee') in 0.0143202 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/Player/PlayerMovement
+  artifactKey: Guid(4795713b01e64d948b0bb80d5f17d142) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/Player/PlayerMovement using Guid(4795713b01e64d948b0bb80d5f17d142) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '21e6677aa5682580feb99f86ba94a6df') in 0.0090623 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Space_Plant/textures/Bulbs_normal_6.png
+  artifactKey: Guid(89bb879ddc8ba2244a89634221e9953a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Space_Plant/textures/Bulbs_normal_6.png using Guid(89bb879ddc8ba2244a89634221e9953a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a404574d5fcb87e5e506b62f588d6f85') in 0.034347 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000094 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Scripts/TextMeshProFloatingText.cs
+  artifactKey: Guid(a4d4c76e63944cba8c7d00f56334b98c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TextMesh Pro/Examples & Extras/Scripts/TextMeshProFloatingText.cs using Guid(a4d4c76e63944cba8c7d00f56334b98c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd44091957f99c339fba79eb597f331c6') in 0.0109372 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/Enums/SavingLoadingRepositoryTypes.cs
+  artifactKey: Guid(1cd4ea53e7a88eb4f8fdf854017640db) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/Enums/SavingLoadingRepositoryTypes.cs using Guid(1cd4ea53e7a88eb4f8fdf854017640db) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'cb8e9f8d9f389ef168a58b50b25fcf43') in 0.0115595 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Space_Plant/textures/Bulbs_emissive_5.png
+  artifactKey: Guid(fc0d9b2a84b24814089a714b4189f2d9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Space_Plant/textures/Bulbs_emissive_5.png using Guid(fc0d9b2a84b24814089a714b4189f2d9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '615edf5aa6b290cac3f656be3fe30660') in 0.0297787 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/F10_1001_baseColor_92.png
+  artifactKey: Guid(8d16b4cc5740b59418181524cc34ea35) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/F10_1001_baseColor_92.png using Guid(8d16b4cc5740b59418181524cc34ea35) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'fb6aea43bec3c2c7d00a156e75d06122') in 0.0311233 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/materials/1001_43_43.mat
+  artifactKey: Guid(5f3b8d38386a636448d6911b3e68006d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/materials/1001_43_43.mat using Guid(5f3b8d38386a636448d6911b3e68006d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6e2623d7db529bfa2cc4dc9e70e4222c') in 0.0219103 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Free_Sci_Fi_Helmet/Free_Sci_Fi_Helmet.prefab
+  artifactKey: Guid(6ccf607e97273da4eaa081f504e91c29) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Free_Sci_Fi_Helmet/Free_Sci_Fi_Helmet.prefab using Guid(6ccf607e97273da4eaa081f504e91c29) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3ee7cde24a54dd57b509d2f78610d319') in 0.064857 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 48
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Models/Weapons/Shotgun/meshes/Stylized Shotgun by Jungle Jim_gameasset_gameasset_Stylized Shotgun by Jungle Jim_gameasset_gameasset_Mat_1_0_4_0.asset
+  artifactKey: Guid(1f372cb468a618344ba4660367344314) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Models/Weapons/Shotgun/meshes/Stylized Shotgun by Jungle Jim_gameasset_gameasset_Stylized Shotgun by Jungle Jim_gameasset_gameasset_Mat_1_0_4_0.asset using Guid(1f372cb468a618344ba4660367344314) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5840783f37cd416f27712b05c3085451') in 0.167055 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Mercury_(planet)/materials/Material_50_0.mat
+  artifactKey: Guid(2bb0d419ad85ac84bbc67f99719ee22e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Mercury_(planet)/materials/Material_50_0.mat using Guid(2bb0d419ad85ac84bbc67f99719ee22e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f36ad36b3dbc6a9d7dd226d77cbd66f6') in 0.0345101 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/Bok1_1001_1001_baseColor_3.png
+  artifactKey: Guid(c12a1d0d77b19fd4f93043eddeb04075) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/Bok1_1001_1001_baseColor_3.png using Guid(c12a1d0d77b19fd4f93043eddeb04075) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c789b39d8ca058105de2c6108b751fb4') in 0.0319774 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Free_Sci_Fi_Helmet/textures
+  artifactKey: Guid(590f2d17ca8b512448bf08fd0f1d839c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Free_Sci_Fi_Helmet/textures using Guid(590f2d17ca8b512448bf08fd0f1d839c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2d3c5ab8e333d74e641bc1090300b968') in 0.0084836 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Arcade_Game_-_Space_Invaders/textures/CR_videogame_door_normal_2.png
+  artifactKey: Guid(6e3ae4cd445bff54db3eab80be8a6245) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Arcade_Game_-_Space_Invaders/textures/CR_videogame_door_normal_2.png using Guid(6e3ae4cd445bff54db3eab80be8a6245) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c514665f4a3e4241565a63a00ee4fc01') in 0.0322424 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Sounds And Music/prolet-kosmicheskogo-korablya-24617.mp3
+  artifactKey: Guid(73b06444d02dbe54e8b9023d433d1365) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Sounds And Music/prolet-kosmicheskogo-korablya-24617.mp3 using Guid(73b06444d02dbe54e8b9023d433d1365) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ebc2fe2946c799ad8a52ad595dbed1d6') in 0.1105302 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Sci-Fi_Personal_Space_Pod_Ship(weekly_challenge)/textures/material_normal_2.png
+  artifactKey: Guid(b4cb2d54737b9554c8ee1d4e055a703b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Sci-Fi_Personal_Space_Pod_Ship(weekly_challenge)/textures/material_normal_2.png using Guid(b4cb2d54737b9554c8ee1d4e055a703b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b3e78c5f6601c6b49a49e474bbf8b651') in 0.0350504 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000048 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Sci-fi_Single_Chair/Sci-fi_Single_Chair.prefab
+  artifactKey: Guid(e2cfb317fbe68a64f92a29d59fe8543f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Sci-fi_Single_Chair/Sci-fi_Single_Chair.prefab using Guid(e2cfb317fbe68a64f92a29d59fe8543f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0331d5082c01119d3d054347b6b7834f') in 0.0252634 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 45
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/Character/CharacterOffense/CharacterOffenseController
+  artifactKey: Guid(cda6eca770e1dbc4aac37281b6cda549) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/Character/CharacterOffense/CharacterOffenseController using Guid(cda6eca770e1dbc4aac37281b6cda549) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9c80f29696d2f3c9c589918f4bf54cb9') in 0.009773 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Vefects
+  artifactKey: Guid(208d534825668864684fc79a96dc666b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Vefects using Guid(208d534825668864684fc79a96dc666b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '37c1554a24e6d48f01d24b5e15b83993') in 0.0075435 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/Material.005_1001_1001_metallicRoughness_19_occlusion.png
+  artifactKey: Guid(c308a3f356c72764899f0611bc40cec8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/Material.005_1001_1001_metallicRoughness_19_occlusion.png using Guid(c308a3f356c72764899f0611bc40cec8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e6c4e1642dd98b536e69b50a82482ff8') in 0.0295966 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Materials/Ice BFS.mat
+  artifactKey: Guid(ce22a8f95dd8e8b42bd1d496990ff0c4) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Materials/Ice BFS.mat using Guid(ce22a8f95dd8e8b42bd1d496990ff0c4) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9a4c611f79eee7cc52b87b95fdc54cef') in 0.016932 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Sci-Fi_Personal_Space_Pod_Ship(weekly_challenge)/textures/material_1_baseColor_3.png
+  artifactKey: Guid(ecd019b147f61e54f85f058f297b4ad5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Sci-Fi_Personal_Space_Pod_Ship(weekly_challenge)/textures/material_1_baseColor_3.png using Guid(ecd019b147f61e54f85f058f297b4ad5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2faca0995764bd9f12ab6a02bb99d1d0') in 0.0320707 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/term_1001_normal_14.png
+  artifactKey: Guid(fd044177e8fde3140883baabdb85ca20) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/term_1001_normal_14.png using Guid(fd044177e8fde3140883baabdb85ca20) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '949ca47170c61421e408935cd2d6ecee') in 0.0312934 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/materials/Material.007_1001_15.mat
+  artifactKey: Guid(fedcacce46a02e442a0fbe281958a348) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/materials/Material.007_1001_15.mat using Guid(fedcacce46a02e442a0fbe281958a348) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1be461959ade5dfeda7c92402df32a95') in 0.0245166 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/Character/CharacterWeapon/CharacterWeaponCloseRange.cs
+  artifactKey: Guid(a8e872aeddeedd44382c8885f4815332) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/Character/CharacterWeapon/CharacterWeaponCloseRange.cs using Guid(a8e872aeddeedd44382c8885f4815332) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b553ea1f70a1736212eeb8ba9247fb68') in 0.0101421 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Imported Models/Low Poly Cyber Ninja Sword
+  artifactKey: Guid(2c2b8b5de0889b24d90d455e733cc292) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Imported Models/Low Poly Cyber Ninja Sword using Guid(2c2b8b5de0889b24d90d455e733cc292) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5fa202e6ba51b021e70429399742e866') in 0.0104818 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/meshes/Object_18_18_0.asset
+  artifactKey: Guid(d0457216f1af27948836e5d5a211cf6a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/meshes/Object_18_18_0.asset using Guid(d0457216f1af27948836e5d5a211cf6a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'bb2d315990754d777e69256e19d03534') in 0.0100094 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Imported Models/Scifi-Gun/Baked Textures
+  artifactKey: Guid(8d48f7215e6451745b51bce55b44aaa6) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Imported Models/Scifi-Gun/Baked Textures using Guid(8d48f7215e6451745b51bce55b44aaa6) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd47367f4d135d01c6d6e881cfeb0c7f2') in 0.0076808 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/D_1001_normal_145.png
+  artifactKey: Guid(8a6b01cd965011c47b1f8ea698ba04fb) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/D_1001_normal_145.png using Guid(8a6b01cd965011c47b1f8ea698ba04fb) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b82b8f3436e4b6d535ffdba76e7674fe') in 0.0297002 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Space_Music!/meshes/Plane.003_metal_0_6_0.asset
+  artifactKey: Guid(e7665b416bd501a49baaf339eff63d5e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Space_Music!/meshes/Plane.003_metal_0_6_0.asset using Guid(e7665b416bd501a49baaf339eff63d5e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'bcb8b578eaf53778fd325d5c2b447da5') in 0.0097086 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/Bok2_1001_1001_normal_2.png
+  artifactKey: Guid(43abf2632a0239342aa023a77ebe8ba9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/Bok2_1001_1001_normal_2.png using Guid(43abf2632a0239342aa023a77ebe8ba9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b3cb605cc289e00d207c09e460815e49') in 0.0330519 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/SaveLoadSystem/NewSaveLoadSystem/PlayerSavingData.cs
+  artifactKey: Guid(560b908f215a93b4db6334387a60423f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/SaveLoadSystem/NewSaveLoadSystem/PlayerSavingData.cs using Guid(560b908f215a93b4db6334387a60423f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ca9d7e7e9fe265844f76505c49db7dcf') in 0.0100747 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/Player/PlayerWeapon
+  artifactKey: Guid(c014fe19820357544b570ef18f7763ca) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/Player/PlayerWeapon using Guid(c014fe19820357544b570ef18f7763ca) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '133bca3f7cce848f31205fff11e49e46') in 0.0076969 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Space_Bottle/meshes/Cube.005__0_11_0.asset
+  artifactKey: Guid(0bfcd662dfd341146a1e967e77a9ab6c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Space_Bottle/meshes/Cube.005__0_11_0.asset using Guid(0bfcd662dfd341146a1e967e77a9ab6c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '37c7fb2c21cb5347cd990dd22b284b90') in 0.0125338 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/meshes/Object_12_12_0.asset
+  artifactKey: Guid(b5d9df1e17ed8264cb28deb6cbb6affb) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/meshes/Object_12_12_0.asset using Guid(b5d9df1e17ed8264cb28deb6cbb6affb) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b0e0bf5e3009c35551c6c43251905b9b') in 0.0092378 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000048 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Sci-Fi_Table/meshes/Object_5_5_0.asset
+  artifactKey: Guid(9ed06f1cc210945419f5ed652cdaf887) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Sci-Fi_Table/meshes/Object_5_5_0.asset using Guid(9ed06f1cc210945419f5ed652cdaf887) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6dd83ae87dc9279dd880451676e7621d') in 0.0120365 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Imported Models/_Barking_Dog/3D Free Modular Kit/_Textures/Ambient_01.png
+  artifactKey: Guid(0155e7c553ce645b9a03c0441f234ed4) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Imported Models/_Barking_Dog/3D Free Modular Kit/_Textures/Ambient_01.png using Guid(0155e7c553ce645b9a03c0441f234ed4) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'edd1f4b3a2cc3bbda5b7c0e3f1274c0c') in 0.0321037 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/Material.001_1001_baseColor_29.png
+  artifactKey: Guid(4c9ab9724e6ad2b419ba3abc24d1003b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/Material.001_1001_baseColor_29.png using Guid(4c9ab9724e6ad2b419ba3abc24d1003b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7a73af005dfaaf62f7f1dd00f9e9ef28') in 0.0295192 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Space_Music!/meshes/Circle.001_main_0_2_0.asset
+  artifactKey: Guid(b61a2dae4371183449b7e23c2fd29bd7) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Space_Music!/meshes/Circle.001_main_0_2_0.asset using Guid(b61a2dae4371183449b7e23c2fd29bd7) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '80a0bac5764457a508ad38cb6354e424') in 0.0104011 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Models/Weapons/Shotgun/meshes/Stylized Shotgun by Jungle Jim_gameasset_gameasset_Stylized Shotgun by Jungle Jim_gameasset_gameasset_Mat_1_0_1_0.asset
+  artifactKey: Guid(b873bba59a2f11f49b7a89fb686307f7) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Models/Weapons/Shotgun/meshes/Stylized Shotgun by Jungle Jim_gameasset_gameasset_Stylized Shotgun by Jungle Jim_gameasset_gameasset_Mat_1_0_1_0.asset using Guid(b873bba59a2f11f49b7a89fb686307f7) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd7e061b625b87e3a3cc0954768b566c8') in 0.1551654 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Models/Characters/Raiden/textures/Rodeo_baseColor_7.png
+  artifactKey: Guid(312eb94a6d0ef124292050b4bd1a0381) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Models/Characters/Raiden/textures/Rodeo_baseColor_7.png using Guid(312eb94a6d0ef124292050b4bd1a0381) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f546a6baf12f8832c0dda0ec5cafce5e') in 0.0318158 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/F8_1001_normal_91.png
+  artifactKey: Guid(2f22ebb865e07f54ea6d47876bb17f51) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/F8_1001_normal_91.png using Guid(2f22ebb865e07f54ea6d47876bb17f51) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '10dba0cea2519ca453b52b0adcab6d94') in 0.0327092 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Computer_[X]_Terminal-II/materials/tripo_material_64b90b42-9cbf-4e86-a416-97b809937c5f_0.mat
+  artifactKey: Guid(4309e4a06befa4342978e210a813b761) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Computer_[X]_Terminal-II/materials/tripo_material_64b90b42-9cbf-4e86-a416-97b809937c5f_0.mat using Guid(4309e4a06befa4342978e210a813b761) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ca622ef37cad39f6f4b8b2f17f331e55') in 0.0302454 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Prefabs/DODONPA/Sci-Fi_Space_Station__Rotor_Nexus/textures/SpaceStation_Core_emissive_6.png
+  artifactKey: Guid(7fa130be3ad805344b523c54d66b4b0c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Prefabs/DODONPA/Sci-Fi_Space_Station__Rotor_Nexus/textures/SpaceStation_Core_emissive_6.png using Guid(7fa130be3ad805344b523c54d66b4b0c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '19153278d07065f95b6b3a081d0a88c1') in 0.0379126 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000048 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/-_1001_metallicRoughness_129_occlusion.png
+  artifactKey: Guid(da636922705871142b55e52039071ee0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/-_1001_metallicRoughness_129_occlusion.png using Guid(da636922705871142b55e52039071ee0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a1a01b7921fc540594ebaa75e1380d6e') in 0.0312528 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/materials/F5_1001_26.mat
+  artifactKey: Guid(aa4d06c581e1cb147b87e7eab727b1bd) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/materials/F5_1001_26.mat using Guid(aa4d06c581e1cb147b87e7eab727b1bd) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8834500bef7a191d111e41d49dd80a1e') in 0.0228078 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/materials/7_1001_38.mat
+  artifactKey: Guid(12a2fd7b2d370cf40aeabbaf24218a2d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/materials/7_1001_38.mat using Guid(12a2fd7b2d370cf40aeabbaf24218a2d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f3b0b666948de9cff50e71c7f2cd7e7f') in 0.0252704 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/Character/CharacterMovement
+  artifactKey: Guid(3f728c2a22f8bd54587edf19b33e36dd) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/Character/CharacterMovement using Guid(3f728c2a22f8bd54587edf19b33e36dd) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0d0064eadabc5894ac24e76930296e1b') in 0.0089006 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Scripts/Player And Weapons/Hand Color.cs
+  artifactKey: Guid(7454173597d75ef4ca95131d15504027) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Scripts/Player And Weapons/Hand Color.cs using Guid(7454173597d75ef4ca95131d15504027) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5b796ad12a326d58542b3d88815d1cf6') in 0.0101415 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/ServicesGeneral/DamageCalculators
+  artifactKey: Guid(671a47bb56fab7047b9534829af692bf) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/ServicesGeneral/DamageCalculators using Guid(671a47bb56fab7047b9534829af692bf) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a19a003f5c33a1e70e8be5cadbee1e8b') in 0.008991 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Scripts/CameraController.cs
+  artifactKey: Guid(2d687537154440a3913a9a3c7977978c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TextMesh Pro/Examples & Extras/Scripts/CameraController.cs using Guid(2d687537154440a3913a9a3c7977978c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '287cc61e8154f9c7f8e2e79e71fd74f0') in 0.0119654 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Free_Sci_Fi_Helmet/textures/Material.003_metallicRoughness_4_metal.png
+  artifactKey: Guid(3d8066a9de62d9d4bbf4ff6e7dd62731) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Free_Sci_Fi_Helmet/textures/Material.003_metallicRoughness_4_metal.png using Guid(3d8066a9de62d9d4bbf4ff6e7dd62731) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f70741b16282b64ab62ffc289ece0169') in 0.0371246 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/M_1001_metallicRoughness_249_metal.png
+  artifactKey: Guid(ca3594d8dcdefa14eb0616a96007d912) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/M_1001_metallicRoughness_249_metal.png using Guid(ca3594d8dcdefa14eb0616a96007d912) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd68bfdb78e862f7db768025565f4b32f') in 0.0285264 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/UIGeneral/MainMenuUI/MainMenuUI.cs
+  artifactKey: Guid(8cd17a87015054146b7f0d2d5e2a2640) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/UIGeneral/MainMenuUI/MainMenuUI.cs using Guid(8cd17a87015054146b7f0d2d5e2a2640) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e82ed776a75cc8d2bf014f420b108c6d') in 0.0097515 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/Character/CharacterUI
+  artifactKey: Guid(700a9823226969f40ba1152bd4e67706) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/Character/CharacterUI using Guid(700a9823226969f40ba1152bd4e67706) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2033f01e800ae01c350397abad2759f2') in 0.0093999 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/Character/CharacterMechanicStateMachine/CharacterMechanicStates/Implemented CharacterMechanicState/CharacterMechanicLocomotionState.cs
+  artifactKey: Guid(177522c590109f944a808c49406363ac) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/Character/CharacterMechanicStateMachine/CharacterMechanicStates/Implemented CharacterMechanicState/CharacterMechanicLocomotionState.cs using Guid(177522c590109f944a808c49406363ac) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '585ba03c63c5e53ebb33611616d17a7c') in 0.011563 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000051 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/materials/1001_59_59.mat
+  artifactKey: Guid(5ab91e4b46609e441a8a2867f58d0de6) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/materials/1001_59_59.mat using Guid(5ab91e4b46609e441a8a2867f58d0de6) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0b32a434118d67cbd97dd12454717e5b') in 0.0240989 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Arcade_Game_-_Space_Invaders/materials
+  artifactKey: Guid(6bc562c11ca79be42a4767a8047ea6e2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Arcade_Game_-_Space_Invaders/materials using Guid(6bc562c11ca79be42a4767a8047ea6e2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4515f518ef8c0f4ce3464a6aa800e6ee') in 0.0090666 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/Player/Player.cs
+  artifactKey: Guid(d53aebcbbf7e5934e9bc24f4deba9dcd) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/Player/Player.cs using Guid(d53aebcbbf7e5934e9bc24f4deba9dcd) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0e689fbab09c99e047a1fe29b52741d7') in 0.0097577 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Models/Locations
+  artifactKey: Guid(df043a50c35a00b46abe1f239fc558fe) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Models/Locations using Guid(df043a50c35a00b46abe1f239fc558fe) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0923a2395fcfc79994d258d11394a122') in 0.0076979 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/I_1001_metallicRoughness_162_metal.png
+  artifactKey: Guid(5d1a0aa109230c448bab920243be737b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/I_1001_metallicRoughness_162_metal.png using Guid(5d1a0aa109230c448bab920243be737b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3de675d6f2c9596f6fa5f6dc0c8dd09a') in 0.0311695 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/materials/Material.012_1001_20.mat
+  artifactKey: Guid(1d5d07ec297da4c46a391be5eb91009d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/materials/Material.012_1001_20.mat using Guid(1d5d07ec297da4c46a391be5eb91009d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b629ba3f2b11528c2b9b3e16fcc94dee') in 0.024409 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/_GameFiles/Prefabs/Star hit.prefab
+  artifactKey: Guid(caa23d536676a1a41bbfee1dea1a3e67) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Prefabs/Star hit.prefab using Guid(caa23d536676a1a41bbfee1dea1a3e67) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '92021c5a39e328c5978324b8d71b7131') in 0.2235344 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 19
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Scifi_Chair_Concept/materials
+  artifactKey: Guid(eae2048455a05684c9264bc73b9b0a61) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Scifi_Chair_Concept/materials using Guid(eae2048455a05684c9264bc73b9b0a61) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '87cf4a4e7d57e4ca9e9fe1c151c483ff') in 0.0086924 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/Material.044_1001_baseColor_164.png
+  artifactKey: Guid(e3518a2bdabce4a4eaa10291abc97556) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/Material.044_1001_baseColor_164.png using Guid(e3518a2bdabce4a4eaa10291abc97556) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c96fda28f5c362b3a0e9844da77016b2') in 0.0306562 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/ctrl_1_1001_normal_187.png
+  artifactKey: Guid(76f54539b5586cc428803b72d24b87c3) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/ctrl_1_1001_normal_187.png using Guid(76f54539b5586cc428803b72d24b87c3) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5d7b8cea38e7dfb69e3e424012a2e10c') in 0.0279185 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.088411 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/Player/PlayerMechanicStateMachine/PlayerMechanicStates
+  artifactKey: Guid(19cb304cf7d60104497ac06ed2cb8d7a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/Player/PlayerMechanicStateMachine/PlayerMechanicStates using Guid(19cb304cf7d60104497ac06ed2cb8d7a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '30a00c8e1fa6d3832716994cab2698f0') in 0.0097376 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Scripts/TMPro_InstructionOverlay.cs
+  artifactKey: Guid(c3c1afeda5e545e0b19add5373896d2e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TextMesh Pro/Examples & Extras/Scripts/TMPro_InstructionOverlay.cs using Guid(c3c1afeda5e545e0b19add5373896d2e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '101ba2fc8abd942890375bd73f4b5a03') in 0.0110756 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/Player/PlayerMechanicStateMachine/PlayerMechanicStates/Implemented PlayerMechanicState/PlayerMechanicStunState.cs
+  artifactKey: Guid(c059320bd2cf4794a82b8de70b815fd6) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/Player/PlayerMechanicStateMachine/PlayerMechanicStates/Implemented PlayerMechanicState/PlayerMechanicStunState.cs using Guid(c059320bd2cf4794a82b8de70b815fd6) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'de292c2f1016bbca232702b77e0f51b2') in 0.0107389 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000052 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Imported Models/Stylized Lava PBR Texture
+  artifactKey: Guid(48574b1497617fa42b6f6656e67e1250) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Imported Models/Stylized Lava PBR Texture using Guid(48574b1497617fa42b6f6656e67e1250) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0e91ab10da35f0b2c5d418609bc91d7f') in 0.0084475 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/ServicesGeneral/DamageCalculators/DamageCalculatorBasic.cs
+  artifactKey: Guid(6e75a543f32edb44aaeee10eda89d22e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/ServicesGeneral/DamageCalculators/DamageCalculatorBasic.cs using Guid(6e75a543f32edb44aaeee10eda89d22e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '53fce3d0c52c975df44fe8035e3ed5e3') in 0.0103211 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Mercury_(planet)/materials
+  artifactKey: Guid(d34cfd061281c4746a392fcee7b15e70) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Mercury_(planet)/materials using Guid(d34cfd061281c4746a392fcee7b15e70) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9c9d44f2a7ca80c48a98e95cf9bfff06') in 0.0081426 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.032350 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/materials/6_1001_37.mat
+  artifactKey: Guid(2b50607c6ab27ac4f9bf32388e05490f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/materials/6_1001_37.mat using Guid(2b50607c6ab27ac4f9bf32388e05490f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'afca59d9796933879f380d1c24ef3a19') in 0.0242009 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/I_1001_metallicRoughness_162_occlusion.png
+  artifactKey: Guid(bcda3cecc95909d4bb03d063f1a89faf) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/I_1001_metallicRoughness_162_occlusion.png using Guid(bcda3cecc95909d4bb03d063f1a89faf) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '91784bed615b5a8022510caab77f0a7f') in 0.0298623 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/materials/Bacspace_1001_44.mat
+  artifactKey: Guid(91a0464649e3bbf46a0d2c332d1f3b4d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/materials/Bacspace_1001_44.mat using Guid(91a0464649e3bbf46a0d2c332d1f3b4d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd6fee2b4e590541c23a5bfd05c8496b0') in 0.0329018 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000055 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/Material.005_1001_1001_baseColor_18.png
+  artifactKey: Guid(17f50cb822bed394782c4e446708154f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/Material.005_1001_1001_baseColor_18.png using Guid(17f50cb822bed394782c4e446708154f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd1d1ab27ec29a38e51f7a2cb629cf55b') in 0.0305066 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Space_container_-_Mars_mission/textures/material_baseColor_0.png
+  artifactKey: Guid(e4344c229c41b68498723eb09e3262b6) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Space_container_-_Mars_mission/textures/material_baseColor_0.png using Guid(e4344c229c41b68498723eb09e3262b6) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ec12d0d811b2e13fe76810f681306bfc') in 0.0389797 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.012367 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/H_1001_metallicRoughness_222_metal.png
+  artifactKey: Guid(8fef6e13fe66d5241ad97002959b4111) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/H_1001_metallicRoughness_222_metal.png using Guid(8fef6e13fe66d5241ad97002959b4111) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c9fbadf20e9e4e7f20b01365ec5c7b46') in 0.032809 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Space_Music!/meshes/Circle.013_main_0_9_0.asset
+  artifactKey: Guid(1aef3b932238f0c4a98092aae00e874c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Space_Music!/meshes/Circle.013_main_0_9_0.asset using Guid(1aef3b932238f0c4a98092aae00e874c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e709da4fcf20b122a82d38fa539afd46') in 0.0111189 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/8_1001_baseColor_119.png
+  artifactKey: Guid(4f89f599243e5134b9acb8d472454a59) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/8_1001_baseColor_119.png using Guid(4f89f599243e5134b9acb8d472454a59) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1c6ffb5a2bc0c8489d479a853615de36') in 0.0310967 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Scripts/Boss/Boss Health System.cs
+  artifactKey: Guid(4ec62995c0cb9594d96c02a46a2091dd) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Scripts/Boss/Boss Health System.cs using Guid(4ec62995c0cb9594d96c02a46a2091dd) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '37219d6b576d887e7357878ee87b3d3b') in 0.0106867 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Space_container_-_Mars_mission/textures/material_metallicRoughness_1_metal.png
+  artifactKey: Guid(22e0246ec94818e45beceeede4c64a3b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Space_container_-_Mars_mission/textures/material_metallicRoughness_1_metal.png using Guid(22e0246ec94818e45beceeede4c64a3b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f9917d94f2fe47dc7f061e239555fda3') in 0.0354056 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.061242 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Sci-fi_Single_Chair/textures/sci-fi_chair_3_base_metallicRoughness_1_metal.png
+  artifactKey: Guid(fcab3e9cbb0f3dc41a8abfd449936a76) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Sci-fi_Single_Chair/textures/sci-fi_chair_3_base_metallicRoughness_1_metal.png using Guid(fcab3e9cbb0f3dc41a8abfd449936a76) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4fa5fe2322fd8155c2065a1c0c787bfe') in 0.0307865 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Space_Plant/textures
+  artifactKey: Guid(b8e25b8afecf3854a800d440ca9baf25) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Space_Plant/textures using Guid(b8e25b8afecf3854a800d440ca9baf25) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6cad03f7007da44367e73517e7617ddb') in 0.0095935 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/materials/Material.066_1001_81.mat
+  artifactKey: Guid(b7451a0d24334694f90db776d7cadfdf) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/materials/Material.066_1001_81.mat using Guid(b7451a0d24334694f90db776d7cadfdf) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c309b0c1481e18ba48b942eb746a3862') in 0.0254258 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.411125 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Scripts/VertexZoom.cs
+  artifactKey: Guid(52ec835d14bd486f900952b77698b7eb) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TextMesh Pro/Examples & Extras/Scripts/VertexZoom.cs using Guid(52ec835d14bd486f900952b77698b7eb) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c6d952dd319bbddb82bcb961c812f208') in 0.0122511 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Space_Music!/meshes/Cube_main_0_0_0.asset
+  artifactKey: Guid(1de029a4274c49f419333c22210e3a71) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Space_Music!/meshes/Cube_main_0_0_0.asset using Guid(1de029a4274c49f419333c22210e3a71) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ad8e69affc626d55efbe58ffaeae89d2') in 0.0113472 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scenes/FirstLevel/CharacterBoss.prefab
+  artifactKey: Guid(2f1a784f0686d6d439e90d5894a9a171) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scenes/FirstLevel/CharacterBoss.prefab using Guid(2f1a784f0686d6d439e90d5894a9a171) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2b06f89704954df2ebc30ecb401e6118') in 0.814113 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 431
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/Bacspace_1001_normal_136.png
+  artifactKey: Guid(36b8c7e01c89af44791ddc04040fefbe) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/Bacspace_1001_normal_136.png using Guid(36b8c7e01c89af44791ddc04040fefbe) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '06b556730b10c922a31d6f8df4d9b2f7') in 0.028996 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Space_Music!/Space_Music!.prefab
+  artifactKey: Guid(0edc278a8e11af448a16e2a2be00693a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Space_Music!/Space_Music!.prefab using Guid(0edc278a8e11af448a16e2a2be00693a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '76c96e8cdc78b9d745e86f9c239ac450') in 0.0279136 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 111
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spaceship_(EZNO)/materials
+  artifactKey: Guid(0dbf5e6f40f89b041835584c6cfe61db) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spaceship_(EZNO)/materials using Guid(0dbf5e6f40f89b041835584c6cfe61db) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9b0c535e4af38f6bcb260c9fd29791f9') in 0.0087873 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/Material.075_1001_metallicRoughness_27_occlusion.png
+  artifactKey: Guid(e8fc040b2f0abd14c854babdc4e301ae) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/Material.075_1001_metallicRoughness_27_occlusion.png using Guid(e8fc040b2f0abd14c854babdc4e301ae) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4491ae4f6a98bc1ee7eb29e178b3e08c') in 0.0367642 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/meshes/Object_80_80_0.asset
+  artifactKey: Guid(6fceb8c64ce29004b981505d4e530469) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/meshes/Object_80_80_0.asset using Guid(6fceb8c64ce29004b981505d4e530469) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f33e4da0a536c2a96411701173cc3e06') in 0.0097181 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Free_Sci_Fi_Helmet/textures/Material.006_normal_10.png
+  artifactKey: Guid(05a943bc87bbd77469838346b0623a24) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Free_Sci_Fi_Helmet/textures/Material.006_normal_10.png using Guid(05a943bc87bbd77469838346b0623a24) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3aae45a75baf2225f3fee4db73f5e3dd') in 0.0302193 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.055857 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Animation/Animations/MainCharacterLocomotion.fbx
+  artifactKey: Guid(c5cceef2fe09a874992eb476a39dca30) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Animation/Animations/MainCharacterLocomotion.fbx using Guid(c5cceef2fe09a874992eb476a39dca30) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '79a8334cd3d97427f6a14b4683699365') in 0.1480177 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 197
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_TextInfoDebugTool.cs
+  artifactKey: Guid(21256c5b62f346f18640dad779911e20) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_TextInfoDebugTool.cs using Guid(21256c5b62f346f18640dad779911e20) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1d7c34f2e788ea9c48a0210e9a034d9f') in 0.0364021 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/meshes/Object_56_56_0.asset
+  artifactKey: Guid(1c914da27f9a9f84199f1e8f2bad007a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/meshes/Object_56_56_0.asset using Guid(1c914da27f9a9f84199f1e8f2bad007a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9b2300f4278666ada82c784438f98387') in 0.0106089 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000053 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/F5_1001_metallicRoughness_81_occlusion.png
+  artifactKey: Guid(ea87326cf6ab25c48a29e4f840fb8baa) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/F5_1001_metallicRoughness_81_occlusion.png using Guid(ea87326cf6ab25c48a29e4f840fb8baa) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'fed4a372640d92a86e7c5b9bbb5aab7d') in 0.0311597 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/test_saturn/textures
+  artifactKey: Guid(c6b73d61eccd9c34cbb5302bb90859c9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/test_saturn/textures using Guid(c6b73d61eccd9c34cbb5302bb90859c9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c300cf61be0041efe4f100e43ebfb21d') in 0.0079133 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Imported Models/Ultimate 10 Plus Shaders/Scripts
+  artifactKey: Guid(8d67858fe5094be488c6a9ca0ec96da6) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Imported Models/Ultimate 10 Plus Shaders/Scripts using Guid(8d67858fe5094be488c6a9ca0ec96da6) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '80d359cd52c8e36ae686c643c62d5770') in 0.0078603 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/materials/Material.013_1001_22.mat
+  artifactKey: Guid(6c86d07a8528ecb42ab58900d3dc03b7) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/materials/Material.013_1001_22.mat using Guid(6c86d07a8528ecb42ab58900d3dc03b7) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e5759ecae9be4cd8b5a70109817f2e5c') in 0.0242896 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/SaveLoadSystem/NewSaveLoadSystem/CharacterSavingData.cs
+  artifactKey: Guid(f727f10d410e0234b9afe892f0112e62) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/SaveLoadSystem/NewSaveLoadSystem/CharacterSavingData.cs using Guid(f727f10d410e0234b9afe892f0112e62) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '45b273b7b4dcd0c0289778eb80109ea6') in 0.0097818 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Sci-Fi_Table/meshes/Object_3_3_0.asset
+  artifactKey: Guid(ccfe85d87d2fd4a4ab447c9de81f86e9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Sci-Fi_Table/meshes/Object_3_3_0.asset using Guid(ccfe85d87d2fd4a4ab447c9de81f86e9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'cd8430f6b957295d4e846cebcf377f85') in 0.0165053 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Models/Characters/Raiden/materials/Rodeo_5.mat
+  artifactKey: Guid(633dfa58028be6245b79e15960942779) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Models/Characters/Raiden/materials/Rodeo_5.mat using Guid(633dfa58028be6245b79e15960942779) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '010be25db97b8371cb780be48decbfe2') in 0.022627 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/Material.011_1001_metallicRoughness_60_occlusion.png
+  artifactKey: Guid(dcca844918aae2b45bd3e6e98369d91c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/Material.011_1001_metallicRoughness_60_occlusion.png using Guid(dcca844918aae2b45bd3e6e98369d91c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6f5a616c217eeff31b3763343268e733') in 0.0291725 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scenes/FirstLevel/gurgling-gurgling-water.mp3
+  artifactKey: Guid(044d78424ef083b49b7eba182202b8be) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scenes/FirstLevel/gurgling-gurgling-water.mp3 using Guid(044d78424ef083b49b7eba182202b8be) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '88841f8ada2df8fdc6c5fe921336a7d5') in 0.0999351 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Arcade_Game_-_Space_Invaders/materials/CR_videogamecoins_2.mat
+  artifactKey: Guid(33ab8f2a5755753419d12aa89c779b1a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Arcade_Game_-_Space_Invaders/materials/CR_videogamecoins_2.mat using Guid(33ab8f2a5755753419d12aa89c779b1a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3fc36da931dd81ac3f1c03870b4c2bef') in 0.01822 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/Sketchfab For Unity/Scripts/AssetBrowser/SketchfabBrowserManager.cs
+  artifactKey: Guid(d7eb441d9fb002a488dc11c2a74983f5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sketchfab For Unity/Scripts/AssetBrowser/SketchfabBrowserManager.cs using Guid(d7eb441d9fb002a488dc11c2a74983f5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '430adced3a070838466ee6d17b729db6') in 0.0106943 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Scripts/Benchmark01.cs
+  artifactKey: Guid(f970ea55f9f84bf79b05dab180b8c125) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TextMesh Pro/Examples & Extras/Scripts/Benchmark01.cs using Guid(f970ea55f9f84bf79b05dab180b8c125) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f225dc3def34a4068baeea9491340a35') in 0.0104059 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/alt_1_1001_metallicRoughness_51_metal.png
+  artifactKey: Guid(4c8ecfe08f3eb434695f63fad63a22ae) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/alt_1_1001_metallicRoughness_51_metal.png using Guid(4c8ecfe08f3eb434695f63fad63a22ae) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '866ffd5bcecdd5938f742144a6ac8f96') in 0.0318082 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/meshes/Object_52_52_0.asset
+  artifactKey: Guid(8847534832648a34dbe7361b6e97c363) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/meshes/Object_52_52_0.asset using Guid(8847534832648a34dbe7361b6e97c363) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1055de64f4a09aef0928ed9798da4b43') in 0.010889 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/ServicesGeneral/CharacterFabricNew/Spawner.cs
+  artifactKey: Guid(197e5d5773050604d9117deec7ad07f7) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/ServicesGeneral/CharacterFabricNew/Spawner.cs using Guid(197e5d5773050604d9117deec7ad07f7) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'fb58ad1e185c02289f629bc982c8c7df') in 0.0097852 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Scifi_Chair_Concept/meshes/Plane.013_Material_0_0_0.asset
+  artifactKey: Guid(ff23f5881bf54ba4cbaa246f8c384fcb) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Scifi_Chair_Concept/meshes/Plane.013_Material_0_0_0.asset using Guid(ff23f5881bf54ba4cbaa246f8c384fcb) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7944e4c61bcde65802e0d5aa348b2530') in 0.1589514 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/meshes/Object_57_57_0.asset
+  artifactKey: Guid(36d03bb1da42653489c574515e4d533c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/meshes/Object_57_57_0.asset using Guid(36d03bb1da42653489c574515e4d533c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'be13d6b384ef92d2880e60124ae098f9') in 0.0119633 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Mercury_planet_(brass_stylised)/textures/Material_2_normal_2.png
+  artifactKey: Guid(930f0f5716d155243b081719e7842224) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Mercury_planet_(brass_stylised)/textures/Material_2_normal_2.png using Guid(930f0f5716d155243b081719e7842224) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'be5639b9ad73ff5c8a761723f0bd9965') in 0.0347734 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/Character/CharacterMechanicStateMachine
+  artifactKey: Guid(21f11d3c2d162fc4d9b6f7189eeb2346) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/Character/CharacterMechanicStateMachine using Guid(21f11d3c2d162fc4d9b6f7189eeb2346) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3d6ac0d4deb67d41318223427ccbb79f') in 0.0094922 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Free_Sci_Fi_Helmet/textures/Material.004_metallicRoughness_6_occlusion.png
+  artifactKey: Guid(4c285778e38c6734c9324768729f61ed) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Free_Sci_Fi_Helmet/textures/Material.004_metallicRoughness_6_occlusion.png using Guid(4c285778e38c6734c9324768729f61ed) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e858494018f26edb03e0949495100324') in 0.0327558 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts
+  artifactKey: Guid(69af876da08b79e4098d2987166d96b2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts using Guid(69af876da08b79e4098d2987166d96b2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f35a9676d4ada1bd678080a954c471cc') in 0.0083869 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Arcade_Game_-_Space_Invaders/textures/CR_videogame_door_baseColor_0.png
+  artifactKey: Guid(5bbc312a3f83e5341b6dcd951bc33744) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Arcade_Game_-_Space_Invaders/textures/CR_videogame_door_baseColor_0.png using Guid(5bbc312a3f83e5341b6dcd951bc33744) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c45133c26b6735663100c150fd062279') in 0.0355976 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spaceship_(EZNO)
+  artifactKey: Guid(58ca12d4c1f296248a705c788c9aee41) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spaceship_(EZNO) using Guid(58ca12d4c1f296248a705c788c9aee41) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '622fb6367addf9cf7c55086c13c689dc') in 0.0089571 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/TextMesh Pro/Examples & Extras/Scripts/Benchmark02.cs
+  artifactKey: Guid(e8538afcddc14efbb5d9e94b7ae50197) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TextMesh Pro/Examples & Extras/Scripts/Benchmark02.cs using Guid(e8538afcddc14efbb5d9e94b7ae50197) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '77a4c19593d532d2bdd07cf86cc65128') in 0.0118469 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/meshes/Object_72_72_0.asset
+  artifactKey: Guid(0ff952d2b676ab0429887891a5b79145) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/meshes/Object_72_72_0.asset using Guid(0ff952d2b676ab0429887891a5b79145) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5d3a9183114635bf34b6288e3776e237') in 0.0103893 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/Material.066_1001_baseColor_245.png
+  artifactKey: Guid(0346ca627b8d31a4bbb2491bfa1b2722) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/Material.066_1001_baseColor_245.png using Guid(0346ca627b8d31a4bbb2491bfa1b2722) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f8ad3928fed4d87697e8e76c1b306ec9') in 0.0300703 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/materials/Delete_1001_33.mat
+  artifactKey: Guid(fb6247e1708cb754cbb4b422c706b9e8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/materials/Delete_1001_33.mat using Guid(fb6247e1708cb754cbb4b422c706b9e8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ae88493bb6f9a80ab02d129e5c628b4f') in 0.0237446 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/J_1001_metallicRoughness_225_occlusion.png
+  artifactKey: Guid(40fe641e3746f5f49aecc01ac1a69ab9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/J_1001_metallicRoughness_225_occlusion.png using Guid(40fe641e3746f5f49aecc01ac1a69ab9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'bb98c9d6a967563cbf3299dd98d995d9') in 0.0290538 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Imported Models/_Barking_Dog/3D Free Modular Kit/_Meshes/Roof_Angle_Smal_01.FBX
+  artifactKey: Guid(2c0055bf80c5d48de99a4610f68413ac) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Imported Models/_Barking_Dog/3D Free Modular Kit/_Meshes/Roof_Angle_Smal_01.FBX using Guid(2c0055bf80c5d48de99a4610f68413ac) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1c42580229ad5504ffd804abcd865017') in 0.0390788 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.199558 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Prefabs/DODONPA/Sci-Fi_Space_Station__Rotor_Nexus/textures/SpaceStation_Core_normal_7.png
+  artifactKey: Guid(ba08e2cbe78ddb94e9ff9a0b151223bf) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Prefabs/DODONPA/Sci-Fi_Space_Station__Rotor_Nexus/textures/SpaceStation_Core_normal_7.png using Guid(ba08e2cbe78ddb94e9ff9a0b151223bf) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c74fb05a3e6266f7c70aea9a848ee56f') in 0.0336922 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/meshes/Object_30_30_0.asset
+  artifactKey: Guid(47dc5dcff1bb08e4393b03afeff399df) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/meshes/Object_30_30_0.asset using Guid(47dc5dcff1bb08e4393b03afeff399df) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '93bbc72179d1085dd1c136c7ddb6fb08') in 0.0120708 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Scripts/CharacterAI.cs
+  artifactKey: Guid(44c3df82087b051429295eab1cbbcf4c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Scripts/CharacterAI.cs using Guid(44c3df82087b051429295eab1cbbcf4c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5670eb7d7fe2fca6b2498d4ae00c1b29') in 0.009381 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Main Settings.lighting
+  artifactKey: Guid(1056e3afad8e4f641a0a5d96fc1ac03c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Main Settings.lighting using Guid(1056e3afad8e4f641a0a5d96fc1ac03c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '62cb619f55e1e04c0a0cdd6ce1290df1') in 0.039103 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Free_Sci_Fi_Helmet/materials/Material.005_3.mat
+  artifactKey: Guid(a79593ad8e412164295d21a6172ab43c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Free_Sci_Fi_Helmet/materials/Material.005_3.mat using Guid(a79593ad8e412164295d21a6172ab43c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '07d1c5f6b27deae11c6618765dbafefc') in 0.0257838 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Prefabs/Planet And His Satellite.prefab
+  artifactKey: Guid(97385dc8a29b19c41964aec698bb8670) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Prefabs/Planet And His Satellite.prefab using Guid(97385dc8a29b19c41964aec698bb8670) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '811536b53e4fb9fe1aeb3a22c7409782') in 0.0148645 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 14
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/Sketchfab For Unity/Dependencies/Libraries/GLTFSerialization.dll
+  artifactKey: Guid(cf6494b88eea3b0439e038de745aec9f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Sketchfab For Unity/Dependencies/Libraries/GLTFSerialization.dll using Guid(cf6494b88eea3b0439e038de745aec9f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6fc852d677fadea5b03c067e70df523f') in 0.0143337 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.047905 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/Material.015_1001_metallicRoughness_72_metal.png
+  artifactKey: Guid(9289e1a643a175946b97515a082bc250) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/Material.015_1001_metallicRoughness_72_metal.png using Guid(9289e1a643a175946b97515a082bc250) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0d178636f4a0c581452fa50795285b0a') in 0.0309672 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Sounds And Music/sound_18996.mp3
+  artifactKey: Guid(9c4b4728aa13b544c954ebed4742d951) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Sounds And Music/sound_18996.mp3 using Guid(9c4b4728aa13b544c954ebed4742d951) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '468872125d2351ce160e98a4309d3af4') in 0.102403 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000048 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/meshes/Object_78_78_0.asset
+  artifactKey: Guid(4392636c8bf1ee44899cda87637e47a8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/meshes/Object_78_78_0.asset using Guid(4392636c8bf1ee44899cda87637e47a8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7402217e8e892202ed098e156dbe7516') in 0.0105266 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Models/Weapons/Shotgun/textures/Stylized_Shotgun_by_Jungle_Jim_gameasset_gameasset_Mat_1_emissive_2.png
+  artifactKey: Guid(1549b8cb4c081a04591f9dc60c2e21e6) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Models/Weapons/Shotgun/textures/Stylized_Shotgun_by_Jungle_Jim_gameasset_gameasset_Mat_1_emissive_2.png using Guid(1549b8cb4c081a04591f9dc60c2e21e6) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '223cc11e4c65d20ae30dfeab633d66b5') in 0.0336134 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/Material.006_1001_1001_baseColor_22.png
+  artifactKey: Guid(68795f61a1a49e048959d1cc88a4c7e1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/Material.006_1001_1001_baseColor_22.png using Guid(68795f61a1a49e048959d1cc88a4c7e1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'bf20c6f9d76d65a94da199aab4eb6ae7') in 0.0287358 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.011303 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Prefabs/Space Ship 1.2.prefab
+  artifactKey: Guid(8eca438fb49a6d747b0019bfd717d3e2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Prefabs/Space Ship 1.2.prefab using Guid(8eca438fb49a6d747b0019bfd717d3e2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2650b831c8093258249c860478f23fa7') in 0.0475568 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 33
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Free_Sci_Fi_Helmet/textures/material_metallicRoughness_15_occlusion.png
+  artifactKey: Guid(04c9dc81f6f5eba4389c144d297d821b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Free_Sci_Fi_Helmet/textures/material_metallicRoughness_15_occlusion.png using Guid(04c9dc81f6f5eba4389c144d297d821b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'eec34664bd0d12717a998728a10381c5') in 0.0358443 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/Player/PlayerHealth/PlayerHealth.cs
+  artifactKey: Guid(2cce6db635747d541821bcda0fc5eaf9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scripts/Player/PlayerHealth/PlayerHealth.cs using Guid(2cce6db635747d541821bcda0fc5eaf9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '883628f5cc8c59289b87256ac82e765e') in 0.0099509 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.203703 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/F_1001_normal_217.png
+  artifactKey: Guid(69687275466186e489fd89df621854cc) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/F_1001_normal_217.png using Guid(69687275466186e489fd89df621854cc) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '295a00a333620c7adcc49c95730cfee8') in 0.0285884 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.406977 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Mercury_(planet)/textures/Material_50_metallicRoughness_1_metal.png
+  artifactKey: Guid(7bc0a473542958b41bf014430d931cc7) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Mercury_(planet)/textures/Material_50_metallicRoughness_1_metal.png using Guid(7bc0a473542958b41bf014430d931cc7) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2d169440f5fac4fd74e866f9e06a13ff') in 0.0352578 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Prefabs/DODONPA/Sci-Fi_Space_Station__Rotor_Nexus/meshes/SurfaceBraces_Short4_3_SpaceStation_Parts_0_17_0.asset
+  artifactKey: Guid(85827dfd5cf04a643b7c0e57527b364f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Prefabs/DODONPA/Sci-Fi_Space_Station__Rotor_Nexus/meshes/SurfaceBraces_Short4_3_SpaceStation_Parts_0_17_0.asset using Guid(85827dfd5cf04a643b7c0e57527b364f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b4ef70e12ac764ac08baec30e6036b81') in 0.0119177 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.823364 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Imported Models/_Barking_Dog/3D Free Modular Kit/_Meshes/Roof_01.FBX
+  artifactKey: Guid(76e15ece664ee41ada45b8500a673f22) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/Imported Models/_Barking_Dog/3D Free Modular Kit/_Meshes/Roof_01.FBX using Guid(76e15ece664ee41ada45b8500a673f22) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd1ad284935902671e2521d513c976906') in 0.035109 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/1001_43_metallicRoughness_132_occlusion.png
+  artifactKey: Guid(f619d26ef83204143953fbf8357070bf) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Import/Lahmadju/ImportedModels/Spacecraft_Control_Terminal_Console_ORANGE/textures/1001_43_metallicRoughness_132_occlusion.png using Guid(f619d26ef83204143953fbf8357070bf) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b5be40c9dfb6f8c918f8c2a1cc19f697') in 0.031768 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 10.876274 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Prefabs/Snow hit.prefab
+  artifactKey: Guid(fed86765fc26d504f81bb09ea5fe2025) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Prefabs/Snow hit.prefab using Guid(fed86765fc26d504f81bb09ea5fe2025) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '990e260e3e0b168b105d671c092414f6') in 0.090565 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 23
+
+========================================================================
+Received Import Request.
+  Time since last request: 9.872648 seconds.
+  path: Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scenes/FirstLevel/FirstLevel.unity
+  artifactKey: Guid(9fc0d4010bbf28b4594072e72b8655ab) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_GameFiles/Import/LahmadjuSPIKEEDITION/Scenes/FirstLevel/FirstLevel.unity using Guid(9fc0d4010bbf28b4594072e72b8655ab) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c74eccfed57f28076b0b2bc4a007e0f6') in 0.1154391 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0

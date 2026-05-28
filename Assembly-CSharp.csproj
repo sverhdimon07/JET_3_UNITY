@@ -43,30 +43,243 @@
     <UnityVersion>6000.0.60f1</UnityVersion>
   </PropertyGroup>
   <ItemGroup>
-    <Analyzer Include="S:\GOOD GAMES\Microsoft Visual Studio\Visual Studio\Common7\IDE\Extensions\Microsoft\Visual Studio Tools for Unity\Analyzers\Microsoft.Unity.Analyzers.dll" />
+    <Analyzer Include="S:\GOOD GAMES\Microsoft Visual Studio\Microsoft Visual Studio Program\Common7\IDE\Extensions\Microsoft\Visual Studio Tools for Unity\Analyzers\Microsoft.Unity.Analyzers.dll" />
     <Analyzer Include="S:\UNITY\Unity Editor\6000.0.60f1\Editor\Data\Tools\Unity.SourceGenerators\Unity.SourceGenerators.dll" />
     <Analyzer Include="S:\UNITY\Unity Editor\6000.0.60f1\Editor\Data\Tools\Unity.SourceGenerators\Unity.Properties.SourceGenerator.dll" />
     <Analyzer Include="S:\UNITY\Unity Editor\6000.0.60f1\Editor\Data\Tools\Unity.SourceGenerators\Unity.UIToolkit.SourceGenerator.dll" />
     <Analyzer Include="S:\UNITY\UNITY BACKUP\JET\JET_3_UNITY\Assets\FishNet\Runtime\Plugins\CodeAnalysis\FishNet.CodeAnalysis.Analyzers.dll" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Assets\Scripts\PlayerCombat.cs" />
-    <Compile Include="Assets\Scripts\HealthPickup.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\EntryPointScenes\Implemented Bootstrap\BootstrapTestScene.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Input\InputController.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\GameControllerScenes\GameController.cs" />
+    <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_TextEventHandler.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Vefects\Trails VFX URP\Scripts\Demo_FreeCam.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Player\PlayerMechanicStateMachine\PlayerMechanicStates\Implemented PlayerMechanicState\PlayerMechanicIdleState.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Character\CharacterMovement\CharacterMovementController\CharacterMovementController.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Character\CharacterMechanicStateMachine\CharacterMechanicStates\Implemented CharacterMechanicState\CharacterMechanicStunState.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Player\PlayerHealth\PlayerHealth.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\Sound System\Boss Sounds.cs" />
+    <Compile Include="Assets\_GameFiles\Scripts\HereScripts\PlayerViewNetwork.cs" />
+    <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\EnvMapAnimator.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\Boss\Boss Limb Action.cs" />
+    <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_TextSelector_A.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Character\CharacterUI\CharacterUI.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Character\CharacterOffense\Implemented CharacterAttack\CharacterAttackCloseRange.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Imported Models\Ultimate 10 Plus Shaders\Shaders\Plexus\Plexus.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Player\PlayerOffense\PlayerOffenseController\PlayerOffenseController.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\Player And Weapons\Bullet Behavior.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Weapon\Implemented Weapon\WeaponCloseRange.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\DODONPAScripts\Player Health Level UI.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Player\PlayerOffense\Implemented PlayerAttack\PlayerAttackCloseRange.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\Player And Weapons\Incoming Hit Handler 2.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Imported Models\Ultimate 10 Plus Shaders\Scripts\U10PS_ExampleReview.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\Boss\PS Boss Accept Incoming Damage.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Weapon\Implemented Weapon\WeaponLongRange.cs" />
+    <Compile Include="Assets\Sketchfab For Unity\Scripts\SketchfabLogger.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Vefects\Trails VFX URP\Scripts\Demo_TurningAround.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Models\Locations\SciFi Warehouse Kit\Demo\Scripts\LightFlicker.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\Player And Weapons\Gameplay Menu.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Character\Implemented Character\CharacterControllerNewBoss.cs" />
+    <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\Benchmark02.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\Environment\Object Spawner 3.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\UIGeneral\GameplayMenuUI\GameplayMenuUI.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\Diegetic UI\Player Health Bar.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\Boss\Player Speed Controller.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\Environment\Object Spawner 1.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\ProjectileLaunch.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\Player And Weapons\Incoming Hit Handler 1.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Player\PlayerMechanicStateMachine\PlayerMechanicStates\Implemented PlayerMechanicState\PlayerMechanicAttackLongRangeState.cs" />
     <Compile Include="Assets\FishNet\Upgrading\UpgradeFromMirrorMenu.cs" />
-    <Compile Include="Assets\Scripts\DebugGUI.cs" />
-    <Compile Include="Assets\Scripts\PlayerView.cs" />
-    <Compile Include="Assets\Scripts\TestAPI.cs" />
-    <Compile Include="Assets\Scripts\PickupManager.cs" />
-    <Compile Include="Assets\Scripts\PlayerCamera.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Character\Implemented Character\CharacterControllerNewLongRange.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Enums\SavingLoadingRepositoryTypes.cs" />
+    <Compile Include="Assets\Sketchfab For Unity\Scripts\AssetBrowser\SketchfabBrowserManager.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\ServicesGeneral\SoundPlayer.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Imported Models\Ultimate 10 Plus Shaders\Scripts\U10PS_SnowOverTime.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Player\PlayerMovement\PlayerRotation.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\CharacterAI.cs" />
+    <Compile Include="Assets\_GameFiles\Scripts\HereScripts\HealthPickup.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\Environment\Particles Position Change.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Character\CharacterWeapon\CharacterWeaponCloseRange.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\ServicesGeneral\EnvironmentAreaAnalyzers\EnvironmentAreaRaycastAnalyzer.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Interfaces\GameEntityInterfaces\EntityBehaviorInterfaces\ILongRangeAttacker.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Interfaces\GameEntityInterfaces\EntityBehaviorInterfaces\ICloseRangeAttacker.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\Boss\PF Boss Accept Incoming Damage.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Player\PlayerUI\PlayerUI.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\SaveLoadSystem\NewSaveLoadSystem\Interactor.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\Player And Weapons\Animate Hands 2.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Imported Models\Ultimate 10 Plus Shaders\Scripts\U10PS_DissolveOverTime.cs" />
+    <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_ExampleScript_01.cs" />
+    <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMPro_InstructionOverlay.cs" />
+    <Compile Include="Assets\_GameFiles\Scripts\HereScripts\PlayerNetwork.cs" />
+    <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\VertexShakeB.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\Sound System\Space Ships Sounds.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Models\Locations\SciFi Warehouse Kit\Demo\Scripts\PlayRandomSound.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\Player And Weapons\Player Accept Incoming Damage.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\Player And Weapons\Bullet Spawn.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\Player And Weapons\Incoming Hit Handler Position.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Weapon\Implemented Weapon\Implemented WeaponLongRange\RocketLauncherBasic.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Character\CharacterMechanicStateMachine\CharacterMechanicStates\Implemented CharacterMechanicState\CharacterMechanicLocomotionState.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Character\CharacterHealth\CharacterHealthController\CharacterHealthController.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\Sound System\Table Sounds.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Interfaces\NonGameEntityInterfaces\IDamageCalculator.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Imported Models\Ultimate 10 Plus Shaders\Scripts\U10PS_MouseRotation.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Player\PlayerMechanicStateMachine\PlayerMechanicStates\Implemented PlayerMechanicState\PlayerMechanicStunState.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\SaveLoadSystem\NewSaveLoadSystem\Interfaces\IInteractor.cs" />
+    <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\VertexJitter.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\SaveLoadSystem\NewSaveLoadSystem\JSONRepository.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\UIGeneral\MainMenuUI\MainMenuUI.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Character\CharacterMechanicStateMachine\CharacterMechanicStates\Implemented CharacterMechanicState\CharacterMechanicAttackLongRangeState.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Weapon\Implemented Weapon\Implemented WeaponCloseRange\SwordBasic.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\EntryPointScenes\Implemented Bootstrap\BootstrapMainMenuScene.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Interfaces\GameEntityInterfaces\EntityBehaviorInterfaces\IAllRangesAttacker.cs" />
+    <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_UiFrameRateCounter.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\Environment\Road Event Wall.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\Player And Weapons\Player Health System.cs" />
+    <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\VertexZoom.cs" />
+    <Compile Include="Assets\_GameFiles\Scripts\HereScripts\PickupManager.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Player\PlayerWeapon\PlayerWeaponCloseRange.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Character\CharacterAnimation\CharacterAnimator.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Player\PlayerMovement\PlayerJump.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Models\Locations\SciFi Warehouse Kit\Demo\Scripts\PushPhysics.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Imported Models\_Barking_Dog\Common Scripts\Turn_Move.cs" />
+    <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_TextSelector_B.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Character\CharacterOffense\CharacterOffenseController\CharacterOffenseController.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\Boss\Boss Animator.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\Environment\Start Event Wall.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\Player And Weapons\Animate Hands 1.cs" />
+    <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\SkewTextExample.cs" />
+    <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\WarpTextExample.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Player\PlayerMechanicStateMachine\PlayerMechanicStates\Implemented PlayerMechanicState\PlayerMechanicRunState.cs" />
+    <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\ShaderPropAnimator.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Character\CharacterMechanicStateMachine\CharacterMechanicStates\CharacterMechanicState.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\ServicesGeneral\EnvironmentAreaAnalyzers\EnvironmentAreaAnalyzerRenders\EnvironmentAreaOverlapAnalyzerRender.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\EventBusGeneral\EventBusGeneral.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Models\Locations\SciFi Warehouse Kit\Demo\Scripts\MouseComponent.cs" />
+    <Compile Include="Assets\_GameFiles\Scripts\HereScripts\Projectile.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\ServicesGeneral\SceneLoading\SceneLoading.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\DODONPAScripts\Jetpack Fuel Level UI.cs" />
     <Compile Include="Assets\FishNet\Upgrading\MirrorUpgrade.cs" />
     <Compile Include="Assets\PlayerActions.cs" />
-    <Compile Include="Assets\Scripts\PlayerNetwork.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Interfaces\GameEntityInterfaces\EntityBehaviorInterfaces\IDamageable.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\ServicesGeneral\CharacterFabric\ICharacterControllerNewFactory.cs" />
+    <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_TextInfoDebugTool.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\SaveLoadSystem\Interactors\SavingLoadingPlayerData.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Character\Implemented Character\CharacterControllerNewCloseRange.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Player\PlayerOffense\Implemented PlayerAttack\PlayerAttackLongRange.cs" />
+    <Compile Include="Assets\Sketchfab For Unity\Scripts\SketchfabExporter.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\DODONPA Scripts\Environment Change\Object Rotation Around Its Axis.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\Boss\Second Phase Limiters.cs" />
+    <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\VertexShakeA.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Character\CharacterMovement\CharacterJump.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\Environment\Arena Light.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\TimelineEvents.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Player\PlayerWeapon\PlayerWeaponController\PlayerWeaponController.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Character\CharacterControllerNew.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\EntryPointScenes\Bootstrap.cs" />
+    <Compile Include="Assets\Sketchfab For Unity\Scripts\SketchfabUI.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Character\Character.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Interfaces\NonGameEntityInterfaces\IEnvironmentAreaAnalyzer.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\Sound System\Space Ships Sounds 2.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Player\PlayerMechanicStateMachine\PlayerMechanicStates\Implemented PlayerMechanicState\PlayerMechanicLocomotionState.cs" />
+    <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\Benchmark01_UGUI.cs" />
+    <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\SimpleScript.cs" />
+    <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\Benchmark04.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\Diegetic UI\Boss Health Bar.cs" />
+    <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\ChatController.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\Boss\Boss Legs And Torso Action.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\Common Systems\World Time Counter.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\SaveLoadSystem\Repositories\SavingLoadingJSONRepository.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Imported Models\Scifi-Gun\ReadMe.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Character\CharacterMovement\CharacterLocomotion.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Character\CharacterDefense\CharacterDefenseController.cs" />
+    <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_DigitValidator.cs" />
+    <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_FrameRateCounter.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Interfaces\GameEntityInterfaces\EntityAttitudeTowardPlayerInterfaces\IEntityNeutral.cs" />
     <Compile Include="Assets\TutorialInfo\Scripts\Readme.cs" />
-    <Compile Include="Assets\Scripts\PlayerShooting.cs" />
-    <Compile Include="Assets\Scripts\PlayerMovement.cs" />
-    <Compile Include="Assets\Scripts\Projectile.cs" />
-    <Compile Include="Assets\Scripts\PlayerUIDisplay.cs" />
-    <Compile Include="Assets\Scripts\ConnectionUI.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\Boss\Protection Colliders.cs" />
+    <Compile Include="Assets\_GameFiles\Scripts\HereScripts\PlayerShooting.cs" />
+    <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\Benchmark01.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Player\PlayerMechanicStateMachine\PlayerMechanicStateMachine.cs" />
+    <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TextMeshSpawner.cs" />
+    <Compile Include="Assets\_GameFiles\Scripts\HereScripts\PlayerCamera.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Character\CharacterMechanicStateMachine\CharacterMechanicStates\Implemented CharacterMechanicState\CharacterMechanicAttackCloseRangeState.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Player\PlayerView.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Character\CharacterMovement\CharacterRotation.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Player\PlayerAnimation\PlayerAnimator.cs" />
+    <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\CameraController.cs" />
+    <Compile Include="Assets\Sketchfab For Unity\Scripts\AssetBrowser\SketchfabBrowserWindow.cs" />
+    <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\Benchmark03.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Interfaces\GameEntityInterfaces\EntityAttitudeTowardPlayerInterfaces\IEnemy.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Character\CharacterOffense\Implemented CharacterAttack\CharacterAttackLongRange.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\Boss\Boss Health System.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\SaveLoadSystem\NewSaveLoadSystem\PlayerSavingData.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\Boss\Boss Invincivility.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\ServicesGeneral\EnvironmentAreaAnalyzers\EnvironmentAreaColliderAnalyzer.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Player\PlayerMovement\PlayerLocomotion.cs" />
+    <Compile Include="Assets\Sketchfab For Unity\Scripts\Resizer.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Imported Models\_Barking_Dog\Common Scripts\MouseLook.cs" />
+    <Compile Include="Assets\Sketchfab For Unity\Scripts\SketchfabApi.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\Player And Weapons\Incoming Hit Handler 4.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\SaveLoadSystem\NewSaveLoadSystem\CharacterSavingData.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Interfaces\NonGameEntityInterfaces\ISavingLoadingRepository.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\Environment\Object Spawner 2.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Interfaces\GameEntityInterfaces\EntityAttitudeTowardPlayerInterfaces\IAlly.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\Player And Weapons\Gun Color.cs" />
+    <Compile Include="Assets\Sketchfab For Unity\Scripts\SketchfabPlugin.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\Player And Weapons\Incoming Hit Handler 3.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\ServicesGeneral\CharacterFabricNew\Spawner.cs" />
+    <Compile Include="Assets\Sketchfab For Unity\Scripts\SketchfabImporterWindow.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\Sound System\Main Doors Sounds.cs" />
+    <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\DropdownSample.cs" />
+    <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\VertexColorCycler.cs" />
+    <Compile Include="Assets\Sketchfab For Unity\Scripts\AssetBrowser\SketchfabModelWindow.cs" />
+    <Compile Include="Assets\_GameFiles\Scripts\HereScripts\PlayerMovement.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\SaveLoadSystem\NewSaveLoadSystem\SavingLoadingSystemBootstrap.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\SaveLoadSystem\NewSaveLoadSystem\Interfaces\IRepository.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Character\CharacterWeapon\CharacterWeaponController\CharacterWeaponController.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\Player And Weapons\Hand Color.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Character\CharacterMechanicStateMachine\CharacterMechanicStates\Implemented CharacterMechanicState\CharacterMechanicDeathState.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\Environment\Main Doors.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Character\CharacterHealth\CharacterHealth.cs" />
+    <Compile Include="Assets\_GameFiles\Scripts\HereScripts\ConnectionUI.cs" />
+    <Compile Include="Assets\Sketchfab For Unity\Scripts\SketchfabImporter.cs" />
+    <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\ObjectSpin.cs" />
+    <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_PhoneNumberValidator.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Player\PlayerMechanicStateMachine\PlayerMechanicStates\Implemented PlayerMechanicState\PlayerMechanicAttackCloseRangeState.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Player\Player.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Player\PlayerWeapon\PlayerWeaponLongRange.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\Sound System\Camera Sounds.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Character\CharacterOffense\CharacterAttack.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\ServicesGeneral\CharacterFabric\CharacterFactory.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Player\PlayerDefense\PlayerDefenseController.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\ServicesGeneral\EnvironmentAreaAnalyzers\EnvironmentAreaOverlapAnalyzer.cs" />
+    <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TextConsoleSimulator.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\ServicesGeneral\ScenePausing\ScenePausing.cs" />
+    <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TeleType.cs" />
+    <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_TextEventCheck.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Character\CharacterMechanicStateMachine\CharacterMechanicStates\Implemented CharacterMechanicState\CharacterMechanicIdleState.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Weapon\Weapon.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Character\CharacterMechanicStateMachine\CharacterMechanicStateMachine.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\Environment\Disable Object Rotation.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\Player And Weapons\Boss Holding Point Position.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Interfaces\NonGameEntityInterfaces\ISavingLoadingInteractor.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Player\PlayerController.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Character\CharacterWeapon\CharacterWeaponLongRange.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Character\CharacterView.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Character\CharacterMechanicStateMachine\CharacterMechanicStates\Implemented CharacterMechanicState\CharacterMechanicRunState.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\MS Scripts\Menu Buttons Controller.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\ServicesGeneral\DamageCalculators\DamageCalculatorBasic.cs" />
+    <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TextMeshProFloatingText.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Player\PlayerMechanicStateMachine\PlayerMechanicStates\PlayerMechanicState.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Player\PlayerOffense\PlayerAttack.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Player\PlayerMovement\PlayerMovementController\PlayerMovementController.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Input\InputReader.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\SaveLoadSystem\Interactors\SavingLoadingPlayerInteractor.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\Environment\Arena Event Wall.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Player\PlayerHealth\PlayerHealthController\PlayerHealthController.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Scripts\Player\PlayerMechanicStateMachine\PlayerMechanicStates\Implemented PlayerMechanicState\PlayerMechanicDeathState.cs" />
+    <Compile Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Scripts\Boss\Boss AI.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Assets\TextMesh Pro\Shaders\TMPro.cginc" />
@@ -78,8 +291,10 @@
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF SSD.shader" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Surface-Mobile.shader" />
     <None Include="Assets\TextMesh Pro\Shaders\SDFFunctions.hlsl" />
+    <None Include="Assets\Sketchfab For Unity\Dependencies\Libraries\Newtonsoft.Json.dll" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Surface.shader" />
     <None Include="Assets\TextMesh Pro\Sprites\EmojiOne Attribution.txt" />
+    <None Include="Assets\_GameFiles\Import\LahmadjuSPIKEEDITION\Import\Lahmadju\Imported Models\Ultimate 10 Plus Shaders\Shaders\Ocean.shader" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_Bitmap-Custom-Atlas.shader" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF.shader" />
     <None Include="Assets\FishNet\DOCUMENTATION.txt" />
@@ -87,13 +302,16 @@
     <None Include="Assets\TextMesh Pro\Resources\LineBreaking Leading Characters.txt" />
     <None Include="Assets\TextMesh Pro\Shaders\TMPro_Properties.cginc" />
     <None Include="Assets\TextMesh Pro\Shaders\TMPro_Surface.cginc" />
+    <None Include="Assets\Sketchfab For Unity\Dependencies\Libraries\SketchfabPlugin.dll" />
     <None Include="Assets\TextMesh Pro\Resources\LineBreaking Following Characters.txt" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile Masking.shader" />
+    <None Include="Assets\Sketchfab For Unity\Dependencies\Libraries\Ionic.Zip.Unity.dll" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF Overlay.shader" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_Bitmap-Mobile.shader" />
     <None Include="Assets\TextMesh Pro\Fonts\LiberationSans - OFL.txt" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile.shader" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_Sprite.shader" />
+    <None Include="Assets\Sketchfab For Unity\Dependencies\Libraries\GLTFSerialization.dll" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="UnityEngine">
@@ -568,6 +786,10 @@
       <HintPath>S:\UNITY\Unity Editor\6000.0.60f1\Editor\Data\Managed\UnityEngine\UnityEditor.XRModule.dll</HintPath>
       <Private>False</Private>
     </Reference>
+    <Reference Include="websocket-sharp">
+      <HintPath>Library\PackageCache\com.unity.services.wire@2d36cce58c62\Plugins\websocket-sharp.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
     <Reference Include="Unity.Collections.LowLevel.ILSupport">
       <HintPath>Library\PackageCache\com.unity.collections@aea9d3bd5e19\Unity.Collections.LowLevel.ILSupport\Unity.Collections.LowLevel.ILSupport.dll</HintPath>
       <Private>False</Private>
@@ -598,6 +820,18 @@
     </Reference>
     <Reference Include="System.Runtime.CompilerServices.Unsafe">
       <HintPath>Library\PackageCache\com.unity.collections@aea9d3bd5e19\Unity.Collections.Tests\System.Runtime.CompilerServices.Unsafe\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Ionic.Zip.Unity">
+      <HintPath>Assets\Sketchfab For Unity\Dependencies\Libraries\Ionic.Zip.Unity.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="SketchfabPlugin">
+      <HintPath>Assets\Sketchfab For Unity\Dependencies\Libraries\SketchfabPlugin.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="GLTFSerialization">
+      <HintPath>Assets\Sketchfab For Unity\Dependencies\Libraries\GLTFSerialization.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="netstandard">
@@ -1088,6 +1322,174 @@
       <HintPath>S:\UNITY\Unity Editor\6000.0.60f1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.Xml.Serialization.dll</HintPath>
       <Private>False</Private>
     </Reference>
+    <Reference Include="Unity.AI.Navigation">
+      <HintPath>Library\ScriptAssemblies\Unity.AI.Navigation.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Networking.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.Networking.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Multiplayer.Tools.NetStatsMonitor.Implementation">
+      <HintPath>Library\ScriptAssemblies\Unity.Multiplayer.Tools.NetStatsMonitor.Implementation.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.ShaderGraph.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.ShaderGraph.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Timeline">
+      <HintPath>Library\ScriptAssemblies\Unity.Timeline.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Core.ShaderLibrary">
+      <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.Core.ShaderLibrary.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.PlasticSCM.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.PlasticSCM.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Multiplayer.Center.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.Multiplayer.Center.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Multiplayer.Tools.NetStats">
+      <HintPath>Library\ScriptAssemblies\Unity.Multiplayer.Tools.NetStats.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.GPUDriven.Runtime">
+      <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.GPUDriven.Runtime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Services.Authentication.PlayerAccounts">
+      <HintPath>Library\ScriptAssemblies\Unity.Services.Authentication.PlayerAccounts.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="PPv2URPConverters">
+      <HintPath>Library\ScriptAssemblies\PPv2URPConverters.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Multiplayer.Playmode">
+      <HintPath>Library\ScriptAssemblies\Unity.Multiplayer.Playmode.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.VisualScripting.Core">
+      <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.Core.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Services.Authentication.Editor.Shared">
+      <HintPath>Library\ScriptAssemblies\Unity.Services.Authentication.Editor.Shared.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Universal.Config.Runtime">
+      <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.Universal.Config.Runtime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Universal.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.Universal.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Multiplayer.PlayMode.Configurations.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.Multiplayer.PlayMode.Configurations.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Multiplayer.Tools.DependencyInjection">
+      <HintPath>Library\ScriptAssemblies\Unity.Multiplayer.Tools.DependencyInjection.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Collections.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.Collections.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Profiling.Core">
+      <HintPath>Library\ScriptAssemblies\Unity.Profiling.Core.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary">
+      <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.VisualScripting.Shared.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.Shared.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.VisualScripting.Core.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.Core.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.AI.Navigation.Updater">
+      <HintPath>Library\ScriptAssemblies\Unity.AI.Navigation.Updater.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Multiplayer.PlayMode.Editor.Bridge">
+      <HintPath>Library\ScriptAssemblies\Unity.Multiplayer.PlayMode.Editor.Bridge.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.TextMeshPro">
+      <HintPath>Library\ScriptAssemblies\Unity.TextMeshPro.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Services.Core.Analytics">
+      <HintPath>Library\ScriptAssemblies\Unity.Services.Core.Analytics.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.VisualScripting.SettingsProvider.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.SettingsProvider.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="com.unity.multiplayer.tools.window">
+      <HintPath>Library\ScriptAssemblies\com.unity.multiplayer.tools.window.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Universal.Runtime">
+      <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.Universal.Runtime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Multiplayer.Tools.NetVis.Editor.Visualization">
+      <HintPath>Library\ScriptAssemblies\Unity.Multiplayer.Tools.NetVis.Editor.Visualization.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.VisualScripting.State">
+      <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.State.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Services.Multiplayer.Editor.Shared">
+      <HintPath>Library\ScriptAssemblies\Unity.Services.Multiplayer.Editor.Shared.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Services.Multiplayer.Multiplay.Authoring.Core">
+      <HintPath>Library\ScriptAssemblies\Unity.Services.Multiplayer.Multiplay.Authoring.Core.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.AI.Navigation.Editor.ConversionSystem">
+      <HintPath>Library\ScriptAssemblies\Unity.AI.Navigation.Editor.ConversionSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Multiplayer.Tools.MetricEvents">
+      <HintPath>Library\ScriptAssemblies\Unity.Multiplayer.Tools.MetricEvents.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Core.Runtime">
+      <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.Core.Runtime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Multiplayer.Tools.NetworkSolutionInterface">
+      <HintPath>Library\ScriptAssemblies\Unity.Multiplayer.Tools.NetworkSolutionInterface.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.VisualScripting.Flow">
+      <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.Flow.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Services.QoS">
+      <HintPath>Library\ScriptAssemblies\Unity.Services.QoS.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Universal.2D.Runtime">
+      <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.Universal.2D.Runtime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
     <Reference Include="Unity.Multiplayer.Tools.Editor">
       <HintPath>Library\ScriptAssemblies\Unity.Multiplayer.Tools.Editor.dll</HintPath>
       <Private>False</Private>
@@ -1124,16 +1526,12 @@
       <HintPath>Library\ScriptAssemblies\Unity.Multiplayer.Tools.Common.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="Unity.AI.Navigation">
-      <HintPath>Library\ScriptAssemblies\Unity.AI.Navigation.dll</HintPath>
+    <Reference Include="Unity.Services.Multiplayer">
+      <HintPath>Library\ScriptAssemblies\Unity.Services.Multiplayer.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.RenderPipeline.Universal.ShaderLibrary">
       <HintPath>Library\ScriptAssemblies\Unity.RenderPipeline.Universal.ShaderLibrary.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Unity.Multiplayer.Tools.NetStatsMonitor.Implementation">
-      <HintPath>Library\ScriptAssemblies\Unity.Multiplayer.Tools.NetStatsMonitor.Implementation.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.RenderPipelines.Universal.Shaders">
@@ -1144,20 +1542,16 @@
       <HintPath>Library\ScriptAssemblies\Unity.Multiplayer.Tools.NetStatsMonitor.Component.dll</HintPath>
       <Private>False</Private>
     </Reference>
+    <Reference Include="Unity.Multiplayer.PlayMode.Scenarios.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.Multiplayer.PlayMode.Scenarios.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
     <Reference Include="Unity.RenderPipelines.Core.Runtime.Shared">
       <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.Core.Runtime.Shared.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.Timeline.Editor">
       <HintPath>Library\ScriptAssemblies\Unity.Timeline.Editor.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Unity.ShaderGraph.Editor">
-      <HintPath>Library\ScriptAssemblies\Unity.ShaderGraph.Editor.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Unity.Timeline">
-      <HintPath>Library\ScriptAssemblies\Unity.Timeline.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.RenderPipelines.Core.Editor.Shared">
@@ -1168,28 +1562,12 @@
       <HintPath>Library\ScriptAssemblies\UnityEngine.UI.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="Unity.RenderPipelines.Core.ShaderLibrary">
-      <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.Core.ShaderLibrary.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Unity.PlasticSCM.Editor">
-      <HintPath>Library\ScriptAssemblies\Unity.PlasticSCM.Editor.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Unity.Multiplayer.Center.Editor">
-      <HintPath>Library\ScriptAssemblies\Unity.Multiplayer.Center.Editor.dll</HintPath>
+    <Reference Include="Unity.Services.Core.Components">
+      <HintPath>Library\ScriptAssemblies\Unity.Services.Core.Components.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.Mathematics.Editor">
       <HintPath>Library\ScriptAssemblies\Unity.Mathematics.Editor.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Unity.Multiplayer.Tools.NetStats">
-      <HintPath>Library\ScriptAssemblies\Unity.Multiplayer.Tools.NetStats.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Unity.RenderPipelines.GPUDriven.Runtime">
-      <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.GPUDriven.Runtime.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.Multiplayer.Tools.NetworkProfiler.Runtime">
@@ -1200,10 +1578,6 @@
       <HintPath>Library\ScriptAssemblies\Unity.Collections.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="PPv2URPConverters">
-      <HintPath>Library\ScriptAssemblies\PPv2URPConverters.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
     <Reference Include="Unity.Multiplayer.Tools.NetVis.Editor.UI">
       <HintPath>Library\ScriptAssemblies\Unity.Multiplayer.Tools.NetVis.Editor.UI.dll</HintPath>
       <Private>False</Private>
@@ -1212,112 +1586,68 @@
       <HintPath>Library\ScriptAssemblies\Unity.Rendering.LightTransport.Editor.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="Unity.VisualScripting.Core">
-      <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.Core.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Unity.RenderPipelines.Universal.Config.Runtime">
-      <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.Universal.Config.Runtime.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
     <Reference Include="Unity.Multiplayer.Tools.NetworkProfiler.Editor">
       <HintPath>Library\ScriptAssemblies\Unity.Multiplayer.Tools.NetworkProfiler.Editor.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Unity.RenderPipelines.Universal.Editor">
-      <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.Universal.Editor.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Unity.Multiplayer.Tools.DependencyInjection">
-      <HintPath>Library\ScriptAssemblies\Unity.Multiplayer.Tools.DependencyInjection.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.Multiplayer.Tools.NetStatsMonitor.Configuration">
       <HintPath>Library\ScriptAssemblies\Unity.Multiplayer.Tools.NetStatsMonitor.Configuration.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="Unity.Collections.Editor">
-      <HintPath>Library\ScriptAssemblies\Unity.Collections.Editor.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Unity.Profiling.Core">
-      <HintPath>Library\ScriptAssemblies\Unity.Profiling.Core.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Unity.VisualScripting.Shared.Editor">
-      <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.Shared.Editor.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Unity.VisualScripting.Core.Editor">
-      <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.Core.Editor.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
     <Reference Include="Unity.Multiplayer.Center.Common">
       <HintPath>Library\ScriptAssemblies\Unity.Multiplayer.Center.Common.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Unity.AI.Navigation.Updater">
-      <HintPath>Library\ScriptAssemblies\Unity.AI.Navigation.Updater.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary">
-      <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.VisualScripting.Flow.Editor">
       <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.Flow.Editor.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="Unity.TextMeshPro">
-      <HintPath>Library\ScriptAssemblies\Unity.TextMeshPro.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Unity.VisualScripting.SettingsProvider.Editor">
-      <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.SettingsProvider.Editor.dll</HintPath>
+    <Reference Include="Unity.VisualScripting.State.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.State.Editor.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.Multiplayer.Tools.Adapters">
       <HintPath>Library\ScriptAssemblies\Unity.Multiplayer.Tools.Adapters.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="Unity.VisualScripting.State.Editor">
-      <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.State.Editor.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
     <Reference Include="Unity.AI.Navigation.Editor">
       <HintPath>Library\ScriptAssemblies\Unity.AI.Navigation.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Services.Authentication">
+      <HintPath>Library\ScriptAssemblies\Unity.Services.Authentication.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.Mathematics">
       <HintPath>Library\ScriptAssemblies\Unity.Mathematics.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="com.unity.multiplayer.tools.window">
-      <HintPath>Library\ScriptAssemblies\com.unity.multiplayer.tools.window.dll</HintPath>
+    <Reference Include="Unity.Networking.Transport">
+      <HintPath>Library\ScriptAssemblies\Unity.Networking.Transport.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.RenderPipelines.Core.Editor">
       <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.Core.Editor.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="Unity.RenderPipelines.Universal.Runtime">
-      <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.Universal.Runtime.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Unity.Multiplayer.Tools.NetVis.Editor.Visualization">
-      <HintPath>Library\ScriptAssemblies\Unity.Multiplayer.Tools.NetVis.Editor.Visualization.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Unity.VisualScripting.State">
-      <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.State.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
     <Reference Include="Unity.Multiplayer.Tools.NetVis.Configuration">
       <HintPath>Library\ScriptAssemblies\Unity.Multiplayer.Tools.NetVis.Configuration.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="Unity.AI.Navigation.Editor.ConversionSystem">
-      <HintPath>Library\ScriptAssemblies\Unity.AI.Navigation.Editor.ConversionSystem.dll</HintPath>
+    <Reference Include="Unity.Services.Core.Environments">
+      <HintPath>Library\ScriptAssemblies\Unity.Services.Core.Environments.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Services.Multiplayer.Multiplay.Authoring.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.Services.Multiplayer.Multiplay.Authoring.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Services.Multiplayer.Editor.Matchmaker.Authoring">
+      <HintPath>Library\ScriptAssemblies\Unity.Services.Multiplayer.Editor.Matchmaker.Authoring.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Multiplayer.PlayMode.Analytics.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.Multiplayer.PlayMode.Analytics.Editor.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.Multiplayer.Tools.NetStatsReporting">
@@ -1330,6 +1660,10 @@
     </Reference>
     <Reference Include="Unity.Burst.Editor">
       <HintPath>Library\ScriptAssemblies\Unity.Burst.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Services.Core">
+      <HintPath>Library\ScriptAssemblies\Unity.Services.Core.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.Burst">
@@ -1348,32 +1682,12 @@
       <HintPath>Library\ScriptAssemblies\Unity.Multiplayer.Tools.MetricTypes.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="Unity.RenderPipelines.Core.Runtime">
-      <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.Core.Runtime.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Unity.Multiplayer.Tools.NetworkSolutionInterface">
-      <HintPath>Library\ScriptAssemblies\Unity.Multiplayer.Tools.NetworkSolutionInterface.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Unity.VisualScripting.Flow">
-      <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.Flow.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
     <Reference Include="Unity.Rendering.LightTransport.Runtime">
       <HintPath>Library\ScriptAssemblies\Unity.Rendering.LightTransport.Runtime.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="Unity.Multiplayer.Tools.MetricEvents">
-      <HintPath>Library\ScriptAssemblies\Unity.Multiplayer.Tools.MetricEvents.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
     <Reference Include="Unity.InputSystem">
       <HintPath>Library\ScriptAssemblies\Unity.InputSystem.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="Unity.RenderPipelines.Universal.2D.Runtime">
-      <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.Universal.2D.Runtime.dll</HintPath>
       <Private>False</Private>
     </Reference>
   </ItemGroup>

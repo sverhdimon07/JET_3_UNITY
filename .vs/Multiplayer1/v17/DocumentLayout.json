@@ -1,0 +1,168 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\GitRepos\\Multiplayer1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{45FCF97C-A2BF-08E3-00D0-B49D1B0A7324}|Assembly-CSharp.csproj|D:\\GitRepos\\Multiplayer1\\assets\\scripts\\playernetwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45FCF97C-A2BF-08E3-00D0-B49D1B0A7324}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playernetwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45FCF97C-A2BF-08E3-00D0-B49D1B0A7324}|Assembly-CSharp.csproj|D:\\GitRepos\\Multiplayer1\\assets\\scripts\\projectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45FCF97C-A2BF-08E3-00D0-B49D1B0A7324}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\projectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45FCF97C-A2BF-08E3-00D0-B49D1B0A7324}|Assembly-CSharp.csproj|D:\\GitRepos\\Multiplayer1\\assets\\scripts\\playershooting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45FCF97C-A2BF-08E3-00D0-B49D1B0A7324}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playershooting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45FCF97C-A2BF-08E3-00D0-B49D1B0A7324}|Assembly-CSharp.csproj|d:\\gitrepos\\multiplayer1\\assets\\scripts\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45FCF97C-A2BF-08E3-00D0-B49D1B0A7324}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45FCF97C-A2BF-08E3-00D0-B49D1B0A7324}|Assembly-CSharp.csproj|D:\\GitRepos\\Multiplayer1\\assets\\scripts\\healthpickup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45FCF97C-A2BF-08E3-00D0-B49D1B0A7324}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\healthpickup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45FCF97C-A2BF-08E3-00D0-B49D1B0A7324}|Assembly-CSharp.csproj|D:\\GitRepos\\Multiplayer1\\assets\\scripts\\playerview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45FCF97C-A2BF-08E3-00D0-B49D1B0A7324}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playerview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45FCF97C-A2BF-08E3-00D0-B49D1B0A7324}|Assembly-CSharp.csproj|D:\\GitRepos\\Multiplayer1\\assets\\scripts\\playercamera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45FCF97C-A2BF-08E3-00D0-B49D1B0A7324}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playercamera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45FCF97C-A2BF-08E3-00D0-B49D1B0A7324}|Assembly-CSharp.csproj|D:\\GitRepos\\Multiplayer1\\assets\\scripts\\pickupmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45FCF97C-A2BF-08E3-00D0-B49D1B0A7324}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\pickupmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45FCF97C-A2BF-08E3-00D0-B49D1B0A7324}|Assembly-CSharp.csproj|D:\\GitRepos\\Multiplayer1\\assets\\scripts\\connectionui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45FCF97C-A2BF-08E3-00D0-B49D1B0A7324}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\connectionui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HealthPickup.cs",
+              "DocumentMoniker": "D:\\GitRepos\\Multiplayer1\\Assets\\Scripts\\HealthPickup.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\HealthPickup.cs",
+              "ToolTip": "D:\\GitRepos\\Multiplayer1\\Assets\\Scripts\\HealthPickup.cs",
+              "RelativeToolTip": "Assets\\Scripts\\HealthPickup.cs",
+              "ViewState": "AQIAAMcAAAAAAAAAAAAzwN0AAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T16:36:57.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Projectile.cs",
+              "DocumentMoniker": "D:\\GitRepos\\Multiplayer1\\Assets\\Scripts\\Projectile.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Projectile.cs",
+              "ToolTip": "D:\\GitRepos\\Multiplayer1\\Assets\\Scripts\\Projectile.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Projectile.cs",
+              "ViewState": "AQIAAI0AAAAAAAAAAAAmwJ4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T10:44:37.065Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PlayerShooting.cs",
+              "DocumentMoniker": "D:\\GitRepos\\Multiplayer1\\Assets\\Scripts\\PlayerShooting.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerShooting.cs",
+              "ToolTip": "D:\\GitRepos\\Multiplayer1\\Assets\\Scripts\\PlayerShooting.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerShooting.cs",
+              "ViewState": "AQIAACMBAAAAAAAAAAAAwC8BAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T10:44:15.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PlayerMovement.cs",
+              "DocumentMoniker": "D:\\GitRepos\\Multiplayer1\\Assets\\Scripts\\PlayerMovement.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerMovement.cs",
+              "ToolTip": "D:\\GitRepos\\Multiplayer1\\Assets\\Scripts\\PlayerMovement.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerMovement.cs",
+              "ViewState": "AQIAAJMBAAAAAAAAAAAYwKUBAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T16:40:05.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PlayerNetwork.cs",
+              "DocumentMoniker": "D:\\GitRepos\\Multiplayer1\\Assets\\Scripts\\PlayerNetwork.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerNetwork.cs",
+              "ToolTip": "D:\\GitRepos\\Multiplayer1\\Assets\\Scripts\\PlayerNetwork.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerNetwork.cs",
+              "ViewState": "AQIAAPIBAAAAAAAAAAAUwPkBAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T10:38:31.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PlayerView.cs",
+              "DocumentMoniker": "D:\\GitRepos\\Multiplayer1\\Assets\\Scripts\\PlayerView.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerView.cs",
+              "ToolTip": "D:\\GitRepos\\Multiplayer1\\Assets\\Scripts\\PlayerView.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerView.cs",
+              "ViewState": "AQIAAGAAAAAAAAAAAAAmwJUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T16:41:39.639Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PickupManager.cs",
+              "DocumentMoniker": "D:\\GitRepos\\Multiplayer1\\Assets\\Scripts\\PickupManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PickupManager.cs",
+              "ToolTip": "D:\\GitRepos\\Multiplayer1\\Assets\\Scripts\\PickupManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PickupManager.cs",
+              "ViewState": "AQIAAP0BAAAAAAAAAAAzwAoCAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T18:11:50.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PlayerCamera.cs",
+              "DocumentMoniker": "D:\\GitRepos\\Multiplayer1\\Assets\\Scripts\\PlayerCamera.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerCamera.cs",
+              "ToolTip": "D:\\GitRepos\\Multiplayer1\\Assets\\Scripts\\PlayerCamera.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerCamera.cs",
+              "ViewState": "AQIAAHEBAAAAAAAAAAAYwJQBAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T16:39:34.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ConnectionUI.cs",
+              "DocumentMoniker": "D:\\GitRepos\\Multiplayer1\\Assets\\Scripts\\ConnectionUI.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ConnectionUI.cs",
+              "ToolTip": "D:\\GitRepos\\Multiplayer1\\Assets\\Scripts\\ConnectionUI.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ConnectionUI.cs",
+              "ViewState": "AQIAAG4BAAAAAAAAAAAQwHkBAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T16:35:08.377Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
